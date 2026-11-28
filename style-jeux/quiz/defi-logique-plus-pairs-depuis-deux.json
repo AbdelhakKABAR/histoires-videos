@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "4", "8", "14", "22"],
+ "options": ["30", "34", "32", "44"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Tu as 20 secondes, pas une de plus",
+ "accroche_pill": "SUITE LOGIQUE",
+ "accroche_dite": "Tu as vingt secondes pour trouver cette suite logique, pas une de plus !",
+ "question_dite": "Deux, quatre, huit, quatorze, vingt-deux… Quel nombre vient ensuite ?",
+ "explication": "On ajoute 2, 4, 6, 8… puis 10 → 22 + 10 = 32.",
+ "explication_dite": "Trente-deux ! On ajoute deux, puis quatre, six, huit, et enfin dix : vingt-deux plus dix, trente-deux.",
+ "fin": "Tu avais trouvé avant la fin du chrono ? Dis-le en commentaire !",
+ "fin_ecrite": "Tu avais trouvé ?",
+ "description": "🔢 Suite logique : 2, 4, 8, 14, 22… quel nombre vient ensuite ? Beaucoup répondent 44. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
