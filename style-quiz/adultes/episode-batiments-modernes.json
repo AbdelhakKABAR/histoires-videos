@@ -1,0 +1,26 @@
+{
+ "title": "La ville de chaque bâtiment moderne",
+ "subject": "Architecture",
+ "banner": "Quiz : les bâtiments modernes",
+ "icon": "🏗",
+ "symbols": ["🏗","🏙","🏢","🇫🇷","✨","🔺","🐘","🌋","🏛","⭐","🗼","🧭","🎬","✦","🏟","🗺"],
+ "description": "🏗 Quiz France : dans quelle ville est chaque bâtiment moderne ? Pyramide du Louvre, grand éléphant… Ton score sur 8 ? 👇 #quiz #apprendresurtiktok #architecture #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Dis-moi en commentaire laquelle t'a piégé, et abonne-toi !",
+ "questions": [
+  {"q": "Quiz France, les bâtiments modernes ! La pyramide de verre du Louvre se trouve dans quelle ville ?", "qd": "La pyramide du Louvre ?", "a": [["","Lyon"],["","Paris"],["","Lille"],["","Nice"]], "ok": 1, "say": "Paris, dans la cour du Louvre !", "level": 0},
+  {"q": "Le parc du Futuroscope se trouve près de quelle ville ?", "qd": "Le Futuroscope ?", "a": [["","Poitiers"],["","Tours"],["","Limoges"],["","Angers"]], "ok": 0, "say": "Poitiers !", "level": 0},
+  {"q": "Le grand hémicycle du Parlement européen se trouve dans quelle ville française ?", "qd": "Le Parlement européen ?", "a": [["","Lille"],["","Metz"],["","Lyon"],["","Strasbourg"]], "ok": 3, "say": "Strasbourg !", "level": 0},
+  {"q": "Les Machines de l'île et leur grand éléphant mécanique sont dans quelle ville ?", "qd": "Le grand éléphant mécanique ?", "a": [["","Bordeaux"],["","Rennes"],["","Nantes"],["","Brest"]], "ok": 2, "say": "Nantes, sur l'île de Nantes !", "level": 1},
+  {"q": "La tour surnommée le Crayon, dans le quartier de la Part-Dieu, est dans quelle ville ?", "qd": "La tour « le Crayon » ?", "a": [["","Lyon"],["","Marseille"],["","Grenoble"],["","Toulouse"]], "ok": 0, "say": "Lyon !", "level": 1},
+  {"q": "Le Palais des festivals et son tapis rouge sont dans quelle ville ?", "qd": "Le Palais des festivals ?", "a": [["","Nice"],["","Cannes"],["","Monaco"],["","Deauville"]], "ok": 1, "say": "Cannes !", "level": 1},
+  {"q": "Vulcania, le grand parc des volcans, se trouve près de quelle ville ?", "qd": "Le parc Vulcania ?", "a": [["","Le Puy-en-Velay"],["","Aurillac"],["","Saint-Étienne"],["","Clermont-Ferrand"]], "ok": 3, "say": "Clermont-Ferrand, en Auvergne !", "level": 2},
+  {"q": "La tour CMA CGM, gratte-ciel dessiné par l'architecte Zaha Hadid, est dans quelle ville ?", "qd": "La tour CMA CGM ?", "a": [["","Bordeaux"],["","Lyon"],["","Marseille"],["","Le Havre"]], "ok": 2, "say": "Marseille, face au port !", "level": 3}
+ ],
+ "bonus": {"q": "Dans quelle ville se trouve le musée des Confluences, en forme de nuage de verre ?", "qd": "Dans quelle ville est le musée des Confluences ?"},
+ "accroche": "9 sur 10 ratent la dernière tour",
+ "accroche_dite": "Neuf personnes sur dix ratent la dernière tour !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
