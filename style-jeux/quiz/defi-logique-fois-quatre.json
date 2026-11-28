@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "12", "48", "192"],
+ "options": ["576", "384", "768", "960"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Un génie trouve en 5 secondes",
+ "accroche_pill": "SUITE LOGIQUE",
+ "accroche_dite": "Un génie trouve cette suite logique en cinq secondes !",
+ "question_dite": "Trois, douze, quarante-huit, cent quatre-vingt-douze… Quel nombre vient ensuite ?",
+ "explication": "On multiplie par 4 à chaque fois : 192 × 4 = 768.",
+ "explication_dite": "Sept cent soixante-huit ! On multiplie par quatre à chaque fois : cent quatre-vingt-douze fois quatre, sept cent soixante-huit.",
+ "fin": "Tu as trouvé en combien de secondes ? Dis-le en commentaire !",
+ "fin_ecrite": "Tu avais trouvé ?",
+ "description": "🔢 Suite logique : 3, 12, 48, 192… quel nombre ensuite ? Tu trouves en combien de secondes ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
