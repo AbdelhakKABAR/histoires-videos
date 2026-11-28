@@ -4,7 +4,7 @@
  "banner": "Quiz : les bâtiments modernes",
  "icon": "🏗",
  "symbols": ["🏗","🏙","🏢","🇫🇷","✨","🔺","🐘","🌋","🏛","⭐","🗼","🧭","🎬","✦","🏟","🗺"],
- "description": "🏗 Quiz France : dans quelle ville est chaque bâtiment moderne ? Pyramide du Louvre, grand éléphant… Ton score sur 8 ? 👇 #quiz #apprendresurtiktok #architecture #france #publiostudio",
+ "description": "🏗 Quiz France : dans quelle ville est chaque bâtiment moderne ? Pyramide du Louvre, grand éléphant… Ton score ? 👇 #quiz #apprendresurtiktok #architecture #france #publiostudio",
  "wait": 5,
  "skip_first_level": true,
  "levels": ["facile","normal","difficile","impossible"],
