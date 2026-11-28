@@ -657,6 +657,21 @@
     "Copenhague",
     "Chopin"
    ]
+  },
+  {
+   "lettre": "D",
+   "date": "2026-11-28",
+   "fichier": "episode-lettre-d-2026-11-28-19.json",
+   "reponses": [
+    "Dimanche",
+    "Douche",
+    "Dindon",
+    "Drapeau",
+    "Dumbo",
+    "Dracula",
+    "Doha",
+    "Delacroix"
+   ]
   }
  ]
 }

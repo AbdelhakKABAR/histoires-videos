@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre D",
+ "subject": "Lettre D",
+ "banner": "Quiz lettre D",
+ "mode": "lettre",
+ "letter": "D",
+ "icon": "🧠",
+ "symbols": [
+  "D",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "D",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "D",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre D : toutes les réponses commencent par D ! Du dimanche au drapeau… Ton score sur 8 ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Dis-moi en commentaire laquelle t'a piégé, et abonne-toi !",
+ "questions": [
+  {
+   "q": "Quel jour de la semaine vient juste après le samedi ?",
+   "qd": "Jour qui suit le samedi ?",
+   "answer": "Dimanche",
+   "say": "Dimanche !",
+   "level": 0
+  },
+  {
+   "q": "Où se lave-t-on debout, sous un jet d'eau ?",
+   "qd": "On s'y lave debout sous l'eau ?",
+   "answer": "Douche",
+   "say": "La douche !",
+   "level": 0
+  },
+  {
+   "q": "Quel grand oiseau de la ferme fait glouglou ?",
+   "qd": "Oiseau de la ferme qui fait glouglou ?",
+   "answer": "Dindon",
+   "say": "Le dindon !",
+   "level": 0
+  },
+  {
+   "q": "Quel morceau de tissu aux couleurs d'un pays flotte sur les mairies ?",
+   "qd": "Tissu aux couleurs d'un pays ?",
+   "answer": "Drapeau",
+   "say": "Le drapeau !",
+   "level": 1
+  },
+  {
+   "q": "Quel éléphanteau de Disney vole grâce à ses grandes oreilles ?",
+   "qd": "Éléphant de Disney qui vole ?",
+   "answer": "Dumbo",
+   "say": "Dumbo !",
+   "level": 1
+  },
+  {
+   "q": "Quel célèbre vampire de Transylvanie a été créé par Bram Stoker ?",
+   "qd": "Vampire de Transylvanie ?",
+   "answer": "Dracula",
+   "say": "Dracula !",
+   "level": 1
+  },
+  {
+   "q": "Quelle est la capitale du Qatar ?",
+   "qd": "Capitale du Qatar ?",
+   "answer": "Doha",
+   "say": "Doha !",
+   "level": 2
+  },
+  {
+   "q": "Quel peintre français a peint La Liberté guidant le peuple ?",
+   "qd": "Peintre de La Liberté guidant le peuple ?",
+   "answer": "Delacroix",
+   "say": "Eugène Delacroix !",
+   "level": 3
+  }
+ ],
+ "intro": "Toutes les réponses commencent par la lettre D !",
+ "intro_speed": 0.9,
+ "accroche": "La 8 piège 80 % des gens",
+ "accroche_dite": "La huitième question piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "QUIZ LETTRE D"
+}
