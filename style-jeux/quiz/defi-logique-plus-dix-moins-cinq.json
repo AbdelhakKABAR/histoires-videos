@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["10", "20", "15", "25", "20", "30"],
+ "options": ["35", "40", "25", "22"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "La moitié des gens répondent 40",
+ "accroche_pill": "SUITE LOGIQUE",
+ "accroche_dite": "La moitié des gens se trompent sur cette suite logique !",
+ "question_dite": "Dix, vingt, quinze, vingt-cinq, vingt, trente… Quel nombre vient ensuite ?",
+ "explication": "On ajoute 10, puis on retire 5, à tour de rôle : 30 − 5 = 25.",
+ "explication_dite": "Vingt-cinq ! On ajoute dix, puis on retire cinq, à tour de rôle. Trente moins cinq, vingt-cinq.",
+ "fin": "Tu avais trouvé avant le chrono ? Dis-le en commentaire !",
+ "fin_ecrite": "Tu avais trouvé ?",
+ "description": "🔢 Suite logique : 10, 20, 15, 25, 20, 30… quel nombre ensuite ? Beaucoup tombent dans le piège. Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
