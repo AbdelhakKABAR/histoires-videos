@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre F",
+ "subject": "Lettre F",
+ "banner": "Quiz lettre F",
+ "mode": "lettre",
+ "letter": "F",
+ "icon": "🧠",
+ "symbols": [
+  "F",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "F",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "F",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre F : toutes les réponses commencent par F ! De la fourchette à la flûte… Tu fais un sans-faute ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Dis-moi en commentaire laquelle t'a piégé, et abonne-toi !",
+ "questions": [
+  {
+   "q": "Quel couvert a des dents pour piquer les aliments ?",
+   "qd": "Couvert à dents pour piquer ?",
+   "answer": "Fourchette",
+   "say": "La fourchette !",
+   "level": 0
+  },
+  {
+   "q": "Quels bâtonnets de pomme de terre dorés accompagnent souvent un burger ?",
+   "qd": "Bâtonnets de pomme de terre dorés ?",
+   "answer": "Frites",
+   "say": "Les frites !",
+   "level": 0
+  },
+  {
+   "q": "Qu'est-ce que les pompiers viennent éteindre ?",
+   "qd": "Ce que les pompiers éteignent ?",
+   "answer": "Feu",
+   "say": "Le feu !",
+   "level": 0
+  },
+  {
+   "q": "Quel instrument à vent existe en version traversière ou à bec ?",
+   "qd": "Instrument traversière ou à bec ?",
+   "answer": "Flûte",
+   "say": "La flûte !",
+   "level": 1
+  },
+  {
+   "q": "Quel petit renard du désert a d'immenses oreilles ?",
+   "qd": "Petit renard du désert aux grandes oreilles ?",
+   "answer": "Fennec",
+   "say": "Le fennec !",
+   "level": 1
+  },
+  {
+   "q": "Quel célèbre volcan enneigé est le plus haut sommet du Japon ?",
+   "qd": "Plus haut volcan du Japon ?",
+   "answer": "Fuji",
+   "say": "Le mont Fuji !",
+   "level": 1
+  },
+  {
+   "q": "Quelle danse espagnole d'Andalousie se danse avec des claquements de talons ?",
+   "qd": "Danse andalouse aux claquements de talons ?",
+   "answer": "Flamenco",
+   "say": "Le flamenco !",
+   "level": 2
+  },
+  {
+   "q": "Quel physicien français a montré la rotation de la Terre avec un pendule au Panthéon ?",
+   "qd": "Son pendule au Panthéon prouve que la Terre tourne ?",
+   "answer": "Foucault",
+   "say": "Léon Foucault !",
+   "level": 3
+  }
+ ],
+ "intro": "Toutes les réponses commencent par la lettre F !",
+ "intro_speed": 0.9,
+ "accroche": "La 8e piège presque tout le monde",
+ "accroche_dite": "La huitième question piège presque tout le monde !",
+ "accroche_pill": "QUIZ LETTRE F"
+}
