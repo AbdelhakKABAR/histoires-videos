@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre E",
+ "subject": "Lettre E",
+ "banner": "Quiz lettre E",
+ "mode": "lettre",
+ "letter": "E",
+ "icon": "🧠",
+ "symbols": [
+  "E",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "E",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "E",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre E : toutes les réponses commencent par E ! De l'été à l'enveloppe… Tu as eu combien sur 8 ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi !",
+ "questions": [
+  {
+   "q": "Quelle saison vient juste après le printemps ?",
+   "qd": "Saison après le printemps ?",
+   "answer": "Été",
+   "say": "L'été !",
+   "level": 0
+  },
+  {
+   "q": "Quel liquide coule du robinet quand on l'ouvre ?",
+   "qd": "Liquide qui sort du robinet ?",
+   "answer": "Eau",
+   "say": "L'eau !",
+   "level": 0
+  },
+  {
+   "q": "Quel bâtiment chrétien a souvent un clocher ?",
+   "qd": "Bâtiment religieux avec un clocher ?",
+   "answer": "Église",
+   "say": "L'église !",
+   "level": 0
+  },
+  {
+   "q": "Dans quoi glisse-t-on une lettre avant de la poster ?",
+   "qd": "On y glisse une lettre à poster ?",
+   "answer": "Enveloppe",
+   "say": "L'enveloppe !",
+   "level": 1
+  },
+  {
+   "q": "Quelle pâtisserie allongée est fourrée de crème au chocolat ou au café ?",
+   "qd": "Pâtisserie allongée au chocolat ou au café ?",
+   "answer": "Éclair",
+   "say": "L'éclair !",
+   "level": 1
+  },
+  {
+   "q": "Quel pays d'Amérique du Sud porte le nom d'une ligne imaginaire de la Terre ?",
+   "qd": "Pays d'Amérique du Sud nommé d'après une ligne ?",
+   "answer": "Équateur",
+   "say": "L'Équateur !",
+   "level": 1
+  },
+  {
+   "q": "Quel grand oiseau d'Australie court très vite mais ne vole pas ?",
+   "qd": "Grand oiseau d'Australie qui ne vole pas ?",
+   "answer": "Émeu",
+   "say": "L'émeu !",
+   "level": 2
+  },
+  {
+   "q": "Quel mot Archimède aurait-il crié en sortant de son bain ?",
+   "qd": "Mot crié par Archimède dans son bain ?",
+   "answer": "Eurêka",
+   "say": "Eurêka !",
+   "level": 3
+  }
+ ],
+ "intro": "Toutes les réponses commencent par la lettre E !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 10 fait un sans-faute",
+ "accroche_dite": "Seule une personne sur dix fait un sans-faute !",
+ "accroche_pill": "QUIZ LETTRE E"
+}
