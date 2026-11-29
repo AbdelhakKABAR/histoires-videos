@@ -102,6 +102,7 @@
   "2, 12, 30, 56, 90 → 132 (produits de deux nombres qui se suivent : 1×2, 3×4, 5×6…)",
   "3, 8, 15, 24, 35 → 48 (on ajoute 5, 7, 9, 11, 13 : carrés moins 1)",
   "2, 4, 8, 14, 22 → 32 (on ajoute 2, 4, 6, 8, 10 : les pairs)",
-  "3, 12, 48, 192 → 768 (on multiplie par 4)"
+  "3, 12, 48, 192 → 768 (on multiplie par 4)",
+  "B, F, J, N, R → V (on avance de 4 lettres dans l'alphabet)"
  ]
 }

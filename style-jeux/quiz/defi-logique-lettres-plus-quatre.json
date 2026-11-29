@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["B", "F", "J", "N", "R"],
+ "options": ["T", "U", "V", "W"],
+ "ok": 2,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "9 personnes sur 10 disent U",
+ "accroche_pill": "SUITE LOGIQUE",
+ "accroche_dite": "Neuf personnes sur dix répondent U à cette suite logique. Et toi ?",
+ "question_dite": "B, F, J, N, R… Quelle lettre vient ensuite ?",
+ "explication": "On avance de 4 lettres dans l'alphabet : R (18e) + 4 = V (22e).",
+ "explication_dite": "La lettre V ! On avance de quatre lettres à chaque fois dans l'alphabet : après R, on saute S, T et U, et on arrive à V.",
+ "fin": "Tu avais trouvé V ? Dis-le en commentaire !",
+ "fin_ecrite": "Tu avais trouvé ?",
+ "description": "🔤 Suite logique : B, F, J, N, R… quelle lettre ensuite ? Tu trouves avant la fin du chrono ? 👇 #suitelogique #quizz #alphabet #enigme #publiostudio"
+}
