@@ -1,0 +1,26 @@
+{
+ "title": "La ville de chaque série télé",
+ "subject": "Séries télé",
+ "banner": "Quiz France : les séries télé",
+ "icon": "📺",
+ "symbols": ["📺","🎬","🎥","🍿","⭐","🗼","🇫🇷","🎞","📽","✨","🏙","🎭","📍","🌅","🕵","🗺"],
+ "description": "📺 Quiz France : dans quelle ville se passe chaque série télé ? Plus belle la vie, Un si grand soleil… Ton score sur 4 ? 👇 #quiz #testculturegenerale #series #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Dis-moi en commentaire ta série préférée, et abonne-toi !",
+ "questions": [
+  {"q": "Quiz séries télé ! Dans quelle ville se passe Plus belle la vie ?", "qd": "Plus belle la vie ?", "a": [["","Nice"],["","Marseille"],["","Toulon"],["","Montpellier"]], "ok": 1, "say": "Marseille, dans le quartier du Mistral !", "level": 0},
+  {"q": "Dans quelle ville enquête Morgane, l'héroïne de la série HPI ?", "qd": "La série HPI ?", "a": [["","Lille"],["","Paris"],["","Lyon"],["","Bordeaux"]], "ok": 0, "say": "Lille !", "level": 0},
+  {"q": "Dans quelle ville se passe la série Demain nous appartient ?", "qd": "Demain nous appartient ?", "a": [["","Arcachon"],["","La Rochelle"],["","Biarritz"],["","Sète"]], "ok": 3, "say": "Sète, dans l'Hérault !", "level": 0},
+  {"q": "Dans quelle ville se passe la série Un si grand soleil ?", "qd": "Un si grand soleil ?", "a": [["","Perpignan"],["","Nîmes"],["","Montpellier"],["","Avignon"]], "ok": 2, "say": "Montpellier !", "level": 1},
+  {"q": "Dans quel port se passe la série Deux flics sur les docks ?", "qd": "Deux flics sur les docks ?", "a": [["","Brest"],["","Le Havre"],["","Dunkerque"],["","Marseille"]], "ok": 1, "say": "Le Havre !", "level": 1},
+  {"q": "Dans quelle ville enquête la commandante de la série Cassandre ?", "qd": "La série Cassandre ?", "a": [["","Grenoble"],["","Chambéry"],["","Lyon"],["","Annecy"]], "ok": 3, "say": "Annecy, en Haute-Savoie !", "level": 1},
+  {"q": "Dans quelle ville travaille le médecin légiste de la série César Wagner ?", "qd": "La série César Wagner ?", "a": [["","Strasbourg"],["","Metz"],["","Colmar"],["","Nancy"]], "ok": 0, "say": "Strasbourg !", "level": 2},
+  {"q": "Dans quelle ville se passe la série Commissaire Magellan ?", "qd": "Commissaire Magellan ?", "a": [["","Quimper"],["","Vannes"],["","Saint-Malo"],["","Cherbourg"]], "ok": 2, "say": "Saint-Malo, en Bretagne !", "level": 3}
+ ],
+ "bonus": {"q": "Dans quelle ville se passe la série Caïn, avec son capitaine en fauteuil roulant ?", "qd": "Dans quelle ville se passe la série Caïn ?"},
+ "accroche": "La dernière série piège 80 %",
+ "accroche_dite": "Quatre-vingts pour cent des gens ratent la dernière série !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
