@@ -1,0 +1,26 @@
+{
+ "title": "Le pays de chaque grand explorateur",
+ "subject": "Histoire",
+ "banner": "Quiz : les explorateurs",
+ "icon": "🧭",
+ "symbols": ["🧭","⛵","🗺","🌍","🚀","🏔","🌐","⭐","🔭","🐪","🧊","🌎","✦","⚓","🌕","🏝"],
+ "description": "🧭 Quiz Monde : le pays de chaque grand explorateur ? Christophe Colomb, Marco Polo… Ton score ? Et la question bonus ? 👇 #quiz #apprendresurtiktok #histoire #monde #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi !",
+ "questions": [
+  {"q": "Quiz explorateurs ! Christophe Colomb a atteint l'Amérique en 1492 pour le compte de quel pays ?", "qd": "Christophe Colomb, en 1492 ?", "a": [["","Portugal"],["","Espagne"],["","France"],["","Angleterre"]], "ok": 1, "say": "L'Espagne, pour les Rois catholiques !", "level": 0},
+  {"q": "Neil Armstrong, le premier homme à marcher sur la Lune, était de quel pays ?", "qd": "Neil Armstrong ?", "a": [["","Russie"],["","Royaume-Uni"],["","Canada"],["","États-Unis"]], "ok": 3, "say": "Les États-Unis !", "level": 0},
+  {"q": "Youri Gagarine, le premier homme dans l'espace, venait de quel pays ?", "qd": "Youri Gagarine ?", "a": [["","URSS"],["","États-Unis"],["","Chine"],["","Allemagne"]], "ok": 0, "say": "L'Union soviétique !", "level": 0},
+  {"q": "Marco Polo, le marchand de Venise parti jusqu'en Chine, est né dans quel pays actuel ?", "qd": "Marco Polo ?", "a": [["","Espagne"],["","Grèce"],["","Italie"],["","Portugal"]], "ok": 2, "say": "L'Italie, à Venise !", "level": 1},
+  {"q": "Vasco de Gama, le premier à rejoindre l'Inde par la mer, était de quel pays ?", "qd": "Vasco de Gama ?", "a": [["","Portugal"],["","Espagne"],["","Pays-Bas"],["","France"]], "ok": 0, "say": "Le Portugal !", "level": 1},
+  {"q": "Roald Amundsen, le premier homme au pôle Sud, était de quel pays ?", "qd": "Roald Amundsen ?", "a": [["","Suède"],["","Danemark"],["","Islande"],["","Norvège"]], "ok": 3, "say": "La Norvège !", "level": 1},
+  {"q": "Edmund Hillary, premier au sommet de l'Everest en 1953, était de quel pays ?", "qd": "Edmund Hillary ?", "a": [["","Australie"],["","Nouvelle-Zélande"],["","Royaume-Uni"],["","Canada"]], "ok": 1, "say": "La Nouvelle-Zélande !", "level": 2},
+  {"q": "Ibn Battûta, le plus grand voyageur du Moyen Âge, est né dans quel pays actuel ?", "qd": "Ibn Battûta ?", "a": [["","Égypte"],["","Turquie"],["","Maroc"],["","Tunisie"]], "ok": 2, "say": "Le Maroc, à Tanger !", "level": 3}
+ ],
+ "bonus": {"q": "Quel explorateur français a exploré le Canada et le fleuve Saint-Laurent en 1534 ?", "qd": "Qui a exploré le Canada en 1534 ?"},
+ "accroche": "Personne ne trouve le dernier explorateur",
+ "accroche_dite": "Personne ne trouve le dernier explorateur !",
+ "accroche_pill": "SPÉCIAL MONDE"
+}
