@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre G",
+ "subject": "Lettre G",
+ "banner": "Quiz lettre G",
+ "mode": "lettre",
+ "letter": "G",
+ "icon": "🧠",
+ "symbols": [
+  "G",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "G",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "G",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre G : toutes les réponses commencent par G ! De la glace à la Guadeloupe… Tu fais combien ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi !",
+ "questions": [
+  {
+   "q": "Quel dessert froid se mange souvent dans un cornet ?",
+   "qd": "Dessert froid dans un cornet ?",
+   "answer": "Glace",
+   "say": "La glace !",
+   "level": 0
+  },
+  {
+   "q": "Quel animal vert saute et coasse au bord de la mare ?",
+   "qd": "Animal vert qui coasse ?",
+   "answer": "Grenouille",
+   "say": "La grenouille !",
+   "level": 0
+  },
+  {
+   "q": "Que met-on sur ses mains quand il fait très froid ?",
+   "qd": "Sur les mains quand il fait froid ?",
+   "answer": "Gants",
+   "say": "Les gants !",
+   "level": 0
+  },
+  {
+   "q": "Quelle île française des Antilles a la forme d'un papillon ?",
+   "qd": "Île des Antilles en forme de papillon ?",
+   "answer": "Guadeloupe",
+   "say": "La Guadeloupe !",
+   "level": 1
+  },
+  {
+   "q": "Quel sport olympique se pratique à la poutre et aux barres asymétriques ?",
+   "qd": "Sport de la poutre et des barres ?",
+   "answer": "Gymnastique",
+   "say": "La gymnastique !",
+   "level": 1
+  },
+  {
+   "q": "Quel félin tacheté est l'animal terrestre le plus rapide du monde ?",
+   "qd": "Animal terrestre le plus rapide ?",
+   "answer": "Guépard",
+   "say": "Le guépard !",
+   "level": 1
+  },
+  {
+   "q": "Quel grand fleuve sacré de l'Inde traverse la ville de Bénarès ?",
+   "qd": "Fleuve sacré de l'Inde ?",
+   "answer": "Gange",
+   "say": "Le Gange !",
+   "level": 2
+  },
+  {
+   "q": "Quel architecte a imaginé la Sagrada Família, à Barcelone ?",
+   "qd": "Architecte de la Sagrada Família ?",
+   "answer": "Gaudí",
+   "say": "Antoni Gaudí !",
+   "level": 3
+  }
+ ],
+ "intro": "Toutes les réponses commencent par la lettre G !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière bloque 80 % des gens",
+ "accroche_dite": "La dernière question bloque quatre-vingts pour cent des gens !",
+ "accroche_pill": "QUIZ LETTRE G"
+}
