@@ -104,6 +104,7 @@
   "2, 4, 8, 14, 22 → 32 (on ajoute 2, 4, 6, 8, 10 : les pairs)",
   "3, 12, 48, 192 → 768 (on multiplie par 4)",
   "B, F, J, N, R → V (on avance de 4 lettres dans l'alphabet)",
-  "10, 20, 15, 25, 20, 30 → 25 (alternance +10 puis −5)"
+  "10, 20, 15, 25, 20, 30 → 25 (alternance +10 puis −5)",
+  "7, 10, 16, 28, 52 → 100 (l'écart double : +3, +6, +12, +24, +48)"
  ]
 }
