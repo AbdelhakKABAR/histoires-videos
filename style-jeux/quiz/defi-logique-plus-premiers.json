@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "3", "6", "11", "18"],
+ "options": ["27", "29", "31", "25"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Les écarts cachent un secret",
+ "accroche_pill": "SUITE LOGIQUE",
+ "accroche_dite": "Les écarts de cette suite logique cachent un secret. Sauras-tu le voir ?",
+ "question_dite": "Un, trois, six, onze, dix-huit… Quel nombre vient ensuite ?",
+ "explication": "On ajoute les nombres premiers : +2, +3, +5, +7, puis +11 → 29.",
+ "explication_dite": "Vingt-neuf ! On ajoute les nombres premiers : deux, trois, cinq, sept, puis onze. Dix-huit plus onze, vingt-neuf.",
+ "fin": "Tu avais vu les nombres premiers ? Dis-le en commentaire !",
+ "fin_ecrite": "Tu avais trouvé ?",
+ "description": "🔢 Suite logique : 1, 3, 6, 11, 18… quel nombre ensuite ? Un indice : regarde les écarts. Ta réponse ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
