@@ -1,0 +1,26 @@
+{
+ "title": "Le département de chaque station balnéaire",
+ "subject": "Géographie",
+ "banner": "Quiz : les stations balnéaires",
+ "icon": "🏖",
+ "symbols": ["🏖","🌊","⛱","🇫🇷","☀","🐚","⛵","🦀","🏝","⭐","🗼","🧭","🌅","✦","🏄","🗺"],
+ "description": "🏖 Quiz France : dans quel département est chaque station balnéaire ? Deauville, Saint-Tropez… Ton score ? Et la question bonus ? 👇 #quiz #testculturegenerale #geographie #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et ta réponse à la question bonus !",
+ "questions": [
+  {"q": "Quiz France, les stations balnéaires ! Deauville, sur la côte normande, est dans quel département ?", "qd": "Deauville ?", "a": [["","Gironde"],["","Var"],["","Calvados"],["","Hérault"]], "ok": 2, "say": "Le Calvados, en Normandie !", "level": 0},
+  {"q": "Biarritz, la station du surf, est dans quel département ?", "qd": "Biarritz ?", "a": [["","Bas-Rhin"],["","Pyrénées-Atlantiques"],["","Manche"],["","Nord"]], "ok": 1, "say": "Les Pyrénées-Atlantiques, au Pays basque !", "level": 0},
+  {"q": "Cannes, la ville du festival, est dans quel département ?", "qd": "Cannes ?", "a": [["","Alpes-Maritimes"],["","Finistère"],["","Calvados"],["","Somme"]], "ok": 0, "say": "Les Alpes-Maritimes !", "level": 0},
+  {"q": "Saint-Tropez est dans quel département ?", "qd": "Saint-Tropez ?", "a": [["","Alpes-Maritimes"],["","Bouches-du-Rhône"],["","Hérault"],["","Var"]], "ok": 3, "say": "Le Var !", "level": 1},
+  {"q": "La Baule et sa grande plage sont dans quel département ?", "qd": "La Baule ?", "a": [["","Morbihan"],["","Loire-Atlantique"],["","Vendée"],["","Finistère"]], "ok": 1, "say": "La Loire-Atlantique !", "level": 1},
+  {"q": "Arcachon, près de la dune du Pilat, est dans quel département ?", "qd": "Arcachon ?", "a": [["","Landes"],["","Charente-Maritime"],["","Gironde"],["","Pyrénées-Atlantiques"]], "ok": 2, "say": "La Gironde !", "level": 1},
+  {"q": "Le Touquet-Paris-Plage est dans quel département ?", "qd": "Le Touquet ?", "a": [["","Pas-de-Calais"],["","Somme"],["","Nord"],["","Seine-Maritime"]], "ok": 0, "say": "Le Pas-de-Calais !", "level": 2},
+  {"q": "Dinard, sur la côte d'Émeraude, en face de Saint-Malo, est dans quel département ?", "qd": "Dinard ?", "a": [["","Côtes-d'Armor"],["","Ille-et-Vilaine"],["","Manche"],["","Finistère"]], "ok": 1, "say": "L'Ille-et-Vilaine, comme Saint-Malo !", "level": 3}
+ ],
+ "bonus": {"q": "Étretat et ses célèbres falaises sont dans quel département ?", "qd": "Étretat est dans quel département ?"},
+ "accroche": "1 Français sur 5 trouve la dernière",
+ "accroche_dite": "Seul un Français sur cinq trouve la dernière !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
