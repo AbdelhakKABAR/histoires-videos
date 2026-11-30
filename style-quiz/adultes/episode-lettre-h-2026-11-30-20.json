@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre H",
+ "subject": "Lettre H",
+ "banner": "Quiz lettre H",
+ "mode": "lettre",
+ "letter": "H",
+ "icon": "🧠",
+ "symbols": [
+  "H",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "H",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "H",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre H : toutes les réponses commencent par H ! De l'hiver à l'Himalaya… Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Dis-moi ton score en commentaire, et abonne-toi !",
+ "questions": [
+  {
+   "q": "Quelle est la saison la plus froide de l'année ?",
+   "qd": "Saison la plus froide ?",
+   "answer": "Hiver",
+   "say": "L'hiver !",
+   "level": 0
+  },
+  {
+   "q": "Quel petit animal couvert de piquants se met en boule ?",
+   "qd": "Animal à piquants qui se met en boule ?",
+   "answer": "Hérisson",
+   "say": "Le hérisson !",
+   "level": 0
+  },
+  {
+   "q": "Quel petit rongeur garde sa nourriture dans ses joues ?",
+   "qd": "Rongeur qui stocke dans ses joues ?",
+   "answer": "Hamster",
+   "say": "Le hamster !",
+   "level": 0
+  },
+  {
+   "q": "Dans quelle chaîne de montagnes se trouve l'Everest ?",
+   "qd": "Chaîne de montagnes de l'Everest ?",
+   "answer": "Himalaya",
+   "say": "L'Himalaya !",
+   "level": 1
+  },
+  {
+   "q": "Quelle fête du 31 octobre se célèbre avec des citrouilles ?",
+   "qd": "Fête du 31 octobre avec citrouilles ?",
+   "answer": "Halloween",
+   "say": "Halloween !",
+   "level": 1
+  },
+  {
+   "q": "Quel engin volant décolle à la verticale grâce à ses pales ?",
+   "qd": "Engin volant qui décolle à la verticale ?",
+   "answer": "Hélicoptère",
+   "say": "L'hélicoptère !",
+   "level": 1
+  },
+  {
+   "q": "Quelle est la capitale de l'État américain d'Hawaï ?",
+   "qd": "Capitale de l'État d'Hawaï ?",
+   "answer": "Honolulu",
+   "say": "Honolulu !",
+   "level": 2
+  },
+  {
+   "q": "Quel dieu grec, messager des dieux, porte des sandales ailées ?",
+   "qd": "Dieu grec messager aux sandales ailées ?",
+   "answer": "Hermès",
+   "say": "Hermès !",
+   "level": 3
+  }
+ ],
+ "intro": "Toutes les réponses commencent par la lettre H !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 20 trouve la dernière",
+ "accroche_dite": "Seule une personne sur vingt trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE H"
+}
