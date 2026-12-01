@@ -6,7 +6,7 @@
  "letter": "J",
  "icon": "🧠",
  "symbols": ["J","A","B","C","?","!","★","✦","J","Z","M","?","●","◆","J","✧"],
- "description": "🔤 Quiz lettre J : toutes les réponses commencent par J ! De la jupe à la Joconde… La 8 fait tomber presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "description": "🔤 Quiz lettre J : toutes les réponses commencent par J ! De la jupe à la Joconde… La dernière fait tomber presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
  "wait": 5,
  "skip_first_level": true,
  "levels": ["facile","normal","difficile","impossible"],
@@ -23,7 +23,7 @@
  ],
  "intro": "Toutes les réponses commencent par la lettre J !",
  "intro_speed": 0.9,
- "accroche": "La 8 piège presque tout le monde",
- "accroche_dite": "La question huit piège presque tout le monde !",
+ "accroche": "La dernière piège presque tout le monde",
+ "accroche_dite": "La dernière question piège presque tout le monde !",
  "accroche_pill": "QUIZ LETTRE J"
 }
