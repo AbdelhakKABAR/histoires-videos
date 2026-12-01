@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre J",
+ "subject": "Lettre J",
+ "banner": "Quiz lettre J",
+ "mode": "lettre",
+ "letter": "J",
+ "icon": "🧠",
+ "symbols": ["J","A","B","C","?","!","★","✦","J","Z","M","?","●","◆","J","✧"],
+ "description": "🔤 Quiz lettre J : toutes les réponses commencent par J ! De la jupe à la Joconde… La 8 fait tomber presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel vêtement, porté par les femmes, couvre la taille et les jambes sans les séparer ?", "qd": "Vêtement qui ne sépare pas les jambes ?", "answer": "Jupe", "say": "La jupe !", "level": 0},
+  {"q": "Dans quelle forêt grandit Mowgli, élevé par les loups ?", "qd": "La forêt où grandit Mowgli ?", "answer": "Jungle", "say": "La jungle !", "level": 0},
+  {"q": "Quelle boisson obtient-on en pressant une orange ?", "qd": "Ce qu'on boit en pressant une orange ?", "answer": "Jus", "say": "Le jus !", "level": 0},
+  {"q": "Quel célèbre portrait de Léonard de Vinci est exposé au Louvre ?", "qd": "Portrait de Léonard de Vinci au Louvre ?", "answer": "Joconde", "say": "La Joconde !", "level": 1},
+  {"q": "Quelle fleur jaune du printemps ressemble au narcisse ?", "qd": "Fleur jaune cousine du narcisse ?", "answer": "Jonquille", "say": "La jonquille !", "level": 1},
+  {"q": "Quelle épreuve d'athlétisme consiste à lancer une longue lance ?", "qd": "Épreuve où l'on lance une longue lance ?", "answer": "Javelot", "say": "Le javelot !", "level": 1},
+  {"q": "Comment appelle-t-on le cavalier qui monte les chevaux de course ?", "qd": "Cavalier des chevaux de course ?", "answer": "Jockey", "say": "Le jockey !", "level": 2},
+  {"q": "Quel dieu romain à deux visages a donné son nom au mois de janvier ?", "qd": "Dieu romain à deux visages de janvier ?", "answer": "Janus", "say": "Janus !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre J !",
+ "intro_speed": 0.9,
+ "accroche": "La 8 piège presque tout le monde",
+ "accroche_dite": "La question huit piège presque tout le monde !",
+ "accroche_pill": "QUIZ LETTRE J"
+}
