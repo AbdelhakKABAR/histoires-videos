@@ -1,0 +1,26 @@
+{
+ "title": "La ville de chaque héros de roman",
+ "subject": "Littérature",
+ "banner": "Quiz France : les héros de roman",
+ "icon": "📚",
+ "symbols": ["📚","📖","🖋","🏰","⚔","🔔","🎩","🗝","⛵","🇫🇷","✨","📜","🕯","🎭","⭐","🗼"],
+ "description": "📚 Quiz France : dans quelle ville vit chaque héros de roman ? De Quasimodo à Arsène Lupin… Ton score ? 👇 Et la question bonus ? #quiz #culturegenerale #litterature #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Dis-moi en commentaire quel héros t'a piégé, et abonne-toi !",
+ "questions": [
+  {"q": "Quiz France, les héros de roman ! Quasimodo, le sonneur de cloches de Notre-Dame, vit dans quelle ville ?", "qd": "Quasimodo vit dans quelle ville ?", "a": [["","Lyon"],["","Reims"],["","Paris"],["","Rouen"]], "ok": 2, "say": "Paris, à Notre-Dame !", "level": 0},
+  {"q": "Edmond Dantès, le futur comte de Monte-Cristo, est enfermé au château d'If, au large de quelle ville ?", "qd": "Le château d'If de Monte-Cristo ?", "a": [["","Marseille"],["","Toulon"],["","Nice"],["","Brest"]], "ok": 0, "say": "Marseille !", "level": 0},
+  {"q": "Tartarin, le héros d'Alphonse Daudet, vient de quelle ville ?", "qd": "Tartarin vient de quelle ville ?", "a": [["","Avignon"],["","Arles"],["","Nîmes"],["","Tarascon"]], "ok": 3, "say": "Tarascon ! Tartarin de Tarascon.", "level": 0},
+  {"q": "Dans L'Aiguille creuse, le repaire secret d'Arsène Lupin se trouve dans quelle ville ?", "qd": "L'Aiguille creuse d'Arsène Lupin ?", "a": [["","Deauville"],["","Étretat"],["","Dieppe"],["","Honfleur"]], "ok": 1, "say": "Étretat, en Normandie !", "level": 1},
+  {"q": "Dans Les Trois Mousquetaires, quelle ville est assiégée par l'armée du roi ?", "qd": "La ville assiégée des Trois Mousquetaires ?", "a": [["","Bordeaux"],["","Nantes"],["","La Rochelle"],["","Calais"]], "ok": 2, "say": "La Rochelle !", "level": 1},
+  {"q": "Dans Les Misérables, Jean Valjean a passé dix-neuf ans au bagne de quelle ville ?", "qd": "Le bagne de Jean Valjean ?", "a": [["","Toulon"],["","Brest"],["","Cayenne"],["","Rochefort"]], "ok": 0, "say": "Toulon !", "level": 1},
+  {"q": "Le roman La Peste, d'Albert Camus, se déroule dans quelle ville ?", "qd": "La Peste de Camus se passe où ?", "a": [["","Alger"],["","Tunis"],["","Marseille"],["","Oran"]], "ok": 3, "say": "Oran, en Algérie !", "level": 2},
+  {"q": "Dans Les Misérables, la petite Cosette vit chez les Thénardier, dans quelle ville ?", "qd": "Cosette chez les Thénardier ?", "a": [["","Montreuil"],["","Montfermeil"],["","Montmartre"],["","Montargis"]], "ok": 1, "say": "Montfermeil !", "level": 3}
+ ],
+ "bonus": {"q": "Dans quelle région de France vit Astérix le Gaulois ?", "qd": "Dans quelle région vit Astérix ?"},
+ "accroche": "Seul un vrai lecteur a tout bon",
+ "accroche_dite": "Seul un vrai lecteur a tout bon !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
