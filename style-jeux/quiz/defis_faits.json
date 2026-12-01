@@ -42,7 +42,8 @@
   "PYRAMIDE",
   "ÉLÉPHANT",
   "RATATOUILLE",
-  "LAVANDE"
+  "LAVANDE",
+  "RACLETTE"
  ],
  "suites": [
   "1, 11, 21, 1211, 111221 (suite de Conway)",

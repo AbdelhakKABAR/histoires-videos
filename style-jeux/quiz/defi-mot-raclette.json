@@ -1,0 +1,22 @@
+{
+ "format": "mot",
+ "titre": "MOT MYSTÈRE",
+ "niveau": "NIVEAU : DIFFICILE",
+ "mot": "RACLETTE",
+ "categorie": "Une spécialité gourmande",
+ "categorie_dite": "Mot mystère. Catégorie : une spécialité gourmande.",
+ "accroche": "Seulement 1 % trouvent avec 1 indice",
+ "accroche_pill": "MOT MYSTÈRE",
+ "accroche_dite": "Mot mystère : seulement un pour cent des gens le trouvent avec un seul indice !",
+ "indices": [
+  "On en mange surtout en hiver.",
+  "On la partage souvent entre amis, autour de la table.",
+  "On la sert avec des pommes de terre et de la charcuterie.",
+  "Il faut un appareil avec de petits poêlons.",
+  "C'est un fromage qu'on fait fondre."
+ ],
+ "lettres_donnees": 1,
+ "dire": "Raclette",
+ "explication": "La raclette, le fromage fondu des soirées d'hiver, de Suisse et de Savoie.",
+ "description": "🧀 Mot mystère : une spécialité gourmande en 5 indices. Tu l'as trouvée au combien ? Dis-le en commentaire 👇 #motmystere #culturegenerale #cuisine #fromage #publiostudio"
+}
