@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 63",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "5",
+  "11",
+  "20",
+  "32"
+ ],
+ "options": [
+  "47",
+  "44",
+  "45",
+  "50"
+ ],
+ "ok": 0,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 44. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 63",
+ "accroche_dite": "Suite numéro soixante-trois : beaucoup répondent quarante-quatre. Et toi ?",
+ "question_dite": "Deux, cinq, onze, vingt, trente-deux… Quel nombre vient ensuite ?",
+ "explication": "On ajoute 3, 6, 9, 12, puis 15 (les multiples de 3) : 32 + 15 = 47.",
+ "explication_dite": "Quarante-sept ! On ajoute trois, six, neuf, douze, puis quinze.",
+ "fin": "Tu avais dit quarante-quatre ? Commente, et abonne-toi pour la suite numéro soixante-quatre !",
+ "fin_ecrite": "Abonne-toi pour la n° 64 !",
+ "description": "🔢 Suite logique n° 63 : 2, 5, 11, 20, 32… quel nombre ensuite ? Beaucoup répondent 44. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
