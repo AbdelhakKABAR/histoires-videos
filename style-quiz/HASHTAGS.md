@@ -1,4 +1,24 @@
-# 📈 MISE À JOUR 18 nov. 2026 (demande de l'utilisateur, d'après voir_stats) — PRIORITAIRE, remplace celle du 12 nov.
+# 🎯 MISE À JOUR 1er déc. 2026 (demande de l'utilisateur : OBJECTIF 10 000 ABONNÉS par plateforme) — PRIORITAIRE, remplace le programme du 18 nov.
+Départ (1er déc.) : TikTok 915, YouTube 34, Instagram 38 abonnés (suivi : style-quiz/planning/suivi_abonnes.json).
+Stats 27 nov.-1er déc. : suite logique ≈ 424 vues TikTok / 177 YouTube et presque tous les commentaires ; quiz lettre ≈ 327 / 171 ;
+quiz France ≈ 400 / 105 ; quiz Monde et mot mystère ≈ 15-18 vues TikTok, 55 YouTube.
+1. PROGRAMME (planifier.py le fait seul) : 6 vidéos par jour = 3 suites logiques (dont 18 h et 22 h), 2 quiz lettre, 1 quiz France.
+   Mot mystère et quiz Monde RETIRÉS du programme. Horaires inchangés (9 h à 22 h, minutes au hasard). Facebook toujours en pause.
+2. SÉRIES NUMÉROTÉES (pour donner une raison de s'abonner) :
+   - Suite logique : numéro N = nombre d'entrées de "suites" dans style-jeux/quiz/defis_faits.json AVANT d'ajouter la nouvelle, + 1
+     (au 1er déc. : 62 faites → la prochaine est la n° 63). La description commence par « 🔢 Suite logique n° N : … ».
+   - Quiz lettre : la description garde « Quiz lettre X : … ».
+3. APPEL À L'ABONNEMENT, dit par la voix à la fin de CHAQUE vidéo (court, varier la formule) :
+   - Suite logique, champ "fin" : question + abonnement + annonce de la suivante, ex. « Tu avais trouvé ? Dis-le en commentaire,
+     et abonne-toi : la suite numéro soixante-quatre arrive bientôt ! » (nombres en lettres ; durée toujours 30 à 45 s).
+   - Quiz lettre / France, champ "outro" : « Écris ton score en commentaire, et abonne-toi pour la lettre suivante ! »,
+     « … abonne-toi, un nouveau quiz arrive toutes les trois heures ! ».
+4. COMMENTAIRES (les suites avec un piège font 6-7 commentaires contre 0-1) : chaque suite logique a une option-piège
+   plausible, et l'accroche ou la description le dit (« Beaucoup répondent 44. Et toi ? », « Le piège est à côté de la bonne réponse »).
+   Niveau : difficile mais trouvable (DEFIS.md), une seule règle.
+5. BILAN : chaque dimanche (tâche programmée « Bilan hebdo ») : voir_stats, mise à jour de suivi_abonnes.json, ajustement du mélange.
+
+# 📈 MISE À JOUR 18 nov. 2026 (demande de l'utilisateur, d'après voir_stats) — mélange des types REMPLACÉ par la mise à jour du 1er déc. (le reste vaut toujours)
 - 6 vidéos par jour (plus 12), RIEN la nuit : créneaux vers 9 h, 12 h, 15 h, 18 h, 20 h, 22 h, minutes au hasard (planifier.py le fait seul).
 - Types : 2 suites logiques, 2 quiz lettre, 1 quiz France, 1 quiz Monde OU mot mystère (un jour sur deux).
   Logique et lettre = meilleurs scores (YouTube 923 / 222 vues, Instagram ≈ 220, TikTok ≈ 100) → placés le soir 18-22 h.
