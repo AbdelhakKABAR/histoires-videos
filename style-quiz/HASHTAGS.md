@@ -16,7 +16,7 @@ quiz France ≈ 400 / 105 ; quiz Monde et mot mystère ≈ 15-18 vues TikTok, 55
 4. COMMENTAIRES (les suites avec un piège font 6-7 commentaires contre 0-1) : chaque suite logique a une option-piège
    plausible, et l'accroche ou la description le dit (« Beaucoup répondent 44. Et toi ? », « Le piège est à côté de la bonne réponse »).
    Niveau : difficile mais trouvable (DEFIS.md), une seule règle.
-5. BILAN : chaque dimanche (tâche programmée « Bilan hebdo ») : voir_stats, mise à jour de suivi_abonnes.json, ajustement du mélange.
+5. BILAN : chaque dimanche : voir_stats, mise à jour de suivi_abonnes.json, ajustement du mélange.
 
 # 📈 MISE À JOUR 18 nov. 2026 (demande de l'utilisateur, d'après voir_stats) — mélange des types REMPLACÉ par la mise à jour du 1er déc. (le reste vaut toujours)
 - 6 vidéos par jour (plus 12), RIEN la nuit : créneaux vers 9 h, 12 h, 15 h, 18 h, 20 h, 22 h, minutes au hasard (planifier.py le fait seul).
