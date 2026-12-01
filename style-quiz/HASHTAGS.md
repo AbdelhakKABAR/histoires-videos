@@ -1,3 +1,7 @@
+# 🎙 MISE À JOUR 1er déc. 2026 (demande de l'utilisateur) — VOIX UNIQUE
+Toutes les vidéos (quiz ET défis) utilisent la MÊME voix : Supertonic sid 0 (voix 5 du comparatif), celle du quiz lettre G
+du 30 nov. Plus de rotation (ROTATION = [0] dans moteur/voix_supertonic.py). Ne pas mettre d'autre "voix_sid" ni VOIX_SID.
+
 # 🎯 MISE À JOUR 1er déc. 2026 (demande de l'utilisateur : OBJECTIF 10 000 ABONNÉS par plateforme) — PRIORITAIRE, remplace le programme du 18 nov.
 Départ (1er déc.) : TikTok 915, YouTube 34, Instagram 38 abonnés (suivi : style-quiz/planning/suivi_abonnes.json).
 Stats 27 nov.-1er déc. : suite logique ≈ 424 vues TikTok / 177 YouTube et presque tous les commentaires ; quiz lettre ≈ 327 / 171 ;

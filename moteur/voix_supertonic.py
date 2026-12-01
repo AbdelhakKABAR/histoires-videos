@@ -10,7 +10,7 @@ import numpy as np
 from scipy.signal import resample_poly
 import sherpa_onnx
 
-ROTATION = [0, 1, 8, 9]          # voix 5, 6, 13, 14 du comparatif
+ROTATION = [0]                   # 1er déc. 2026 (demande de l'utilisateur) : UNE SEULE voix pour toutes les vidéos = sid 0 (voix 5 du comparatif, celle du quiz lettre G du 30 nov.). Ancienne rotation : [0, 1, 8, 9]
 ACCEL = 1.12                     # Supertonic parle ≈ 15 % plus lentement que siwis : on accélère pour garder les quiz à ≈ 70 s
 VD = Path.home() / "voix"; SUPER = "sherpa-onnx-supertonic-tts-int8-2026-03-06"
 VERIF = {"prises": 0, "refaites": 0, "restent": []}
