@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre I",
+ "subject": "Lettre I",
+ "banner": "Quiz lettre I",
+ "mode": "lettre",
+ "letter": "I",
+ "icon": "🧠",
+ "symbols": [
+  "I",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "I",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "I",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre I : toutes les réponses commencent par I ! De l'interrupteur à l'indigo… La dernière piège 3 personnes sur 4. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {
+   "q": "Sur quoi appuie-t-on, au mur, pour allumer la lumière ?",
+   "qd": "Ce qu'on appuie pour allumer la lumière ?",
+   "answer": "Interrupteur",
+   "say": "L'interrupteur !",
+   "level": 0
+  },
+  {
+   "q": "Quelle machine met sur papier les documents de l'ordinateur ?",
+   "qd": "Machine qui imprime les documents ?",
+   "answer": "Imprimante",
+   "say": "L'imprimante !",
+   "level": 0
+  },
+  {
+   "q": "Comment appelle-t-on le fait de ne pas réussir à dormir la nuit ?",
+   "qd": "Quand on n'arrive pas à dormir ?",
+   "answer": "Insomnie",
+   "say": "L'insomnie !",
+   "level": 0
+  },
+  {
+   "q": "Quelle couleur de l'arc-en-ciel se trouve entre le bleu et le violet ?",
+   "qd": "Couleur entre le bleu et le violet ?",
+   "answer": "Indigo",
+   "say": "L'indigo !",
+   "level": 1
+  },
+  {
+   "q": "Quel symbole a la forme d'un huit couché ?",
+   "qd": "Symbole en forme de 8 couché ?",
+   "answer": "Infini",
+   "say": "L'infini !",
+   "level": 1
+  },
+  {
+   "q": "Quelle île espagnole des Baléares est célèbre pour ses fêtes ?",
+   "qd": "Île des Baléares célèbre pour ses fêtes ?",
+   "answer": "Ibiza",
+   "say": "Ibiza !",
+   "level": 1
+  },
+  {
+   "q": "Quel pays s'appelait autrefois la Perse ?",
+   "qd": "Pays autrefois appelé la Perse ?",
+   "answer": "Iran",
+   "say": "L'Iran !",
+   "level": 2
+  },
+  {
+   "q": "Quel poème d'Homère raconte la guerre de Troie ?",
+   "qd": "Poème d'Homère sur la guerre de Troie ?",
+   "answer": "Iliade",
+   "say": "L'Iliade !",
+   "level": 3
+  }
+ ],
+ "intro": "Toutes les réponses commencent par la lettre I !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 4 trouve la dernière",
+ "accroche_dite": "Seulement une personne sur quatre trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE I"
+}
