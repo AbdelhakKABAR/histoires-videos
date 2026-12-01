@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 64",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["B", "C", "D", "F", "G", "H"],
+ "options": ["I", "K", "J", "L"],
+ "ok": 2,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Presque tout le monde dit I",
+ "accroche_pill": "SUITE LOGIQUE N° 64",
+ "accroche_dite": "Suite numéro soixante-quatre : presque tout le monde répond la lettre I. Et toi ?",
+ "question_dite": "B, C, D, F, G, H… Quelle lettre vient ensuite ?",
+ "explication": "Ce sont les consonnes dans l'ordre : on saute les voyelles E et I → J.",
+ "explication_dite": "La lettre J ! Ce sont les consonnes de l'alphabet : on saute les voyelles. Après H, on saute le I, et on arrive à J.",
+ "fin": "Tu avais dit I ? Commente, et abonne-toi pour la suite numéro soixante-cinq !",
+ "fin_ecrite": "Abonne-toi pour la n° 65 !",
+ "description": "🔢 Suite logique n° 64 : B, C, D, F, G, H… quelle lettre ensuite ? Presque tout le monde répond I. Et toi ? 👇 #suitelogique #quizz #alphabet #enigme #publiostudio"
+}

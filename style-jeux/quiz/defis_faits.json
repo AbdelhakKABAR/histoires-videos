@@ -108,6 +108,7 @@
   "10, 20, 15, 25, 20, 30 → 25 (alternance +10 puis −5)",
   "7, 10, 16, 28, 52 → 100 (l'écart double : +3, +6, +12, +24, +48)",
   "1, 3, 6, 11, 18 → 29 (on ajoute les nombres premiers 2, 3, 5, 7, 11)",
-  "2, 5, 11, 20, 32 → 47 (on ajoute 3, 6, 9, 12, 15 : multiples de 3)"
+  "2, 5, 11, 20, 32 → 47 (on ajoute 3, 6, 9, 12, 15 : multiples de 3)",
+  "B, C, D, F, G, H → J (les consonnes dans l'ordre)"
  ]
 }
