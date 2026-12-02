@@ -1,0 +1,26 @@
+{
+ "title": "La région de chaque race de vache",
+ "subject": "Animaux",
+ "banner": "Quiz France : les vaches",
+ "icon": "🐄",
+ "symbols": ["🐄","🐮","🌾","🧀","🥛","🇫🇷","🌳","🏡","⛰","🌻","🍀","✨","🗺","🐂","🚜","⭐"],
+ "description": "🐄 Quiz France : la région de chaque race de vache. Normande, Montbéliarde… Tu as eu combien sur 8 ? Et la question bonus ? 👇 #quiz #testculturegenerale #animaux #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour le prochain quiz France !",
+ "questions": [
+  {"q": "Quiz France ! La vache Normande vient de quelle région ?", "qd": "La vache Normande ?", "a": [["","Bretagne"],["","Normandie"],["","Alsace"],["","Provence"]], "ok": 1, "say": "La Normandie, évidemment !", "level": 0},
+  {"q": "La vache Charolaise, toute blanche, vient de quelle région ?", "qd": "La vache Charolaise ?", "a": [["","Bourgogne"],["","Bretagne"],["","Corse"],["","Alsace"]], "ok": 0, "say": "La Bourgogne, autour de Charolles !", "level": 0},
+  {"q": "La vache Limousine vient de quelle région ?", "qd": "La vache Limousine ?", "a": [["","Lorraine"],["","Picardie"],["","Provence"],["","Limousin"]], "ok": 3, "say": "Le Limousin !", "level": 0},
+  {"q": "La vache Montbéliarde, celle du comté, vient de quelle région ?", "qd": "La vache Montbéliarde ?", "a": [["","Bretagne"],["","Franche-Comté"],["","Gascogne"],["","Normandie"]], "ok": 1, "say": "La Franche-Comté, autour de Montbéliard !", "level": 1},
+  {"q": "La vache Salers, toute rousse, vient de quelle région ?", "qd": "La vache Salers ?", "a": [["","Auvergne"],["","Normandie"],["","Alsace"],["","Picardie"]], "ok": 0, "say": "L'Auvergne, dans le Cantal !", "level": 1},
+  {"q": "La vache Blonde d'Aquitaine vient de quelle partie de la France ?", "qd": "La Blonde d'Aquitaine ?", "a": [["","Le Nord"],["","L'Est"],["","Le Sud-Ouest"],["","La Bretagne"]], "ok": 2, "say": "Le Sud-Ouest, l'Aquitaine !", "level": 1},
+  {"q": "La vache Tarentaise, aussi appelée Tarine, vient de quelle région ?", "qd": "La vache Tarentaise ?", "a": [["","Bretagne"],["","Gascogne"],["","Lorraine"],["","Savoie"]], "ok": 3, "say": "La Savoie, dans les Alpes !", "level": 2},
+  {"q": "Dernière question ! La vache Parthenaise vient de quelle région ?", "qd": "La vache Parthenaise ?", "a": [["","Savoie"],["","Lorraine"],["","Poitou"],["","Normandie"]], "ok": 2, "say": "Le Poitou, autour de Parthenay !", "level": 3}
+ ],
+ "bonus": {"q": "Quelle race de vache noire et blanche est la plus nombreuse en France ?", "qd": "La race noire et blanche la plus nombreuse ?"},
+ "accroche": "90 % ratent la dernière vache",
+ "accroche_dite": "Quatre-vingt-dix pour cent des gens ratent la dernière vache !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
