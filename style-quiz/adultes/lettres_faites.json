@@ -774,6 +774,21 @@
     "Lourdes",
     "Lutèce"
    ]
+  },
+  {
+   "lettre": "M",
+   "date": "2026-12-02",
+   "fichier": "episode-lettre-m-2026-12-02-19.json",
+   "reponses": [
+    "Montre",
+    "Moustique",
+    "Mai",
+    "Melon",
+    "Manchot",
+    "Mercure",
+    "Monaco",
+    "Monet"
+   ]
   }
  ]
 }

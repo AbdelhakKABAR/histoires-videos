@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre M",
+ "subject": "Lettre M",
+ "banner": "Quiz lettre M",
+ "mode": "lettre",
+ "letter": "M",
+ "icon": "🧠",
+ "symbols": ["M","A","B","C","?","!","★","✦","M","Z","N","?","●","◆","M","✧"],
+ "description": "🔤 Quiz lettre M : toutes les réponses commencent par M ! De la montre au melon… La dernière piège 3 personnes sur 4. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel objet porte-t-on au poignet pour lire l'heure ?", "qd": "Objet au poignet pour lire l'heure ?", "answer": "Montre", "say": "La montre !", "level": 0},
+  {"q": "Quel petit insecte nous pique la nuit en bourdonnant ?", "qd": "Insecte qui pique la nuit en bourdonnant ?", "answer": "Moustique", "say": "Le moustique !", "level": 0},
+  {"q": "Quel est le mois de la fête du Travail, le premier jour du mois ?", "qd": "Mois de la fête du Travail ?", "answer": "Mai", "say": "Mai !", "level": 0},
+  {"q": "Quel fruit rond à chair orange fait la réputation de Cavaillon ?", "qd": "Fruit à chair orange, star de Cavaillon ?", "answer": "Melon", "say": "Le melon !", "level": 1},
+  {"q": "Quel oiseau noir et blanc de l'Antarctique ne sait pas voler ?", "qd": "Oiseau de l'Antarctique qui ne vole pas ?", "answer": "Manchot", "say": "Le manchot !", "level": 1},
+  {"q": "Quelle planète est la plus proche du Soleil ?", "qd": "Planète la plus proche du Soleil ?", "answer": "Mercure", "say": "Mercure !", "level": 1},
+  {"q": "Quelle principauté est célèbre pour son casino et son Grand Prix de Formule 1 ?", "qd": "Principauté du casino et du Grand Prix de F1 ?", "answer": "Monaco", "say": "Monaco !", "level": 2},
+  {"q": "Quel peintre a peint le tableau Impression, soleil levant, qui a donné son nom à l'impressionnisme ?", "qd": "Peintre de « Impression, soleil levant » ?", "answer": "Monet", "say": "Claude Monet !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre M !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 sur 4",
+ "accroche_dite": "La dernière question piège trois personnes sur quatre !",
+ "accroche_pill": "QUIZ LETTRE M"
+}
