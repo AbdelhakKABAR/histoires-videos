@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 66",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "5", "13", "29", "61"],
+ "options": ["122", "121", "117", "125"],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 122",
+ "accroche_pill": "SUITE LOGIQUE N° 66",
+ "accroche_dite": "Suite soixante-six : beaucoup disent cent vingt-deux !",
+ "question_dite": "Un, cinq, treize, vingt-neuf, soixante et un… Et ensuite ?",
+ "explication": "On multiplie par 2 puis on ajoute 3 : 61 × 2 + 3 = 125.",
+ "explication_dite": "Cent vingt-cinq ! À chaque fois, on multiplie par deux, puis on ajoute trois.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite soixante-sept !",
+ "fin_ecrite": "Abonne-toi pour la n° 67 !",
+ "description": "🔢 Suite logique n° 66 : 1, 5, 13, 29, 61… quel nombre ensuite ? Beaucoup répondent 122. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
