@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 67",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "6", "8", "24", "26"],
+ "options": ["28", "52", "78", "76"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 28",
+ "accroche_pill": "SUITE LOGIQUE N° 67",
+ "accroche_dite": "Suite soixante-sept : beaucoup disent vingt-huit !",
+ "question_dite": "Deux, six, huit, vingt-quatre, vingt-six… Et ensuite ?",
+ "explication": "On alterne ×3 puis +2 : 26 × 3 = 78.",
+ "explication_dite": "Soixante-dix-huit ! On multiplie par trois, puis on ajoute deux, et on recommence.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite soixante-huit !",
+ "fin_ecrite": "Abonne-toi pour la n° 68 !",
+ "description": "🔢 Suite logique n° 67 : 2, 6, 8, 24, 26… quel nombre ensuite ? Beaucoup répondent 28. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
