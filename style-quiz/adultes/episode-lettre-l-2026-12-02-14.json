@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre L",
+ "subject": "Lettre L",
+ "banner": "Quiz lettre L",
+ "mode": "lettre",
+ "letter": "L",
+ "icon": "🧠",
+ "symbols": ["L","A","B","C","?","!","★","✦","L","Z","M","?","●","◆","L","✧"],
+ "description": "🔤 Quiz lettre L : toutes les réponses commencent par L ! Des lunettes à la lavande… Seul 1 sur 5 trouve la dernière. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Ton score en commentaire, et abonne-toi : la prochaine lettre arrive très vite !",
+ "questions": [
+  {"q": "Quel objet porte-t-on sur le nez pour mieux voir ?", "qd": "Objet sur le nez pour mieux voir ?", "answer": "Lunettes", "say": "Les lunettes !", "level": 0},
+  {"q": "Quel cheval magique porte une corne au milieu du front ?", "qd": "Cheval magique avec une corne ?", "answer": "Licorne", "say": "La licorne !", "level": 0},
+  {"q": "Dans quel meuble dort-on chaque nuit ?", "qd": "Le meuble où l'on dort ?", "answer": "Lit", "say": "Le lit !", "level": 0},
+  {"q": "Quelle plante aux fleurs violettes parfume les champs de Provence ?", "qd": "Fleur violette des champs de Provence ?", "answer": "Lavande", "say": "La lavande !", "level": 1},
+  {"q": "Quel animal des Andes est connu pour cracher quand il est fâché ?", "qd": "Animal des Andes qui crache ?", "answer": "Lama", "say": "Le lama !", "level": 1},
+  {"q": "Quelle grande ville du Nord de la France est célèbre pour sa braderie ?", "qd": "Ville du Nord célèbre pour sa braderie ?", "answer": "Lille", "say": "Lille !", "level": 1},
+  {"q": "Quelle ville des Pyrénées accueille chaque année des millions de pèlerins ?", "qd": "Ville de pèlerinage des Pyrénées ?", "answer": "Lourdes", "say": "Lourdes !", "level": 2},
+  {"q": "Quel était le nom de Paris à l'époque romaine ?", "qd": "Le nom de Paris à l'époque romaine ?", "answer": "Lutèce", "say": "Lutèce !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre L !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 5 trouve la dernière",
+ "accroche_dite": "Seule une personne sur cinq trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE L"
+}
