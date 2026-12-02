@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 65",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "4",
+  "12",
+  "48",
+  "240"
+ ],
+ "options": [
+  "480",
+  "1440",
+  "1200",
+  "960"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 480",
+ "accroche_pill": "SUITE LOGIQUE N° 65",
+ "accroche_dite": "Suite soixante-cinq : beaucoup disent quatre cent quatre-vingts !",
+ "question_dite": "Deux, quatre, douze, quarante-huit, deux cent quarante… Et ensuite ?",
+ "explication": "On multiplie par 2, puis 3, puis 4, puis 5… donc 240 × 6 = 1440.",
+ "explication_dite": "Mille quatre cent quarante ! Fois deux, fois trois, fois quatre, fois cinq… puis fois six.",
+ "fin": "Commente, et abonne-toi pour la suite soixante-six !",
+ "fin_ecrite": "Abonne-toi pour la n° 66 !",
+ "description": "🔢 Suite logique n° 65 : 2, 4, 12, 48, 240… quel nombre ensuite ? Beaucoup répondent 480. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
