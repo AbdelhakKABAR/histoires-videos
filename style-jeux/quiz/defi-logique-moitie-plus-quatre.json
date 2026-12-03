@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 69",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["80", "40", "44", "22", "26"],
+ "options": ["30", "13", "11", "22"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 30",
+ "accroche_pill": "SUITE LOGIQUE N° 69",
+ "accroche_dite": "Suite soixante-neuf : beaucoup disent trente !",
+ "question_dite": "Quatre-vingts, quarante, quarante-quatre, vingt-deux, vingt-six… Et ensuite ?",
+ "explication": "Alternance : on divise par 2, puis on ajoute 4. 26 ÷ 2 = 13.",
+ "explication_dite": "Treize ! On divise par deux, puis on ajoute quatre, et ainsi de suite.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite soixante-dix !",
+ "fin_ecrite": "Abonne-toi pour la n° 70 !",
+ "description": "🔢 Suite logique n° 69 : 80, 40, 44, 22, 26… quel nombre ensuite ? Beaucoup répondent 30. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
