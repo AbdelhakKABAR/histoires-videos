@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 70",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["5", "15", "24", "32", "39"],
+ "options": ["46", "44", "45", "47"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 46",
+ "accroche_pill": "SUITE LOGIQUE N° 70",
+ "accroche_dite": "Suite soixante-dix : beaucoup disent quarante-six !",
+ "question_dite": "Cinq, quinze, vingt-quatre, trente-deux, trente-neuf… Et ensuite ?",
+ "explication": "On ajoute 10, puis 9, 8, 7… donc 39 + 6 = 45.",
+ "explication_dite": "Quarante-cinq ! On ajoute dix, puis neuf, puis huit, puis sept, donc maintenant six.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite soixante et onze !",
+ "fin_ecrite": "Abonne-toi pour la n° 71 !",
+ "description": "🔢 Suite logique n° 70 : 5, 15, 24, 32, 39… quel nombre ensuite ? Beaucoup répondent 46. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
