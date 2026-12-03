@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre N",
+ "subject": "Lettre N",
+ "banner": "Quiz lettre N",
+ "mode": "lettre",
+ "letter": "N",
+ "icon": "🧠",
+ "symbols": ["N","A","B","C","?","!","★","✦","N","Z","O","?","●","◆","N","✧"],
+ "description": "🔤 Quiz lettre N : toutes les réponses commencent par N ! Du nid à Nairobi… Seuls 20 % trouvent la dernière. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel abri les oiseaux construisent-ils pour pondre leurs œufs ?", "qd": "L'abri où l'oiseau pond ses œufs ?", "answer": "Nid", "say": "Le nid !", "level": 0},
+  {"q": "Quelles longues pâtes asiatiques mange-t-on souvent avec des baguettes ?", "qd": "Pâtes asiatiques mangées aux baguettes ?", "answer": "Nouilles", "say": "Les nouilles !", "level": 0},
+  {"q": "Quel sport pratique-t-on dans une piscine, en crawl ou en brasse ?", "qd": "Sport de la piscine : crawl, brasse… ?", "answer": "Natation", "say": "La natation !", "level": 0},
+  {"q": "Quelle est la capitale du Kenya ?", "qd": "La capitale du Kenya ?", "answer": "Nairobi", "say": "Nairobi !", "level": 1},
+  {"q": "Quelle confiserie blanche aux amandes est la spécialité de Montélimar ?", "qd": "La confiserie de Montélimar ?", "answer": "Nougat", "say": "Le nougat !", "level": 1},
+  {"q": "Quelle ville du Gard est célèbre pour ses arènes romaines et sa Maison carrée ?", "qd": "Ville des arènes et de la Maison carrée ?", "answer": "Nîmes", "say": "Nîmes !", "level": 1},
+  {"q": "Quelles célèbres chutes d'eau se trouvent à la frontière entre le Canada et les États-Unis ?", "qd": "Chutes entre Canada et États-Unis ?", "answer": "Niagara", "say": "Les chutes du Niagara !", "level": 2},
+  {"q": "Quel héros de la mythologie grecque tomba amoureux de son propre reflet ?", "qd": "Héros grec amoureux de son reflet ?", "answer": "Narcisse", "say": "Narcisse !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre N !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls 20 % trouvent la dernière",
+ "accroche_dite": "Seulement vingt pour cent des gens trouvent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE N"
+}
