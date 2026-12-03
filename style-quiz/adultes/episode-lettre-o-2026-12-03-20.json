@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre O",
+ "subject": "Lettre O",
+ "banner": "Quiz lettre O",
+ "mode": "lettre",
+ "letter": "O",
+ "icon": "🧠",
+ "symbols": ["O","A","B","C","?","!","★","✦","O","Z","M","?","●","◆","O","✧"],
+ "description": "🔤 Quiz lettre O : toutes les réponses commencent par O ! De l'orage à l'oasis… La dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel phénomène météo arrive avec des éclairs et du tonnerre ?", "qd": "Météo avec éclairs et tonnerre ?", "answer": "Orage", "say": "L'orage !", "level": 0},
+  {"q": "Qu'est-ce qu'on se coupe au bout des doigts ?", "qd": "Ce qu'on coupe au bout des doigts ?", "answer": "Ongle", "say": "Les ongles !", "level": 0},
+  {"q": "Comment s'appellent les doigts de pied ?", "qd": "Les doigts de pied s'appellent… ?", "answer": "Orteil", "say": "Les orteils !", "level": 0},
+  {"q": "Comment appelle-t-on un point d'eau entouré de palmiers dans le désert ?", "qd": "Point d'eau avec palmiers dans le désert ?", "answer": "Oasis", "say": "Une oasis !", "level": 1},
+  {"q": "Quel art japonais consiste à plier du papier sans le couper ?", "qd": "Art japonais du pliage de papier ?", "answer": "Origami", "say": "L'origami !", "level": 1},
+  {"q": "Quel gaz respirons-nous pour vivre ?", "qd": "Le gaz que l'on respire pour vivre ?", "answer": "Oxygène", "say": "L'oxygène !", "level": 1},
+  {"q": "Quel mammifère d'Australie a un bec de canard et pond des œufs ?", "qd": "Mammifère australien à bec de canard ?", "answer": "Ornithorynque", "say": "L'ornithorynque !", "level": 2},
+  {"q": "Quelle chaîne de montagnes marque la limite entre l'Europe et l'Asie ?", "qd": "Montagnes entre l'Europe et l'Asie ?", "answer": "Oural", "say": "L'Oural !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre O !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 80 % des gens",
+ "accroche_dite": "Quatre-vingts pour cent des gens ratent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE O"
+}
