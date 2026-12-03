@@ -1,0 +1,26 @@
+{
+ "title": "La région de chaque beau village",
+ "subject": "Villages",
+ "banner": "Quiz France : les villages",
+ "icon": "🏘",
+ "symbols": ["🏘","🏰","⛪","🌸","🇫🇷","🌳","🏡","⛰","🌻","🍇","🗺","🧱","🌹","🏞","☀","⭐"],
+ "description": "🏘 Quiz France : la région de chaque beau village. Riquewihr, Rocamadour… Tu as eu combien ? Et la question bonus ? 👇 #quiz #culturegenerale #villages #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France ! Le village de Riquewihr, avec ses maisons à colombages, est dans quelle région ?", "qd": "Riquewihr ?", "a": [["","Bretagne"],["","Provence"],["","Alsace"],["","Normandie"]], "ok": 2, "say": "L'Alsace, sur la route des vins !", "level": 0},
+  {"q": "Le village perché de Gordes est dans quelle région ?", "qd": "Gordes ?", "a": [["","Provence"],["","Alsace"],["","Picardie"],["","Bretagne"]], "ok": 0, "say": "La Provence, dans le Vaucluse !", "level": 0},
+  {"q": "Le village de Locronan, tout en granit, est dans quelle région ?", "qd": "Locronan ?", "a": [["","Savoie"],["","Bretagne"],["","Corse"],["","Lorraine"]], "ok": 1, "say": "La Bretagne, dans le Finistère !", "level": 0},
+  {"q": "Rocamadour, accroché à sa falaise, est dans quelle région ?", "qd": "Rocamadour ?", "a": [["","Normandie"],["","Grand Est"],["","Bretagne"],["","Occitanie"]], "ok": 3, "say": "L'Occitanie, dans le Lot !", "level": 1},
+  {"q": "Yvoire, au bord du lac Léman, est dans quelle région ?", "qd": "Yvoire ?", "a": [["","Savoie"],["","Provence"],["","Normandie"],["","Gascogne"]], "ok": 0, "say": "La Savoie, en Haute-Savoie !", "level": 1},
+  {"q": "Collonges-la-Rouge, le village en pierre rouge, est dans quelle région ?", "qd": "Collonges-la-Rouge ?", "a": [["","Alsace"],["","Picardie"],["","Limousin"],["","Bretagne"]], "ok": 2, "say": "Le Limousin, en Corrèze !", "level": 1},
+  {"q": "Gerberoy, le village des roses, est dans quelle région ?", "qd": "Gerberoy ?", "a": [["","Provence"],["","Picardie"],["","Auvergne"],["","Savoie"]], "ok": 1, "say": "La Picardie, dans l'Oise !", "level": 2},
+  {"q": "Dernière question ! Saint-Guilhem-le-Désert est dans quelle région ?", "qd": "Saint-Guilhem-le-Désert ?", "a": [["","Auvergne"],["","Limousin"],["","Bourgogne"],["","Languedoc"]], "ok": 3, "say": "Le Languedoc, dans l'Hérault !", "level": 3}
+ ],
+ "bonus": {"q": "Quel village du Vaucluse est célèbre pour ses falaises d'ocre rouge ?", "qd": "Le village des falaises d'ocre ?"},
+ "accroche": "Le dernier village piège 80 %",
+ "accroche_dite": "Le dernier village piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
