@@ -834,6 +834,21 @@
     "Reykjavik",
     "Raphaël"
    ]
+  },
+  {
+   "lettre": "S",
+   "date": "2026-12-04",
+   "fichier": "episode-lettre-s-2026-12-04-19.json",
+   "reponses": [
+    "Sucre",
+    "Souris",
+    "Sirène",
+    "Sénégal",
+    "Sudoku",
+    "Saint-Malo",
+    "Stockholm",
+    "Sisyphe"
+   ]
   }
  ]
 }

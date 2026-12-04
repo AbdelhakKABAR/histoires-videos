@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre S",
+ "subject": "Lettre S",
+ "banner": "Quiz lettre S",
+ "mode": "lettre",
+ "letter": "S",
+ "icon": "🧠",
+ "symbols": ["S","A","B","C","?","!","★","✦","S","Z","M","?","●","◆","S","✧"],
+ "description": "🔤 Quiz lettre S : toutes les réponses commencent par S ! Du sucre au Sénégal… Seuls les meilleurs font un sans-faute. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quelle poudre blanche met-on dans le café pour l'adoucir ?", "qd": "Poudre blanche qui adoucit le café ?", "answer": "Sucre", "say": "Le sucre !", "level": 0},
+  {"q": "Quel petit rongeur le chat adore-t-il chasser ?", "qd": "Petit rongeur chassé par le chat ?", "answer": "Souris", "say": "La souris !", "level": 0},
+  {"q": "Quelle créature des légendes est mi-femme, mi-poisson ?", "qd": "Créature mi-femme, mi-poisson ?", "answer": "Sirène", "say": "La sirène !", "level": 0},
+  {"q": "Quel pays d'Afrique de l'Ouest a pour capitale Dakar ?", "qd": "Pays dont la capitale est Dakar ?", "answer": "Sénégal", "say": "Le Sénégal !", "level": 1},
+  {"q": "Quel jeu de chiffres se joue dans une grille de neuf cases sur neuf ?", "qd": "Jeu de chiffres en grille 9 × 9 ?", "answer": "Sudoku", "say": "Le sudoku !", "level": 1},
+  {"q": "Quelle cité corsaire de Bretagne est entourée de remparts ?", "qd": "Cité corsaire bretonne à remparts ?", "answer": "Saint-Malo", "say": "Saint-Malo !", "level": 1},
+  {"q": "Quelle est la capitale de la Suède ?", "qd": "Capitale de la Suède ?", "answer": "Stockholm", "say": "Stockholm !", "level": 2},
+  {"q": "Quel personnage de la mythologie grecque est condamné à pousser un rocher sans fin ?", "qd": "Condamné à pousser un rocher sans fin ?", "answer": "Sisyphe", "say": "Sisyphe !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre S !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls les meilleurs font un sans-faute",
+ "accroche_dite": "Seuls les meilleurs font un sans-faute !",
+ "accroche_pill": "QUIZ LETTRE S"
+}
