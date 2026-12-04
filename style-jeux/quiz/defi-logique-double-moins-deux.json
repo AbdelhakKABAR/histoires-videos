@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 71",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "6", "4", "8", "6", "12"],
+ "options": ["24", "14", "10", "18"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 24",
+ "accroche_pill": "SUITE LOGIQUE N° 71",
+ "accroche_dite": "Suite soixante et onze : beaucoup disent vingt-quatre !",
+ "question_dite": "Trois, six, quatre, huit, six, douze… Et ensuite ?",
+ "explication": "On fait ×2 puis −2 à tour de rôle : 12 − 2 = 10.",
+ "explication_dite": "Dix ! On multiplie par deux, puis on retire deux, à tour de rôle. Après douze, on retire deux.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite soixante-douze !",
+ "fin_ecrite": "Abonne-toi pour la n° 72 !",
+ "description": "🔢 Suite logique n° 71 : 3, 6, 4, 8, 6, 12… quel nombre ensuite ? Beaucoup répondent 24. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
