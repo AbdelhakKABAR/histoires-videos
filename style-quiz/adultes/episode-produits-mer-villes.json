@@ -1,0 +1,26 @@
+{
+ "title": "Le produit de la mer de chaque ville",
+ "subject": "Cuisine",
+ "banner": "Quiz : la mer de chaque ville",
+ "icon": "🦪",
+ "symbols": ["🦪","🐟","🦐","🦞","🐚","⚓","🌊","🦀","🐠","⛵","🍤","🧂","🎣","🐙","✨","🗼"],
+ "description": "🦪 Quiz France : le produit de la mer de chaque ville ? Arcachon, Collioure… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #apprendresurtiktok #cuisine #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France ! Le bassin d'Arcachon est célèbre pour quel produit de la mer ?", "qd": "La spécialité d'Arcachon ?", "a": [["","Les homards"],["","Les huîtres"],["","Les anchois"],["","Les langoustes"]], "ok": 1, "say": "Les huîtres du bassin d'Arcachon !", "level": 0},
+  {"q": "Pendant sa grande braderie, quelle ville du Nord mange des tonnes de moules-frites ?", "qd": "Moules-frites de la braderie ?", "a": [["","Lyon"],["","Nantes"],["","Toulouse"],["","Lille"]], "ok": 3, "say": "Lille, et sa célèbre braderie !", "level": 0},
+  {"q": "Le homard bleu est la grande fierté de quelle région ?", "qd": "Le homard bleu ?", "a": [["","Bretagne"],["","Alsace"],["","Auvergne"],["","Bourgogne"]], "ok": 0, "say": "La Bretagne !", "level": 0},
+  {"q": "Le petit port de Collioure, près de l'Espagne, est célèbre pour quel poisson ?", "qd": "Le poisson de Collioure ?", "a": [["","Le thon"],["","Le saumon"],["","Les anchois"],["","La sole"]], "ok": 2, "say": "Les anchois de Collioure !", "level": 1},
+  {"q": "Quelle ville bretonne est surnommée la ville sardine, avec ses conserveries ?", "qd": "La ville de la sardine ?", "a": [["","Douarnenez"],["","Rennes"],["","Vitré"],["","Fougères"]], "ok": 0, "say": "Douarnenez, dans le Finistère !", "level": 1},
+  {"q": "Dans la baie du Mont-Saint-Michel, quel coquillage pousse sur des pieux de bois, les bouchots ?", "qd": "Sur les bouchots du Mont ?", "a": [["","Les huîtres"],["","Les moules"],["","Les bulots"],["","Les palourdes"]], "ok": 1, "say": "Les moules de bouchot !", "level": 1},
+  {"q": "Erquy, dans les Côtes-d'Armor, se dit capitale de quel coquillage ?", "qd": "Le coquillage d'Erquy ?", "a": [["","Les huîtres"],["","Les couteaux"],["","Les palourdes"],["","Les coquilles Saint-Jacques"]], "ok": 3, "say": "La coquille Saint-Jacques !", "level": 2},
+  {"q": "Granville, dans la Manche, est la capitale de quel coquillage ?", "qd": "Le coquillage de Granville ?", "a": [["","Les oursins"],["","Les bulots"],["","Les moules"],["","Les bigorneaux"]], "ok": 1, "say": "Le bulot de la baie de Granville !", "level": 3}
+ ],
+ "bonus": {"q": "Quel coquillage a rendu célèbre la ville de Cancale, près de Saint-Malo ?", "qd": "Le coquillage star de Cancale ?"},
+ "accroche": "La dernière piège 8 Français sur 10",
+ "accroche_dite": "Huit Français sur dix tombent dans le piège de la dernière question !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
