@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre R",
+ "subject": "Lettre R",
+ "banner": "Quiz lettre R",
+ "mode": "lettre",
+ "letter": "R",
+ "icon": "🧠",
+ "symbols": ["R","A","B","C","?","!","★","✦","R","Z","M","?","●","◆","R","✧"],
+ "description": "🔤 Quiz lettre R : toutes les réponses commencent par R ! Du robinet à Rio… La dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Qu'est-ce qu'on ouvre pour faire couler l'eau dans l'évier ?", "qd": "On l'ouvre pour faire couler l'eau ?", "answer": "Robinet", "say": "Le robinet !", "level": 0},
+  {"q": "Quel grand poisson à aileron fait peur dans le film Les Dents de la mer ?", "qd": "Poisson des Dents de la mer ?", "answer": "Requin", "say": "Le requin !", "level": 0},
+  {"q": "Quel objet sonne le matin pour nous réveiller ?", "qd": "L'objet qui sonne le matin ?", "answer": "Réveil", "say": "Le réveil !", "level": 0},
+  {"q": "Quelle ville du Brésil est célèbre pour son carnaval et sa statue du Christ Rédempteur ?", "qd": "Ville brésilienne du carnaval ?", "answer": "Rio", "say": "Rio de Janeiro !", "level": 1},
+  {"q": "Quel plat provençal mélange courgettes, aubergines, poivrons et tomates ?", "qd": "Plat provençal aux légumes du soleil ?", "answer": "Ratatouille", "say": "La ratatouille !", "level": 1},
+  {"q": "Quelle princesse de conte a de très longs cheveux et vit enfermée dans une tour ?", "qd": "Princesse aux longs cheveux dans une tour ?", "answer": "Raiponce", "say": "Raiponce !", "level": 1},
+  {"q": "Quelle est la capitale de l'Islande ?", "qd": "Capitale de l'Islande ?", "answer": "Reykjavik", "say": "Reykjavik !", "level": 2},
+  {"q": "Quel peintre italien de la Renaissance a peint L'École d'Athènes ?", "qd": "Peintre de L'École d'Athènes ?", "answer": "Raphaël", "say": "Raphaël !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre R !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège tout le monde",
+ "accroche_dite": "La dernière piège presque tout le monde !",
+ "accroche_pill": "QUIZ LETTRE R"
+}
