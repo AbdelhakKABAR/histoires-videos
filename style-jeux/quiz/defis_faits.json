@@ -117,6 +117,7 @@
   "80, 40, 44, 22, 26 → 13 (alternance ÷2 puis +4)",
   "5, 15, 24, 32, 39 → 45 (on ajoute 10, 9, 8, 7, 6)",
   "3, 6, 4, 8, 6, 12 → 10 (alternance ×2 puis −2)",
-  "4, 6, 10, 18, 34 → 66 (on multiplie par 2 puis on retire 2)"
+  "4, 6, 10, 18, 34 → 66 (on multiplie par 2 puis on retire 2)",
+  "2, 8, 18, 32, 50 → 72 (on ajoute 6, 10, 14, 18, 22 : le double des carrés)"
  ]
 }

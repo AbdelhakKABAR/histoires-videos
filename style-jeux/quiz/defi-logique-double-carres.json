@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 73",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "8",
+  "18",
+  "32",
+  "50"
+ ],
+ "options": [
+  "68",
+  "72",
+  "70",
+  "64"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "La plupart répondent 68",
+ "accroche_pill": "SUITE LOGIQUE N° 73",
+ "accroche_dite": "Suite soixante-treize : la plupart des gens répondent soixante-huit. Et toi ?",
+ "question_dite": "Deux, huit, dix-huit, trente-deux, cinquante… Et ensuite ?",
+ "explication": "On ajoute 6, 10, 14, 18, puis 22 : 50 + 22 = 72 (le double des carrés).",
+ "explication_dite": "Soixante-douze ! L'écart grandit de quatre : six, dix, quatorze, dix-huit, puis vingt-deux.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite soixante-quatorze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 74 !",
+ "description": "🔢 Suite logique n° 73 : 2, 8, 18, 32, 50… quel nombre ensuite ? La plupart répondent 68. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
