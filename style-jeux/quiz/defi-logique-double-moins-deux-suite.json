@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 72",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "4",
+  "6",
+  "10",
+  "18",
+  "34"
+ ],
+ "options": [
+  "50",
+  "68",
+  "62",
+  "66"
+ ],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 68",
+ "accroche_pill": "SUITE LOGIQUE N° 72",
+ "accroche_dite": "Suite soixante-douze : attention, le piège, c'est soixante-huit !",
+ "question_dite": "Quatre, six, dix, dix-huit, trente-quatre… Et ensuite ?",
+ "explication": "On multiplie par 2 puis on retire 2 : 34 × 2 − 2 = 66.",
+ "explication_dite": "Soixante-six ! On multiplie par deux, puis on retire deux. Trente-quatre fois deux, moins deux : soixante-six.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite soixante-treize arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 73 !",
+ "description": "🔢 Suite logique n° 72 : 4, 6, 10, 18, 34… quel nombre ensuite ? Le piège, c'est 68. Tu tombes dedans ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
