@@ -849,6 +849,21 @@
     "Stockholm",
     "Sisyphe"
    ]
+  },
+  {
+   "lettre": "P",
+   "date": "2026-12-05",
+   "fichier": "episode-lettre-p-2026-12-05-14.json",
+   "reponses": [
+    "Pluie",
+    "Poisson",
+    "Printemps",
+    "Paon",
+    "Pharaon",
+    "Pacifique",
+    "Pise",
+    "Prométhée"
+   ]
   }
  ]
 }

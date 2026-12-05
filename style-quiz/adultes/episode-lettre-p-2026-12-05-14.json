@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre P",
+ "subject": "Lettre P",
+ "banner": "Quiz lettre P",
+ "mode": "lettre",
+ "letter": "P",
+ "icon": "🧠",
+ "symbols": ["P","A","B","C","?","!","★","✦","P","Z","M","?","●","◆","P","✧"],
+ "description": "🔤 Quiz lettre P : toutes les réponses commencent par P ! De la pluie au paon… Tu trouves tout sans aide ? Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Comment appelle-t-on l'eau qui tombe des nuages ?", "qd": "L'eau qui tombe des nuages ?", "answer": "Pluie", "say": "La pluie !", "level": 0},
+  {"q": "Quel animal vit dans l'eau et respire avec des branchies ?", "qd": "Animal qui respire avec des branchies ?", "answer": "Poisson", "say": "Le poisson !", "level": 0},
+  {"q": "Quelle saison commence au mois de mars ?", "qd": "Saison qui commence en mars ?", "answer": "Printemps", "say": "Le printemps !", "level": 0},
+  {"q": "Quel oiseau fait la roue avec ses grandes plumes colorées ?", "qd": "Oiseau qui fait la roue ?", "answer": "Paon", "say": "Le paon !", "level": 1},
+  {"q": "Comment appelait-on le roi de l'Égypte antique ?", "qd": "Roi de l'Égypte antique ?", "answer": "Pharaon", "say": "Le pharaon !", "level": 1},
+  {"q": "Quel est le plus grand océan du monde ?", "qd": "Plus grand océan du monde ?", "answer": "Pacifique", "say": "L'océan Pacifique !", "level": 1},
+  {"q": "Quelle ville italienne est célèbre pour sa tour penchée ?", "qd": "Ville italienne à la tour penchée ?", "answer": "Pise", "say": "Pise !", "level": 2},
+  {"q": "Quel titan de la mythologie grecque a volé le feu aux dieux pour le donner aux hommes ?", "qd": "Titan qui a volé le feu aux dieux ?", "answer": "Prométhée", "say": "Prométhée !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre P !",
+ "intro_speed": 0.9,
+ "accroche": "Un vrai cerveau trouve tout",
+ "accroche_dite": "Un vrai cerveau trouve tout !",
+ "accroche_pill": "QUIZ LETTRE P"
+}
