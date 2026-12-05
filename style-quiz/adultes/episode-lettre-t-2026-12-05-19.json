@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre T",
+ "subject": "Lettre T",
+ "banner": "Quiz lettre T",
+ "mode": "lettre",
+ "letter": "T",
+ "icon": "🧠",
+ "symbols": ["T","A","B","C","?","!","★","✦","T","Z","M","?","●","◆","T","✧"],
+ "description": "🔤 Quiz lettre T : toutes les réponses commencent par T ! De la table au toucan… La dernière te piège ? Ton score en commentaire 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Sur quel meuble pose-t-on les assiettes pour manger ?", "qd": "Meuble où l'on pose les assiettes ?", "answer": "Table", "say": "La table !", "level": 0},
+  {"q": "Quel véhicule roule sur des rails et s'arrête en gare ?", "qd": "Véhicule qui roule sur des rails ?", "answer": "Train", "say": "Le train !", "level": 0},
+  {"q": "Quel bruit entend-on juste après un éclair pendant l'orage ?", "qd": "Bruit après l'éclair ?", "answer": "Tonnerre", "say": "Le tonnerre !", "level": 0},
+  {"q": "Quel oiseau d'Amérique du Sud a un énorme bec très coloré ?", "qd": "Oiseau au bec énorme et coloré ?", "answer": "Toucan", "say": "Le toucan !", "level": 1},
+  {"q": "Quelle est la plus grande île de la Polynésie française ?", "qd": "Plus grande île de Polynésie française ?", "answer": "Tahiti", "say": "Tahiti !", "level": 1},
+  {"q": "De quel instrument en cuivre jouait Louis Armstrong ?", "qd": "Instrument de Louis Armstrong ?", "answer": "Trompette", "say": "La trompette !", "level": 1},
+  {"q": "Quel fleuve traverse la ville de Rome ?", "qd": "Fleuve qui traverse Rome ?", "answer": "Tibre", "say": "Le Tibre !", "level": 2},
+  {"q": "Quel héros grec a tué le Minotaure dans le labyrinthe ?", "qd": "Héros qui a tué le Minotaure ?", "answer": "Thésée", "say": "Thésée !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre T !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège presque tout le monde",
+ "accroche_dite": "La dernière question piège presque tout le monde !",
+ "accroche_pill": "QUIZ LETTRE T"
+}
