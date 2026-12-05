@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 75",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["60", "58", "54", "48", "40"],
+ "options": ["32", "35", "30", "28"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 32",
+ "accroche_pill": "SUITE LOGIQUE N° 75",
+ "accroche_dite": "Suite soixante-quinze : beaucoup de gens répondent trente-deux. Et toi ?",
+ "question_dite": "Soixante, cinquante-huit, cinquante-quatre, quarante-huit, quarante… Et ensuite ?",
+ "explication": "On retire 2, 4, 6, 8, puis 10 : 40 − 10 = 30.",
+ "explication_dite": "Trente ! On retire deux, quatre, six, huit, puis dix. Quarante moins dix, trente.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite soixante-seize arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 76 !",
+ "description": "🔢 Suite logique n° 75 : 60, 58, 54, 48, 40… quel nombre ensuite ? Beaucoup répondent 32. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
