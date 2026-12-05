@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 76",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "1",
+  "4",
+  "2",
+  "8",
+  "6",
+  "24"
+ ],
+ "options": [
+  "96",
+  "22",
+  "48",
+  "20"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 96",
+ "accroche_pill": "SUITE LOGIQUE N° 76",
+ "accroche_dite": "Suite soixante-seize : beaucoup de gens répondent quatre-vingt-seize. Et toi ?",
+ "question_dite": "Un, quatre, deux, huit, six, vingt-quatre… Et ensuite ?",
+ "explication": "On alterne ×4 puis −2 : 1×4 = 4, 4−2 = 2, 2×4 = 8, 8−2 = 6, 6×4 = 24, 24−2 = 22.",
+ "explication_dite": "Vingt-deux ! On multiplie par quatre, puis on retire deux, à tour de rôle. Vingt-quatre moins deux, vingt-deux.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite soixante-dix-sept arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 77 !",
+ "description": "🔢 Suite logique n° 76 : 1, 4, 2, 8, 6, 24… quel nombre ensuite ? Beaucoup répondent 96. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}

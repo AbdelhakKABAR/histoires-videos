@@ -120,6 +120,7 @@
   "4, 6, 10, 18, 34 → 66 (on multiplie par 2 puis on retire 2)",
   "2, 8, 18, 32, 50 → 72 (on ajoute 6, 10, 14, 18, 22 : le double des carrés)",
   "4, 9, 16, 25, 36 → 49 (carrés de 2 à 7 : on ajoute 5, 7, 9, 11, 13)",
-  "60, 58, 54, 48, 40 → 30 (on retire 2, 4, 6, 8, 10)"
+  "60, 58, 54, 48, 40 → 30 (on retire 2, 4, 6, 8, 10)",
+  "1, 4, 2, 8, 6, 24 → 22 (alternance ×4 puis −2)"
  ]
 }
