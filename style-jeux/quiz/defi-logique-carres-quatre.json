@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 74",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "4",
+  "9",
+  "16",
+  "25",
+  "36"
+ ],
+ "options": [
+  "48",
+  "47",
+  "49",
+  "51"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 47",
+ "accroche_pill": "SUITE LOGIQUE N° 74",
+ "accroche_dite": "Suite soixante-quatorze : beaucoup de gens répondent quarante-sept. Et toi ?",
+ "question_dite": "Quatre, neuf, seize, vingt-cinq, trente-six… Et ensuite ?",
+ "explication": "On ajoute 5, 7, 9, 11, puis 13 : 36 + 13 = 49 (les carrés 2², 3², 4²… 7²).",
+ "explication_dite": "Quarante-neuf ! On ajoute cinq, sept, neuf, onze, puis treize. Ce sont les carrés : sept fois sept, quarante-neuf.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite soixante-quinze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 75 !",
+ "description": "🔢 Suite logique n° 74 : 4, 9, 16, 25, 36… quel nombre ensuite ? Beaucoup répondent 47. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
