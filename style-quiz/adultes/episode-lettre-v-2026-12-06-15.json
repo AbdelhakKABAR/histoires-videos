@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre V",
+ "subject": "Lettre V",
+ "banner": "Quiz lettre V",
+ "mode": "lettre",
+ "letter": "V",
+ "icon": "🧠",
+ "symbols": ["V","A","B","C","?","!","★","✦","V","Z","M","?","●","◆","V","✧"],
+ "description": "🔤 Quiz lettre V : toutes les réponses commencent par V ! Du violet au vautour… Tu as trouvé la dernière ? Ton score en commentaire 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Dis-moi ton score en commentaire, et abonne-toi : la prochaine lettre arrive ce soir !",
+ "questions": [
+  {"q": "Quelle couleur obtient-on en mélangeant du rouge et du bleu ?", "qd": "Rouge + bleu = quelle couleur ?", "answer": "Violet", "say": "Le violet !", "level": 0},
+  {"q": "Quel appareil fait tourner ses pales pour nous rafraîchir quand il fait chaud ?", "qd": "Appareil qui rafraîchit avec des pales ?", "answer": "Ventilateur", "say": "Le ventilateur !", "level": 0},
+  {"q": "Quel monstre de légende boit du sang et a peur de l'ail ?", "qd": "Monstre qui boit du sang et craint l'ail ?", "answer": "Vampire", "say": "Le vampire !", "level": 0},
+  {"q": "Quel grand oiseau au cou souvent déplumé se nourrit d'animaux morts ?", "qd": "Grand oiseau qui mange des animaux morts ?", "answer": "Vautour", "say": "Le vautour !", "level": 1},
+  {"q": "Quelle est la capitale de la Pologne ?", "qd": "Capitale de la Pologne ?", "answer": "Varsovie", "say": "Varsovie !", "level": 1},
+  {"q": "Quelle sauce à l'huile et au vinaigre met-on sur la salade ?", "qd": "Sauce huile et vinaigre pour la salade ?", "answer": "Vinaigrette", "say": "La vinaigrette !", "level": 1},
+  {"q": "Quel chef gaulois a été vaincu par Jules César à Alésia ?", "qd": "Chef gaulois vaincu à Alésia ?", "answer": "Vercingétorix", "say": "Vercingétorix !", "level": 2},
+  {"q": "Quel dieu romain du feu et de la forge a donné son nom aux volcans ?", "qd": "Dieu romain du feu et de la forge ?", "answer": "Vulcain", "say": "Vulcain !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre V !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 3 trouve la dernière",
+ "accroche_dite": "Seulement une personne sur trois trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE V"
+}
