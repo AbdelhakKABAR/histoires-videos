@@ -1,0 +1,26 @@
+{
+ "title": "La région de chaque musique traditionnelle",
+ "subject": "Musique",
+ "banner": "Quiz : la région de chaque musique",
+ "icon": "🎶",
+ "symbols": ["🎶","🎵","🥁","🎻","🪗","💃","🕺","🎼","🎷","✨","⭐","🪕","🎺","🎤","✦","🪘"],
+ "description": "🎶 Quiz France : la région de chaque musique traditionnelle ? Fest-noz, bourrée… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #testculturegenerale #musique #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz musique de France ! Le fest-noz, avec son biniou et sa bombarde, vient de quelle région ?", "qd": "Le fest-noz et le biniou ?", "a": [["","Normandie"],["","Bretagne"],["","Alsace"],["","Bourgogne"]], "ok": 1, "say": "La Bretagne !", "level": 0},
+  {"q": "Les célèbres chants polyphoniques d'hommes, comme la paghjella, viennent de quelle île ?", "qd": "Les polyphonies, la paghjella ?", "a": [["","Corse"],["","Sardaigne"],["","Belle-Île"],["","Ré"]], "ok": 0, "say": "La Corse !", "level": 0},
+  {"q": "La farandole, dansée au son du galoubet et du tambourin, vient de quelle région ?", "qd": "La farandole et le tambourin ?", "a": [["","Picardie"],["","Lorraine"],["","Champagne"],["","Provence"]], "ok": 3, "say": "La Provence !", "level": 0},
+  {"q": "La bourrée, dansée au son de la cabrette, est la danse de quelle région ?", "qd": "La bourrée et la cabrette ?", "a": [["","Alsace"],["","Normandie"],["","Auvergne"],["","Corse"]], "ok": 2, "say": "L'Auvergne !", "level": 1},
+  {"q": "Le txistu, une petite flûte à trois trous, est l'instrument de quel pays ?", "qd": "Le txistu, la flûte à trois trous ?", "a": [["","Pays basque"],["","Savoie"],["","Bretagne"],["","Flandre"]], "ok": 0, "say": "Le Pays basque !", "level": 1},
+  {"q": "La sardane, une ronde où l'on se tient par la main, se danse dans quelle région ?", "qd": "La sardane ?", "a": [["","Savoie"],["","Roussillon"],["","Normandie"],["","Lorraine"]], "ok": 1, "say": "Le Roussillon, en pays catalan !", "level": 1},
+  {"q": "Le maloya, musique classée à l'UNESCO, vient de quelle île française ?", "qd": "Le maloya ?", "a": [["","Martinique"],["","Tahiti"],["","La Réunion"],["","Guadeloupe"]], "ok": 2, "say": "La Réunion !", "level": 2},
+  {"q": "Le gwoka, musique de tambours ka classée à l'UNESCO, vient de quelle île ?", "qd": "Le gwoka et ses tambours ka ?", "a": [["","Martinique"],["","La Réunion"],["","Mayotte"],["","Guadeloupe"]], "ok": 3, "say": "La Guadeloupe !", "level": 3}
+ ],
+ "bonus": {"q": "Le French cancan est né dans quelle ville de France ?", "qd": "Dans quelle ville est né le French cancan ?"},
+ "accroche": "90 % ratent la dernière musique",
+ "accroche_dite": "Quatre-vingt-dix pour cent des gens ratent la dernière musique !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
