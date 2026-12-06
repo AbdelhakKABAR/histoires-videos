@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 77",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "3",
+  "7",
+  "15",
+  "27",
+  "43"
+ ],
+ "options": [
+  "59",
+  "61",
+  "63",
+  "67"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 59",
+ "accroche_pill": "SUITE LOGIQUE N° 77",
+ "accroche_dite": "Suite soixante-dix-sept : beaucoup de gens répondent cinquante-neuf. Et toi ?",
+ "question_dite": "Trois, sept, quinze, vingt-sept, quarante-trois… Et ensuite ?",
+ "explication": "On ajoute 4, 8, 12, 16, puis 20 (les multiples de 4) : 43 + 20 = 63.",
+ "explication_dite": "Soixante-trois ! On ajoute les multiples de quatre : quatre, huit, douze, seize, puis vingt.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite soixante-dix-huit !",
+ "fin_ecrite": "Abonne-toi pour la n° 78 !",
+ "description": "🔢 Suite logique n° 77 : 3, 7, 15, 27, 43… quel nombre ensuite ? Beaucoup répondent 59. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
