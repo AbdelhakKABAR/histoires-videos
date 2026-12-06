@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 78",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["5", "10", "20", "35", "55"],
+ "options": ["75", "110", "80", "85"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Ceux qui doublent répondent 110",
+ "accroche_pill": "SUITE LOGIQUE N° 78",
+ "accroche_dite": "Suite soixante-dix-huit : ceux qui doublent répondent cent dix. Et toi ?",
+ "question_dite": "Cinq, dix, vingt, trente-cinq, cinquante-cinq… Et ensuite ?",
+ "explication": "On ajoute 5, 10, 15, 20, puis 25 (les multiples de 5) : 55 + 25 = 80.",
+ "explication_dite": "Quatre-vingts ! On ajoute les multiples de cinq : cinq, dix, quinze, vingt, puis vingt-cinq.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite soixante-dix-neuf !",
+ "fin_ecrite": "Abonne-toi pour la n° 79 !",
+ "description": "🔢 Suite logique n° 78 : 5, 10, 20, 35, 55… quel nombre ensuite ? Ceux qui doublent tombent dans le piège. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
