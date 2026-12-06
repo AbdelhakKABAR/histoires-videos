@@ -894,6 +894,21 @@
     "Vercingétorix",
     "Vulcain"
    ]
+  },
+  {
+   "lettre": "A",
+   "date": "2026-12-06",
+   "fichier": "episode-lettre-a-2026-12-06-19.json",
+   "reponses": [
+    "Anniversaire",
+    "Ambulance",
+    "Autruche",
+    "Asperge",
+    "Autriche",
+    "Athlétisme",
+    "Achille",
+    "Andes"
+   ]
   }
  ]
 }

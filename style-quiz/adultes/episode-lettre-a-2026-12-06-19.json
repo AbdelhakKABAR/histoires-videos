@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre A",
+ "subject": "Lettre A",
+ "banner": "Quiz lettre A",
+ "mode": "lettre",
+ "letter": "A",
+ "icon": "🧠",
+ "symbols": ["A","B","C","D","?","!","★","✦","A","Z","M","?","●","◆","A","✧"],
+ "description": "🔤 Quiz lettre A : toutes les réponses commencent par A ! De l'anniversaire à l'asperge… Seuls 25 % trouvent la dernière. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel jour fête-t-on chaque année en soufflant des bougies sur un gâteau ?", "qd": "Fête où l'on souffle des bougies ?", "answer": "Anniversaire", "say": "L'anniversaire !", "level": 0},
+  {"q": "Quel véhicule avec une sirène emmène les blessés à l'hôpital ?", "qd": "Véhicule qui emmène les blessés ?", "answer": "Ambulance", "say": "L'ambulance !", "level": 0},
+  {"q": "Quel très grand oiseau ne vole pas mais court très vite ?", "qd": "Grand oiseau qui court mais ne vole pas ?", "answer": "Autruche", "say": "L'autruche !", "level": 0},
+  {"q": "Quel légume en forme de longue tige, blanc ou vert, se mange au printemps ?", "qd": "Légume en tige, blanc ou vert, du printemps ?", "answer": "Asperge", "say": "L'asperge !", "level": 1},
+  {"q": "Quel pays d'Europe a pour capitale Vienne ?", "qd": "Pays dont la capitale est Vienne ?", "answer": "Autriche", "say": "L'Autriche !", "level": 1},
+  {"q": "Quel sport regroupe la course, le saut et le lancer ?", "qd": "Sport de course, saut et lancer ?", "answer": "Athlétisme", "say": "L'athlétisme !", "level": 1},
+  {"q": "Quel héros grec de la guerre de Troie n'était vulnérable qu'au talon ?", "qd": "Héros grec vulnérable au talon ?", "answer": "Achille", "say": "Achille !", "level": 2},
+  {"q": "Quelle chaîne de montagnes est la plus longue du monde, en Amérique du Sud ?", "qd": "Plus longue chaîne de montagnes du monde ?", "answer": "Andes", "say": "Les Andes !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre A !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls 25 % trouvent la dernière",
+ "accroche_dite": "Seulement vingt-cinq pour cent des gens trouvent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE A"
+}
