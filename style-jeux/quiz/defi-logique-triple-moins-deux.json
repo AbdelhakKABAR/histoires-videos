@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 79",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "4", "10", "28", "82"],
+ "options": ["164", "244", "246", "240"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 246",
+ "accroche_pill": "SUITE LOGIQUE N° 79",
+ "accroche_dite": "Suite soixante-dix-neuf : beaucoup répondent deux cent quarante-six. Et toi ?",
+ "question_dite": "Deux, quatre, dix, vingt-huit, quatre-vingt-deux… Et ensuite ?",
+ "explication": "On multiplie par 3 puis on retire 2 : 82 × 3 = 246, moins 2 = 244.",
+ "explication_dite": "Deux cent quarante-quatre ! On multiplie par trois, puis on retire deux.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite quatre-vingts !",
+ "fin_ecrite": "Abonne-toi pour la n° 80 !",
+ "description": "🔢 Suite logique n° 79 : 2, 4, 10, 28, 82… quel nombre ensuite ? Le piège est juste à côté de la bonne réponse. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
