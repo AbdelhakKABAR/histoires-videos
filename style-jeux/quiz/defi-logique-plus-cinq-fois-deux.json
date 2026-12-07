@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 81",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "7", "14", "19", "38", "43"],
+ "options": ["48", "76", "86", "88"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 48",
+ "accroche_pill": "SUITE LOGIQUE N° 81",
+ "accroche_dite": "Suite quatre-vingt-un : beaucoup répondent quarante-huit. Et toi ?",
+ "question_dite": "Deux, sept, quatorze, dix-neuf, trente-huit, quarante-trois… Et ensuite ?",
+ "explication": "On ajoute 5, puis on double, à tour de rôle : 43 × 2 = 86.",
+ "explication_dite": "Quatre-vingt-six ! On ajoute cinq, puis on double, à tour de rôle : quarante-trois fois deux.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite quatre-vingt-deux !",
+ "fin_ecrite": "Abonne-toi pour la n° 82 !",
+ "description": "🔢 Suite logique n° 81 : 2, 7, 14, 19, 38, 43… quel nombre ensuite ? Beaucoup répondent 48, mais c'est un piège. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
