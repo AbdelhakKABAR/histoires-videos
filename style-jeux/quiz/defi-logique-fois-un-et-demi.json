@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 80",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["16", "24", "36", "54"],
+ "options": ["72", "81", "78", "90"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 72",
+ "accroche_pill": "SUITE LOGIQUE N° 80",
+ "accroche_dite": "Suite quatre-vingts : beaucoup répondent soixante-douze. Et toi ?",
+ "question_dite": "Seize, vingt-quatre, trente-six, cinquante-quatre… Et ensuite ?",
+ "explication": "Chaque nombre gagne sa moitié (× 1,5) : 54 + 27 = 81.",
+ "explication_dite": "Quatre-vingt-un ! Chaque nombre gagne sa moitié : cinquante-quatre plus vingt-sept.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite quatre-vingt-un !",
+ "fin_ecrite": "Abonne-toi pour la n° 81 !",
+ "description": "🔢 Suite logique n° 80 : 16, 24, 36, 54… quel nombre ensuite ? Beaucoup répondent 72 et tombent dans le piège. Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
