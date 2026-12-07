@@ -1,0 +1,243 @@
+{
+ "title": "Les traditions de Noël en France",
+ "subject": "Noël",
+ "banner": "Quiz : les traditions de Noël",
+ "icon": "🎄",
+ "symbols": [
+  "🎄",
+  "🎅",
+  "⭐",
+  "🎁",
+  "❄️",
+  "🔔",
+  "🕯️",
+  "🍪",
+  "✨",
+  "🦌",
+  "☃️",
+  "🎀",
+  "🌟",
+  "🍫",
+  "✦",
+  "🧦"
+ ],
+ "description": "🎄 Quiz France : les traditions de Noël ! Treize desserts, blé de la Sainte-Barbe… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #culturegenerale #noel #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {
+   "q": "Quiz Noël en France ! Les treize desserts de Noël sont une tradition de quelle région ?",
+   "qd": "Les treize desserts de Noël ?",
+   "a": [
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Alsace"
+    ],
+    [
+     "",
+     "Provence"
+    ],
+    [
+     "",
+     "Normandie"
+    ]
+   ],
+   "ok": 2,
+   "say": "La Provence !",
+   "level": 0
+  },
+  {
+   "q": "La Saint-Nicolas, le six décembre, est surtout fêtée dans quelle région ?",
+   "qd": "La Saint-Nicolas, le 6 décembre ?",
+   "a": [
+    [
+     "",
+     "Lorraine"
+    ],
+    [
+     "",
+     "Corse"
+    ],
+    [
+     "",
+     "Provence"
+    ],
+    [
+     "",
+     "Bretagne"
+    ]
+   ],
+   "ok": 0,
+   "say": "La Lorraine !",
+   "level": 0
+  },
+  {
+   "q": "Quel personnage accompagne saint Nicolas pour gronder les enfants pas sages ?",
+   "qd": "Le compagnon de saint Nicolas ?",
+   "a": [
+    [
+     "",
+     "Le Père Noël"
+    ],
+    [
+     "",
+     "Un lutin"
+    ],
+    [
+     "",
+     "Le Croquemitaine"
+    ],
+    [
+     "",
+     "Le Père Fouettard"
+    ]
+   ],
+   "ok": 3,
+   "say": "Le Père Fouettard !",
+   "level": 0
+  },
+  {
+   "q": "En Provence, que fait-on germer dans des coupelles à partir de la Sainte-Barbe, le quatre décembre ?",
+   "qd": "Ce qu'on fait germer à la Sainte-Barbe ?",
+   "a": [
+    [
+     "",
+     "Du riz"
+    ],
+    [
+     "",
+     "Du blé"
+    ],
+    [
+     "",
+     "Du maïs"
+    ],
+    [
+     "",
+     "Du thé"
+    ]
+   ],
+   "ok": 1,
+   "say": "Du blé !",
+   "level": 1
+  },
+  {
+   "q": "Les santons de Provence, ces petites figurines, servent à décorer quoi ?",
+   "qd": "Les santons décorent… ?",
+   "a": [
+    [
+     "",
+     "La crèche"
+    ],
+    [
+     "",
+     "Le sapin"
+    ],
+    [
+     "",
+     "La bûche"
+    ],
+    [
+     "",
+     "La porte"
+    ]
+   ],
+   "ok": 0,
+   "say": "La crèche !",
+   "level": 1
+  },
+  {
+   "q": "Les papillotes, ces chocolats de Noël emballés avec une blague, sont nées dans quelle ville ?",
+   "qd": "La ville des papillotes ?",
+   "a": [
+    [
+     "",
+     "Brest"
+    ],
+    [
+     "",
+     "Lille"
+    ],
+    [
+     "",
+     "Lyon"
+    ],
+    [
+     "",
+     "Nice"
+    ]
+   ],
+   "ok": 2,
+   "say": "Lyon !",
+   "level": 1
+  },
+  {
+   "q": "Le pain d'épices le plus célèbre de France, celui de Mulot et Petitjean, vient de quelle ville ?",
+   "qd": "Le pain d'épices de Mulot et Petitjean ?",
+   "a": [
+    [
+     "",
+     "Pau"
+    ],
+    [
+     "",
+     "Brest"
+    ],
+    [
+     "",
+     "Nice"
+    ],
+    [
+     "",
+     "Dijon"
+    ]
+   ],
+   "ok": 3,
+   "say": "Dijon !",
+   "level": 2
+  },
+  {
+   "q": "Quelle ville d'Alsace se dit le berceau du sapin de Noël, cité dans un document de 1521 ?",
+   "qd": "Le berceau du sapin de Noël ?",
+   "a": [
+    [
+     "",
+     "Colmar"
+    ],
+    [
+     "",
+     "Sélestat"
+    ],
+    [
+     "",
+     "Strasbourg"
+    ],
+    [
+     "",
+     "Mulhouse"
+    ]
+   ],
+   "ok": 1,
+   "say": "Sélestat !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Quel animal accompagne traditionnellement saint Nicolas dans sa tournée ?",
+  "qd": "L'animal qui accompagne saint Nicolas ?"
+ },
+ "accroche": "Seul 1 Français sur 10 trouve la dernière",
+ "accroche_dite": "Seul un Français sur dix trouve la dernière !",
+ "accroche_pill": "SPÉCIAL NOËL"
+}
