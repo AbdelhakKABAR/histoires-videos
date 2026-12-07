@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 82",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "4", "16", "256"],
+ "options": ["1024", "4096", "65536", "512"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 1024",
+ "accroche_pill": "SUITE LOGIQUE N° 82",
+ "accroche_dite": "Suite quatre-vingt-deux : beaucoup répondent mille vingt-quatre. Et toi ?",
+ "question_dite": "Deux, quatre, seize, deux cent cinquante-six… Et ensuite ?",
+ "explication": "Chaque nombre est le carré du précédent : 256 × 256 = 65536.",
+ "explication_dite": "Soixante-cinq mille cinq cent trente-six ! Chaque nombre est le carré du précédent : deux cent cinquante-six fois deux cent cinquante-six.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite quatre-vingt-trois !",
+ "fin_ecrite": "Abonne-toi pour la n° 83 !",
+ "description": "🔢 Suite logique n° 82 : 2, 4, 16, 256… quel nombre ensuite ? Beaucoup répondent 1024, mais le piège est là. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
