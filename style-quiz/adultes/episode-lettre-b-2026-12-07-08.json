@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre B",
+ "subject": "Lettre B",
+ "banner": "Quiz lettre B",
+ "mode": "lettre",
+ "letter": "B",
+ "icon": "🧠",
+ "symbols": ["B","A","C","D","?","!","★","✦","B","Z","M","?","●","◆","B","✧"],
+ "description": "🔤 Quiz lettre B : toutes les réponses commencent par B ! Du biscuit à la Bretagne… La dernière piège 3 personnes sur 4. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel petit gâteau sec aime-t-on tremper dans son lait ou son café ?", "qd": "Petit gâteau sec qu'on trempe dans le lait ?", "answer": "Biscuit", "say": "Le biscuit !", "level": 0},
+  {"q": "Quelle petite bouteille avec une tétine sert à nourrir les bébés ?", "qd": "Bouteille à tétine pour nourrir bébé ?", "answer": "Biberon", "say": "Le biberon !", "level": 0},
+  {"q": "Quel véhicule flotte sur l'eau pour transporter des passagers ?", "qd": "Véhicule qui flotte sur l'eau ?", "answer": "Bateau", "say": "Le bateau !", "level": 0},
+  {"q": "Quelle région française a pour capitale Rennes ?", "qd": "Région dont la capitale est Rennes ?", "answer": "Bretagne", "say": "La Bretagne !", "level": 1},
+  {"q": "Quelle est la capitale de la Thaïlande ?", "qd": "Capitale de la Thaïlande ?", "answer": "Bangkok", "say": "Bangkok !", "level": 1},
+  {"q": "Quel sport de combat se pratique avec des gants, sur un ring ?", "qd": "Sport de combat avec des gants, sur un ring ?", "answer": "Boxe", "say": "La boxe !", "level": 1},
+  {"q": "Quel est le surnom de la grosse cloche de la tour de l'horloge, à Londres ?", "qd": "Surnom de la grosse cloche de Londres ?", "answer": "Big Ben", "say": "Big Ben !", "level": 2},
+  {"q": "Quel pays d'Europe de l'Est a pour capitale Sofia ?", "qd": "Pays dont la capitale est Sofia ?", "answer": "Bulgarie", "say": "La Bulgarie !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre B !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 personnes sur 4",
+ "accroche_dite": "La dernière question piège trois personnes sur quatre !",
+ "accroche_pill": "QUIZ LETTRE B"
+}
