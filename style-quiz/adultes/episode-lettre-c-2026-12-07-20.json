@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre C",
+ "subject": "Lettre C",
+ "banner": "Quiz lettre C",
+ "mode": "lettre",
+ "letter": "C",
+ "icon": "🧠",
+ "symbols": ["C","A","B","D","?","!","★","✦","C","Z","M","?","●","◆","C","✧"],
+ "description": "🔤 Quiz lettre C : toutes les réponses commencent par C ! Du cheval à la Colombie… La dernière en piège plus d'un sur deux. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel animal hennit et galope ?", "qd": "Animal qui hennit et galope ?", "answer": "Cheval", "say": "Le cheval !", "level": 0},
+  {"q": "Quel outil à deux lames sert à couper le papier ?", "qd": "Outil à deux lames pour couper le papier ?", "answer": "Ciseaux", "say": "Les ciseaux !", "level": 0},
+  {"q": "Quelle viennoiserie a la forme d'une lune ?", "qd": "Viennoiserie en forme de lune ?", "answer": "Croissant", "say": "Le croissant !", "level": 0},
+  {"q": "Quel pays d'Amérique du Sud a pour capitale Bogota ?", "qd": "Pays dont la capitale est Bogota ?", "answer": "Colombie", "say": "La Colombie !", "level": 1},
+  {"q": "Quelle station de ski se trouve au pied du mont Blanc ?", "qd": "Station au pied du mont Blanc ?", "answer": "Chamonix", "say": "Chamonix !", "level": 1},
+  {"q": "Quel sport pratique-t-on pendant le Tour de France ?", "qd": "Sport du Tour de France ?", "answer": "Cyclisme", "say": "Le cyclisme !", "level": 1},
+  {"q": "Quelle est la capitale de l'Australie ?", "qd": "Capitale de l'Australie ?", "answer": "Canberra", "say": "Canberra, et pas Sydney !", "level": 2},
+  {"q": "Quelle île de la Méditerranée a pour capitale Nicosie ?", "qd": "Île dont la capitale est Nicosie ?", "answer": "Chypre", "say": "Chypre !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre C !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 1 personne sur 2",
+ "accroche_dite": "La dernière question piège une personne sur deux !",
+ "accroche_pill": "QUIZ LETTRE C"
+}
