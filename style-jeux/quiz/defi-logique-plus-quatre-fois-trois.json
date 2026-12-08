@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 85",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "1",
+  "5",
+  "15",
+  "19",
+  "57"
+ ],
+ "options": [
+  "171",
+  "61",
+  "60",
+  "65"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 171",
+ "accroche_pill": "SUITE LOGIQUE N° 85",
+ "accroche_dite": "Suite quatre-vingt-cinq : presque tout le monde répond cent soixante et onze. Et toi ?",
+ "question_dite": "Un, cinq, quinze, dix-neuf, cinquante-sept… Et ensuite ?",
+ "explication": "Alternance +4 puis ×3 : 1+4=5, 5×3=15, 15+4=19, 19×3=57, 57+4 = 61.",
+ "explication_dite": "Soixante et un ! On ajoute quatre, puis on multiplie par trois, à tour de rôle. Après fois trois, c'est plus quatre.",
+ "fin": "Tu avais dit cent soixante et onze ? Dis-le en commentaire, et abonne-toi pour la suite quatre-vingt-six !",
+ "fin_ecrite": "Abonne-toi pour la n° 86 !",
+ "description": "🔢 Suite logique n° 85 : 1, 5, 15, 19, 57… quel nombre ensuite ? Presque tout le monde dit 171, le piège ! Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
