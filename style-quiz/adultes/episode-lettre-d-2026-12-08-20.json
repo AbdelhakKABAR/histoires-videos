@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre D",
+ "subject": "Lettre D",
+ "banner": "Quiz lettre D",
+ "mode": "lettre",
+ "letter": "D",
+ "icon": "🧠",
+ "symbols": ["D","A","B","E","?","!","★","✦","D","Z","M","?","●","◆","D","✧"],
+ "description": "🔤 Quiz lettre D : toutes les réponses commencent par D ! Du dessert au dalmatien… Seuls 2 sur 10 trouvent la dernière. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Comment s'appelle le plat sucré servi à la fin du repas ?", "qd": "Plat sucré de la fin du repas ?", "answer": "Dessert", "say": "Le dessert !", "level": 0},
+  {"q": "Quel est le mois de Noël ?", "qd": "Le mois de Noël ?", "answer": "Décembre", "say": "Décembre !", "level": 0},
+  {"q": "Qu'est-ce qu'on se brosse matin et soir ?", "qd": "On se les brosse matin et soir ?", "answer": "Dents", "say": "Les dents !", "level": 0},
+  {"q": "Quel chien blanc à taches noires a son film avec cent un chiots ?", "qd": "Chien blanc à taches noires ?", "answer": "Dalmatien", "say": "Le dalmatien !", "level": 1},
+  {"q": "Dans quel livre cherche-t-on le sens des mots ?", "qd": "Livre qui donne le sens des mots ?", "answer": "Dictionnaire", "say": "Le dictionnaire !", "level": 1},
+  {"q": "Comment appelle-t-on une colline de sable formée par le vent ?", "qd": "Colline de sable formée par le vent ?", "answer": "Dune", "say": "La dune !", "level": 1},
+  {"q": "Quel poète italien a écrit La Divine Comédie ?", "qd": "Auteur de La Divine Comédie ?", "answer": "Dante", "say": "Dante !", "level": 2},
+  {"q": "Quel philosophe a dirigé l'Encyclopédie avec d'Alembert ?", "qd": "Il dirigea l'Encyclopédie avec d'Alembert ?", "answer": "Diderot", "say": "Diderot !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre D !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls 2 sur 10 trouvent la dernière",
+ "accroche_dite": "Seulement deux personnes sur dix trouvent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE D"
+}
