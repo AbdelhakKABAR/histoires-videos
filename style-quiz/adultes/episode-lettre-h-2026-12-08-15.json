@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre H",
+ "subject": "Lettre H",
+ "banner": "Quiz lettre H",
+ "mode": "lettre",
+ "letter": "H",
+ "icon": "🧠",
+ "symbols": ["H","A","B","D","?","!","★","✦","H","Z","M","?","●","◆","H","✧"],
+ "description": "🔤 Quiz lettre H : toutes les réponses commencent par H ! Du hamburger à l'harmonica… La dernière piège 3 personnes sur 4. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel sandwich rond au steak haché vient des États-Unis ?", "qd": "Sandwich rond au steak haché ?", "answer": "Hamburger", "say": "Le hamburger !", "level": 0},
+  {"q": "Quel légume vert, long et fin, mange-t-on avec le gigot ?", "qd": "Légume vert, long et fin ?", "answer": "Haricot", "say": "Le haricot vert !", "level": 0},
+  {"q": "Dans quel bâtiment soigne-t-on les malades et les blessés ?", "qd": "Lieu où l'on soigne les malades ?", "answer": "Hôpital", "say": "L'hôpital !", "level": 0},
+  {"q": "Quel petit instrument se joue en soufflant, comme dans les westerns ?", "qd": "Petit instrument des westerns ?", "answer": "Harmonica", "say": "L'harmonica !", "level": 1},
+  {"q": "Quel héros de la mythologie a accompli les douze travaux ?", "qd": "Héros des douze travaux ?", "answer": "Hercule", "say": "Hercule !", "level": 1},
+  {"q": "Quel poisson a une tête qui ressemble à celle d'un cheval ?", "qd": "Poisson à tête de cheval ?", "answer": "Hippocampe", "say": "L'hippocampe !", "level": 1},
+  {"q": "Quel dieu grec règne sur le royaume des morts ?", "qd": "Dieu grec des Enfers ?", "answer": "Hadès", "say": "Hadès !", "level": 2},
+  {"q": "Quel pays d'Amérique centrale a pour capitale Tegucigalpa ?", "qd": "Pays dont la capitale est Tegucigalpa ?", "answer": "Honduras", "say": "Le Honduras !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre H !",
+ "intro_speed": 0.9,
+ "accroche": "3 personnes sur 4 ratent la dernière",
+ "accroche_dite": "Trois personnes sur quatre ratent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE H"
+}

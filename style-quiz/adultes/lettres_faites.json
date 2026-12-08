@@ -939,6 +939,21 @@
     "Canberra",
     "Chypre"
    ]
+  },
+  {
+   "lettre": "H",
+   "date": "2026-12-08",
+   "fichier": "episode-lettre-h-2026-12-08-15.json",
+   "reponses": [
+    "Hamburger",
+    "Haricot",
+    "Hôpital",
+    "Harmonica",
+    "Hercule",
+    "Hippocampe",
+    "Hadès",
+    "Honduras"
+   ]
   }
  ]
 }
