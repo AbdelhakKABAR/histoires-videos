@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 84",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "4",
+  "16",
+  "36",
+  "64",
+  "100"
+ ],
+ "options": [
+  "121",
+  "128",
+  "144",
+  "136"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 121",
+ "accroche_pill": "SUITE LOGIQUE N° 84",
+ "accroche_dite": "Suite quatre-vingt-quatre : beaucoup répondent cent vingt et un. Et toi ?",
+ "question_dite": "Quatre, seize, trente-six, soixante-quatre, cent… Et ensuite ?",
+ "explication": "Carrés des nombres pairs : 2², 4², 6², 8², 10², puis 12² = 144.",
+ "explication_dite": "Cent quarante-quatre ! Ce sont les carrés des nombres pairs, jusqu'à douze fois douze.",
+ "fin": "Tu avais dit cent vingt et un ? Abonne-toi pour la suite quatre-vingt-cinq !",
+ "fin_ecrite": "Abonne-toi pour la n° 85 !",
+ "description": "🔢 Suite logique n° 84 : 4, 16, 36, 64, 100… quel nombre ensuite ? Beaucoup répondent 121, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
