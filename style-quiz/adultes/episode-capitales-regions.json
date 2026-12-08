@@ -4,7 +4,7 @@
  "banner": "Quiz France : les capitales de région",
  "icon": "🗺",
  "symbols": ["🗺","🇫🇷","📍","🏛","🧭","✨","🏙","⭐","🌍","🏰","🗼","✦","🌟","🚩","🏘","🥖"],
- "description": "🗺 Quiz France : la capitale de chaque région ! Bretagne, Grand Est… La dernière piège presque tout le monde. Ton score sur 8 ? 👇 #quiz #testculturegenerale #geographie #france #publiostudio",
+ "description": "🗺 Quiz France : la capitale de chaque région ! Bretagne, Grand Est… La dernière piège presque tout le monde. Ton score sur 5 ? 👇 #quiz #testculturegenerale #geographie #france #publiostudio",
  "wait": 5,
  "skip_first_level": true,
  "levels": ["facile","normal","difficile","impossible"],
