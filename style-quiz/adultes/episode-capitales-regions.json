@@ -1,0 +1,26 @@
+{
+ "title": "La capitale de chaque région",
+ "subject": "Géographie",
+ "banner": "Quiz France : les capitales de région",
+ "icon": "🗺",
+ "symbols": ["🗺","🇫🇷","📍","🏛","🧭","✨","🏙","⭐","🌍","🏰","🗼","✦","🌟","🚩","🏘","🥖"],
+ "description": "🗺 Quiz France : la capitale de chaque région ! Bretagne, Grand Est… La dernière piège presque tout le monde. Ton score sur 8 ? 👇 #quiz #testculturegenerale #geographie #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France, les capitales de région ! Quelle est la capitale de la Bretagne ?", "qd": "La capitale de la Bretagne ?", "a": [["","Brest"],["","Rennes"],["","Quimper"],["","Saint-Malo"]], "ok": 1, "say": "Rennes !", "level": 0},
+  {"q": "Quelle est la capitale de la région Provence-Alpes-Côte d'Azur ?", "qd": "La capitale de la région PACA ?", "a": [["","Nice"],["","Toulon"],["","Avignon"],["","Marseille"]], "ok": 3, "say": "Marseille !", "level": 0},
+  {"q": "Quelle est la capitale de l'Occitanie ?", "qd": "La capitale de l'Occitanie ?", "a": [["","Toulouse"],["","Montpellier"],["","Nîmes"],["","Perpignan"]], "ok": 0, "say": "Toulouse !", "level": 0},
+  {"q": "Quelle est la capitale du Grand Est ?", "qd": "La capitale du Grand Est ?", "a": [["","Metz"],["","Reims"],["","Strasbourg"],["","Nancy"]], "ok": 2, "say": "Strasbourg !", "level": 1},
+  {"q": "Quelle est la capitale des Hauts-de-France ?", "qd": "La capitale des Hauts-de-France ?", "a": [["","Amiens"],["","Lille"],["","Arras"],["","Calais"]], "ok": 1, "say": "Lille !", "level": 1},
+  {"q": "Quelle est la capitale de la Nouvelle-Aquitaine ?", "qd": "La capitale de la Nouvelle-Aquitaine ?", "a": [["","Limoges"],["","Poitiers"],["","Bordeaux"],["","La Rochelle"]], "ok": 2, "say": "Bordeaux !", "level": 1},
+  {"q": "Quelle est la capitale de la Bourgogne-Franche-Comté ?", "qd": "La capitale de la Bourgogne-Franche-Comté ?", "a": [["","Besançon"],["","Auxerre"],["","Mâcon"],["","Dijon"]], "ok": 3, "say": "Dijon !", "level": 2},
+  {"q": "Et la plus dure : quelle est la capitale du Centre-Val de Loire ?", "qd": "La capitale du Centre-Val de Loire ?", "a": [["","Orléans"],["","Tours"],["","Blois"],["","Bourges"]], "ok": 0, "say": "Orléans ! Pas Tours !", "level": 3}
+ ],
+ "bonus": {"q": "Quelle est la capitale de la Corse ?", "qd": "Quelle est la capitale de la Corse ?"},
+ "accroche": "8 Français sur 10 ratent la dernière",
+ "accroche_dite": "Huit Français sur dix ratent la dernière région !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
