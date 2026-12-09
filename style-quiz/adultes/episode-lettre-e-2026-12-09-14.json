@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre E",
+ "subject": "Lettre E",
+ "banner": "Quiz lettre E",
+ "mode": "lettre",
+ "letter": "E",
+ "icon": "🧠",
+ "symbols": ["E","A","B","É","?","!","★","✦","E","Z","M","?","●","◆","E","✧"],
+ "description": "🔤 Quiz lettre E : toutes les réponses commencent par E ! De l'échelle à l'épée… Tu trouves la dernière sans indice ? Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Avec quel objet à barreaux monte-t-on sur le toit ?", "qd": "Objet à barreaux pour monter sur le toit ?", "answer": "Échelle", "say": "L'échelle !", "level": 0},
+  {"q": "Comment appelle-t-on un enfant qui va à l'école ?", "qd": "Un enfant qui va à l'école ?", "answer": "Élève", "say": "Un élève !", "level": 0},
+  {"q": "Avec quoi frotte-t-on la vaisselle, souvent jaune et verte ?", "qd": "On frotte la vaisselle avec ?", "answer": "Éponge", "say": "L'éponge !", "level": 0},
+  {"q": "Quelle arme à longue lame portaient les chevaliers et les mousquetaires ?", "qd": "Arme à lame des mousquetaires ?", "answer": "Épée", "say": "L'épée !", "level": 1},
+  {"q": "Quel légume blanc, appelé chicon dans le Nord, se mange en salade ou au jambon ?", "qd": "Légume blanc appelé chicon dans le Nord ?", "answer": "Endive", "say": "L'endive !", "level": 1},
+  {"q": "Quel pays d'Afrique a pour capitale Addis-Abeba ?", "qd": "Pays dont la capitale est Addis-Abeba ?", "answer": "Éthiopie", "say": "L'Éthiopie !", "level": 1},
+  {"q": "Dans quel pays se trouve la ville de Tallinn, au bord de la mer Baltique ?", "qd": "Tallinn est la capitale de quel pays ?", "answer": "Estonie", "say": "L'Estonie !", "level": 2},
+  {"q": "Quel héros troyen, fils d'Aphrodite, donne son nom au poème de Virgile ?", "qd": "Héros troyen chanté par Virgile ?", "answer": "Énée", "say": "Énée !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre E !",
+ "intro_speed": 0.9,
+ "accroche": "Personne ne trouve la dernière en 5 s",
+ "accroche_dite": "Personne ne trouve la dernière question en cinq secondes !",
+ "accroche_pill": "QUIZ LETTRE E"
+}
