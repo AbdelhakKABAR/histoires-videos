@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 87",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "J",
+  "M",
+  "M",
+  "J",
+  "S"
+ ],
+ "options": [
+  "O",
+  "D",
+  "N",
+  "A"
+ ],
+ "ok": 2,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Le piège, c'est le O",
+ "accroche_pill": "SUITE LOGIQUE N° 87",
+ "accroche_dite": "Suite quatre-vingt-sept : presque tout le monde tombe dans le piège du O. Et toi ?",
+ "question_dite": "J, M, M, J, S… Quelle lettre vient ensuite ?",
+ "explication": "Un mois sur deux : Janvier, Mars, Mai, Juillet, Septembre, puis Novembre → N.",
+ "explication_dite": "N ! On prend un mois sur deux : janvier, mars, mai, juillet, septembre… puis novembre.",
+ "fin": "Tu avais dit O ? Dis-le en commentaire, et abonne-toi pour la suite quatre-vingt-huit !",
+ "fin_ecrite": "Abonne-toi pour la n° 88 !",
+ "description": "🔢 Suite logique n° 87 : J, M, M, J, S… quelle lettre ensuite ? Le piège, c'est le O ! Tu as trouvé ? 👇 #suitelogique #testculturegenerale #mois #enigme #publiostudio"
+}
