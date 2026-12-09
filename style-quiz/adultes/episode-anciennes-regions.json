@@ -4,7 +4,7 @@
  "banner": "Quiz : les anciennes régions",
  "icon": "🗺",
  "symbols": ["🗺","🇫🇷","📍","🏰","🌾","⛰","🧭","✨","🏞","🍇","⭐","🌊","🗼","✦","🥖","🧀"],
- "description": "🗺 Quiz France : que sont devenues les anciennes régions ? L'Alsace, la Picardie… Ton score sur 8 ? Et la question bonus ? 👇 #quiz #quizz #geographie #france #publiostudio",
+ "description": "🗺 Quiz France : que sont devenues les anciennes régions ? L'Alsace, la Picardie… Ton score sur 4 ? Et la question bonus ? 👇 #quiz #quizz #geographie #france #publiostudio",
  "wait": 5,
  "skip_first_level": true,
  "levels": ["facile","normal","difficile","impossible"],
