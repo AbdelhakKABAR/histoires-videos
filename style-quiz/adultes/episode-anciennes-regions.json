@@ -1,0 +1,26 @@
+{
+ "title": "La nouvelle région de chaque ancienne région",
+ "subject": "Géographie",
+ "banner": "Quiz : les anciennes régions",
+ "icon": "🗺",
+ "symbols": ["🗺","🇫🇷","📍","🏰","🌾","⛰","🧭","✨","🏞","🍇","⭐","🌊","🗼","✦","🥖","🧀"],
+ "description": "🗺 Quiz France : que sont devenues les anciennes régions ? L'Alsace, la Picardie… Ton score sur 8 ? Et la question bonus ? 👇 #quiz #quizz #geographie #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France ! L'Alsace fait aujourd'hui partie de quelle grande région ?", "qd": "L'Alsace ?", "a": [["","Grand Est"],["","Hauts-de-France"],["","Bourgogne-Franche-Comté"],["","Normandie"]], "ok": 0, "say": "Le Grand Est !", "level": 0},
+  {"q": "La Haute-Normandie fait aujourd'hui partie de quelle région ?", "qd": "La Haute-Normandie ?", "a": [["","Bretagne"],["","Hauts-de-France"],["","Normandie"],["","Pays de la Loire"]], "ok": 2, "say": "La Normandie !", "level": 0},
+  {"q": "Midi-Pyrénées fait aujourd'hui partie de quelle région ?", "qd": "Midi-Pyrénées ?", "a": [["","Nouvelle-Aquitaine"],["","Provence-Alpes-Côte d'Azur"],["","Auvergne-Rhône-Alpes"],["","Occitanie"]], "ok": 3, "say": "L'Occitanie !", "level": 0},
+  {"q": "La Picardie fait aujourd'hui partie de quelle région ?", "qd": "La Picardie ?", "a": [["","Normandie"],["","Hauts-de-France"],["","Grand Est"],["","Île-de-France"]], "ok": 1, "say": "Les Hauts-de-France !", "level": 1},
+  {"q": "Le Limousin fait aujourd'hui partie de quelle région ?", "qd": "Le Limousin ?", "a": [["","Nouvelle-Aquitaine"],["","Centre-Val de Loire"],["","Auvergne-Rhône-Alpes"],["","Occitanie"]], "ok": 0, "say": "La Nouvelle-Aquitaine !", "level": 1},
+  {"q": "Le Languedoc-Roussillon fait aujourd'hui partie de quelle région ?", "qd": "Le Languedoc-Roussillon ?", "a": [["","Provence-Alpes-Côte d'Azur"],["","Nouvelle-Aquitaine"],["","Occitanie"],["","Auvergne-Rhône-Alpes"]], "ok": 2, "say": "L'Occitanie !", "level": 1},
+  {"q": "Le Poitou-Charentes fait aujourd'hui partie de quelle région ?", "qd": "Le Poitou-Charentes ?", "a": [["","Pays de la Loire"],["","Centre-Val de Loire"],["","Bretagne"],["","Nouvelle-Aquitaine"]], "ok": 3, "say": "La Nouvelle-Aquitaine !", "level": 2},
+  {"q": "Et la plus dure : la Champagne-Ardenne fait aujourd'hui partie de quelle région ?", "qd": "La Champagne-Ardenne ?", "a": [["","Hauts-de-France"],["","Grand Est"],["","Bourgogne-Franche-Comté"],["","Île-de-France"]], "ok": 1, "say": "Le Grand Est !", "level": 3}
+ ],
+ "bonus": {"q": "Combien de régions compte aujourd'hui la France métropolitaine, Corse comprise ?", "qd": "Combien de régions en métropole ?"},
+ "accroche": "80 % ratent la dernière région",
+ "accroche_dite": "Quatre-vingts pour cent des gens ratent la dernière région !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
