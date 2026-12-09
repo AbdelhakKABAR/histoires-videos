@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-09",
+ "videos": [
+  {
+   "heure": "08:48",
+   "type": "lettre",
+   "fait": null
+  },
+  {
+   "heure": "11:47",
+   "type": "logique",
+   "fait": null
+  },
+  {
+   "heure": "14:57",
+   "type": "lettre",
+   "fait": null
+  },
+  {
+   "heure": "17:57",
+   "type": "logique",
+   "fait": null
+  },
+  {
+   "heure": "19:48",
+   "type": "france",
+   "fait": null
+  },
+  {
+   "heure": "22:04",
+   "type": "logique",
+   "fait": null
+  }
+ ]
+}
