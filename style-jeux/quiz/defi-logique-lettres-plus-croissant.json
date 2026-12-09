@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 86",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "A",
+  "B",
+  "D",
+  "G",
+  "K"
+ ],
+ "options": [
+  "O",
+  "P",
+  "N",
+  "Q"
+ ],
+ "ok": 1,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Beaucoup répondent O",
+ "accroche_pill": "SUITE LOGIQUE N° 86",
+ "accroche_dite": "Suite quatre-vingt-six : beaucoup répondent O. Et toi ?",
+ "question_dite": "A, B, D, G, K… Et ensuite ?",
+ "explication": "On avance de 1, 2, 3, 4 lettres… puis de 5 : K + 5 = P.",
+ "explication_dite": "P ! On avance d'une lettre, puis de deux, trois, quatre, et maintenant de cinq : après K, on arrive à P.",
+ "fin": "Tu avais dit O ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-sept arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 87 !",
+ "description": "🔢 Suite logique n° 86 : A, B, D, G, K… quelle lettre ensuite ? Beaucoup répondent O, le piège ! Et toi ? 👇 #suitelogique #quizz #alphabet #enigme #publiostudio"
+}

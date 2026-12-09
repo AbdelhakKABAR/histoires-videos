@@ -130,6 +130,7 @@
   "2, 4, 16, 256 → 65536 (chaque nombre est le carré du précédent)",
   "1, 2, 4, 6, 10, 12 → 16 (nombres premiers moins 1) — n° 83",
   "4, 16, 36, 64, 100 → 144 (carrés des nombres pairs) — n° 84",
-  "1, 5, 15, 19, 57 → 61 (alternance +4 puis ×3) — n° 85"
+  "1, 5, 15, 19, 57 → 61 (alternance +4 puis ×3) — n° 85",
+  "A, B, D, G, K → P (on avance de 1, 2, 3, 4, 5 lettres) — n° 86"
  ]
 }
