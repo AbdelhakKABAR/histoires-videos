@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 88",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "4",
+  "3",
+  "9",
+  "8",
+  "64"
+ ],
+ "options": [
+  "128",
+  "4096",
+  "63",
+  "65"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 4096",
+ "accroche_pill": "SUITE LOGIQUE N° 88",
+ "accroche_dite": "Suite quatre-vingt-huit : beaucoup répondent quatre mille quatre-vingt-seize. Et toi ?",
+ "question_dite": "Deux, quatre, trois, neuf, huit, soixante-quatre… Et ensuite ?",
+ "explication": "Alternance : au carré, puis −1. 2²=4, 4−1=3, 3²=9, 9−1=8, 8²=64, puis 64−1 = 63.",
+ "explication_dite": "Soixante-trois ! Au carré, puis moins un, à tour de rôle.",
+ "fin": "Tu avais dit quatre mille quatre-vingt-seize ? Abonne-toi pour la suite quatre-vingt-neuf !",
+ "fin_ecrite": "Abonne-toi pour la n° 89 !",
+ "description": "🔢 Suite logique n° 88 : 2, 4, 3, 9, 8, 64… quel nombre ensuite ? Beaucoup répondent 4096, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
