@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre I",
+ "subject": "Lettre I",
+ "banner": "Quiz lettre I",
+ "mode": "lettre",
+ "letter": "I",
+ "icon": "🧠",
+ "symbols": ["I","A","B","E","?","!","★","✦","I","Z","M","?","●","◆","I","✧"],
+ "description": "🔤 Quiz lettre I : toutes les réponses commencent par I ! De l'imperméable à l'Irak… La dernière piège 8 personnes sur 10. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel manteau met-on pour se protéger de la pluie ?", "qd": "Manteau contre la pluie ?", "answer": "Imperméable", "say": "L'imperméable !", "level": 0},
+  {"q": "Quelle carte envoie-t-on pour convier ses amis à une fête ?", "qd": "Carte pour convier à une fête ?", "answer": "Invitation", "say": "Une invitation !", "level": 0},
+  {"q": "Quelle boisson chaude prépare-t-on avec des plantes, comme la verveine ?", "qd": "Boisson chaude aux plantes ?", "answer": "Infusion", "say": "Une infusion !", "level": 0},
+  {"q": "Quel pays a pour capitale Bagdad ?", "qd": "Pays dont la capitale est Bagdad ?", "answer": "Irak", "say": "L'Irak !", "level": 1},
+  {"q": "Avec quelle matière sont faites les défenses de l'éléphant ?", "qd": "Matière des défenses d'éléphant ?", "answer": "Ivoire", "say": "L'ivoire !", "level": 1},
+  {"q": "Dans quel pays se trouve l'île de Bali ?", "qd": "Pays de l'île de Bali ?", "answer": "Indonésie", "say": "L'Indonésie !", "level": 1},
+  {"q": "Quelle rivière traverse la ville de Grenoble ?", "qd": "Rivière qui traverse Grenoble ?", "answer": "Isère", "say": "L'Isère !", "level": 2},
+  {"q": "Dans la mythologie grecque, de quelle île Ulysse est-il le roi ?", "qd": "Île dont Ulysse est le roi ?", "answer": "Ithaque", "say": "Ithaque !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre I !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 80 % des gens",
+ "accroche_dite": "La dernière question piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "QUIZ LETTRE I"
+}
