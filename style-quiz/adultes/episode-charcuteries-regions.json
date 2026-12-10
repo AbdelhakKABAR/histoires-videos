@@ -4,7 +4,7 @@
  "banner": "Quiz France : les charcuteries",
  "icon": "🥓",
  "symbols": ["🥓","🍖","🧀","🥖","🇫🇷","🍷","🔪","🌿","⭐","🗼","🥨","🍽","🧄","✨","🐖","🗺"],
- "description": "🥓 Quiz France : de quelle région vient chaque charcuterie ? Jambon de Bayonne, rillettes du Mans… Ton score sur 8 ? Et la question bonus ? 👇 #quiz #culturegenerale #cuisine #france #publiostudio",
+ "description": "🥓 Quiz France : de quelle région vient chaque charcuterie ? Jambon de Bayonne, rillettes du Mans… Ton score sur 4 ? Et la question bonus ? 👇 #quiz #culturegenerale #cuisine #france #publiostudio",
  "wait": 5,
  "skip_first_level": true,
  "levels": ["facile","normal","difficile","impossible"],
