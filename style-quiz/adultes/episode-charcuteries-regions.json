@@ -1,0 +1,26 @@
+{
+ "title": "La région de chaque charcuterie",
+ "subject": "Gastronomie",
+ "banner": "Quiz France : les charcuteries",
+ "icon": "🥓",
+ "symbols": ["🥓","🍖","🧀","🥖","🇫🇷","🍷","🔪","🌿","⭐","🗼","🥨","🍽","🧄","✨","🐖","🗺"],
+ "description": "🥓 Quiz France : de quelle région vient chaque charcuterie ? Jambon de Bayonne, rillettes du Mans… Ton score sur 8 ? Et la question bonus ? 👇 #quiz #culturegenerale #cuisine #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France charcuterie ! Le jambon de Bayonne vient de quelle région ?", "qd": "Le jambon de Bayonne ?", "a": [["","Occitanie"],["","Nouvelle-Aquitaine"],["","Provence-Alpes-Côte d'Azur"],["","Corse"]], "ok": 1, "say": "La Nouvelle-Aquitaine, au Pays basque !", "level": 0},
+  {"q": "La saucisse de Toulouse vient de quelle région ?", "qd": "La saucisse de Toulouse ?", "a": [["","Occitanie"],["","Bretagne"],["","Normandie"],["","Grand Est"]], "ok": 0, "say": "L'Occitanie !", "level": 0},
+  {"q": "La rosette de Lyon vient de quelle région ?", "qd": "La rosette de Lyon ?", "a": [["","Bourgogne-Franche-Comté"],["","Occitanie"],["","Auvergne-Rhône-Alpes"],["","Île-de-France"]], "ok": 2, "say": "Auvergne-Rhône-Alpes !", "level": 0},
+  {"q": "Les rillettes du Mans viennent de quelle région ?", "qd": "Les rillettes du Mans ?", "a": [["","Normandie"],["","Centre-Val de Loire"],["","Bretagne"],["","Pays de la Loire"]], "ok": 3, "say": "Les Pays de la Loire, dans la Sarthe !", "level": 1},
+  {"q": "L'andouille de Vire vient de quelle région ?", "qd": "L'andouille de Vire ?", "a": [["","Normandie"],["","Hauts-de-France"],["","Bretagne"],["","Pays de la Loire"]], "ok": 0, "say": "La Normandie, dans le Calvados !", "level": 1},
+  {"q": "La saucisse de Morteau vient de quelle région ?", "qd": "La saucisse de Morteau ?", "a": [["","Grand Est"],["","Bourgogne-Franche-Comté"],["","Auvergne-Rhône-Alpes"],["","Hauts-de-France"]], "ok": 1, "say": "La Bourgogne-Franche-Comté, dans le Doubs !", "level": 1},
+  {"q": "L'andouillette de Troyes vient de quelle région ?", "qd": "L'andouillette de Troyes ?", "a": [["","Bourgogne-Franche-Comté"],["","Île-de-France"],["","Grand Est"],["","Centre-Val de Loire"]], "ok": 2, "say": "Le Grand Est, dans l'Aube !", "level": 2},
+  {"q": "L'andouille de Guémené vient de quelle région ?", "qd": "L'andouille de Guémené ?", "a": [["","Normandie"],["","Centre-Val de Loire"],["","Hauts-de-France"],["","Bretagne"]], "ok": 3, "say": "La Bretagne, dans le Morbihan !", "level": 3}
+ ],
+ "bonus": {"q": "La saucisse de Strasbourg vient de quelle région ?", "qd": "La saucisse de Strasbourg vient de quelle région ?"},
+ "accroche": "80 % ratent la dernière charcuterie",
+ "accroche_dite": "Quatre-vingts pour cent des Français ratent la dernière charcuterie !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
