@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 89",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "2", "6", "7", "21", "22"],
+ "options": ["23", "44", "66", "43"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 23",
+ "accroche_pill": "SUITE LOGIQUE N° 89",
+ "accroche_dite": "Suite quatre-vingt-neuf : beaucoup répondent vingt-trois. Et toi ?",
+ "question_dite": "Un, deux, six, sept, vingt et un, vingt-deux… Et ensuite ?",
+ "explication": "Alternance : +1, puis ×3. 1+1=2, 2×3=6, 6+1=7, 7×3=21, 21+1=22, puis 22×3 = 66.",
+ "explication_dite": "Soixante-six ! Plus un, puis fois trois, à tour de rôle.",
+ "fin": "Tu avais dit vingt-trois ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-dix arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 90 !",
+ "description": "🔢 Suite logique n° 89 : 1, 2, 6, 7, 21, 22… quel nombre ensuite ? Beaucoup répondent 23, le piège ! Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}

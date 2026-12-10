@@ -133,6 +133,7 @@
   "1, 5, 15, 19, 57 → 61 (alternance +4 puis ×3) — n° 85",
   "A, B, D, G, K → P (on avance de 1, 2, 3, 4, 5 lettres) — n° 86",
   "J, M, M, J, S → N (un mois sur deux : janvier, mars, mai, juillet, septembre, novembre) — n° 87",
-  "2, 4, 3, 9, 8, 64 → 63 (alternance au carré puis −1) — n° 88"
+  "2, 4, 3, 9, 8, 64 → 63 (alternance au carré puis −1) — n° 88",
+  "1, 2, 6, 7, 21, 22 → 66 (alternance +1 puis ×3) — n° 89"
  ]
 }
