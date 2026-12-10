@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 91",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["Z", "W", "T", "Q", "N"],
+ "options": ["L", "K", "J", "M"],
+ "ok": 1,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Beaucoup répondent L",
+ "accroche_pill": "SUITE LOGIQUE N° 91",
+ "accroche_dite": "Suite quatre-vingt-onze : beaucoup répondent L. Et toi ?",
+ "question_dite": "Z, W, T, Q, N… Et ensuite ?",
+ "explication": "On recule de 3 lettres dans l'alphabet : Z, W, T, Q, N, puis K.",
+ "explication_dite": "K ! On recule de trois lettres à chaque fois dans l'alphabet.",
+ "fin": "Tu avais dit L ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-douze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 92 !",
+ "description": "🔢 Suite logique n° 91 : Z, W, T, Q, N… quelle lettre ensuite ? Beaucoup répondent L, le piège ! Et toi ? 👇 #suitelogique #testculturegenerale #alphabet #enigme #publiostudio"
+}
