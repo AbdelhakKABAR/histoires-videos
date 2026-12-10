@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre F",
+ "subject": "Lettre F",
+ "banner": "Quiz lettre F",
+ "mode": "lettre",
+ "letter": "F",
+ "icon": "🧠",
+ "symbols": ["F","A","B","C","?","!","★","✦","F","Z","M","?","●","◆","F","✧"],
+ "description": "🔤 Quiz lettre F : toutes les réponses commencent par F ! De la fleur à la fondue… Tu trouves la dernière sans indice ? Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quelle partie d'une plante a des pétales et sent souvent bon ?", "qd": "Elle a des pétales et sent bon ?", "answer": "Fleur", "say": "La fleur !", "level": 0},
+  {"q": "Quel est le féminin de garçon ?", "qd": "Le féminin de garçon ?", "answer": "Fille", "say": "Fille !", "level": 0},
+  {"q": "Comment appelle-t-on un siège confortable avec des accoudoirs ?", "qd": "Siège confortable à accoudoirs ?", "answer": "Fauteuil", "say": "Le fauteuil !", "level": 0},
+  {"q": "Quel plat de Savoie consiste à tremper du pain dans du fromage fondu ?", "qd": "Pain trempé dans du fromage fondu ?", "answer": "Fondue", "say": "La fondue savoyarde !", "level": 1},
+  {"q": "Quel pays est surnommé l'Hexagone ?", "qd": "Pays surnommé l'Hexagone ?", "answer": "France", "say": "La France !", "level": 1},
+  {"q": "Quel métal rouille quand il reste sous la pluie ?", "qd": "Métal qui rouille sous la pluie ?", "answer": "Fer", "say": "Le fer !", "level": 1},
+  {"q": "Quel petit animal au corps allongé servait autrefois à chasser le lapin dans son terrier ?", "qd": "Petit chasseur de lapins au terrier ?", "answer": "Furet", "say": "Le furet !", "level": 2},
+  {"q": "Quel personnage de Goethe vend son âme au diable Méphistophélès ?", "qd": "Héros de Goethe qui vend son âme ?", "answer": "Faust", "say": "Faust !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre F !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 20 trouve tout",
+ "accroche_dite": "Seulement une personne sur vingt trouve tout !",
+ "accroche_pill": "QUIZ LETTRE F"
+}
