@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre J",
+ "subject": "Lettre J",
+ "banner": "Quiz lettre J",
+ "mode": "lettre",
+ "letter": "J",
+ "icon": "🧠",
+ "symbols": ["J","A","B","C","?","!","★","✦","J","Z","M","?","●","◆","J","✧"],
+ "description": "🔤 Quiz lettre J : toutes les réponses commencent par J ! De janvier à Jules César… Tu trouves la dernière sans indice ? Ton score ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel est le premier mois de l'année ?", "qd": "Premier mois de l'année ?", "answer": "Janvier", "say": "Janvier !", "level": 0},
+  {"q": "Comment appelle-t-on deux enfants nés le même jour de la même maman ?", "qd": "Deux enfants nés ensemble ?", "answer": "Jumeaux", "say": "Des jumeaux !", "level": 0},
+  {"q": "Comment appelle-t-on un objet avec lequel un enfant s'amuse ?", "qd": "Objet pour s'amuser, enfant ?", "answer": "Jouet", "say": "Un jouet !", "level": 0},
+  {"q": "Quel général romain a conquis la Gaule et battu Vercingétorix ?", "qd": "Romain qui a conquis la Gaule ?", "answer": "Jules César", "say": "Jules César !", "level": 1},
+  {"q": "Comment s'appellent les chevaliers au sabre laser dans Star Wars ?", "qd": "Chevaliers au sabre laser ?", "answer": "Jedi", "say": "Les Jedi !", "level": 1},
+  {"q": "Quelle fleur blanche très parfumée donne son nom à un thé célèbre ?", "qd": "Fleur blanche qui parfume le thé ?", "answer": "Jasmin", "say": "Le jasmin !", "level": 1},
+  {"q": "Comment s'appelle le mâle de l'oie ?", "qd": "Le mâle de l'oie ?", "answer": "Jars", "say": "Le jars !", "level": 2},
+  {"q": "Quel héros grec est parti avec les Argonautes chercher la Toison d'or ?", "qd": "Héros grec de la Toison d'or ?", "answer": "Jason", "say": "Jason !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre J !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 80 % des gens",
+ "accroche_dite": "La dernière question piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "QUIZ LETTRE J"
+}
