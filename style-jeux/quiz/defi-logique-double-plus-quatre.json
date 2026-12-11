@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 94",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "6", "10", "20", "24", "48"],
+ "options": ["96", "52", "56", "50"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 96",
+ "accroche_pill": "SUITE LOGIQUE N° 94",
+ "accroche_dite": "Suite quatre-vingt-quatorze : beaucoup répondent quatre-vingt-seize. Et toi ?",
+ "question_dite": "Trois, six, dix, vingt, vingt-quatre, quarante-huit… Et ensuite ?",
+ "explication": "On double, puis on ajoute 4, à tour de rôle : 48 + 4 = 52.",
+ "explication_dite": "Cinquante-deux ! On multiplie par deux, puis on ajoute quatre, à tour de rôle.",
+ "fin": "Tu avais dit quatre-vingt-seize ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-quinze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 95 !",
+ "description": "🔢 Suite logique n° 94 : 3, 6, 10, 20, 24, 48… quel nombre ensuite ? Beaucoup répondent 96, le piège ! Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
