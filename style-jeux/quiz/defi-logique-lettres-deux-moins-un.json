@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 93",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["A", "C", "B", "D", "C", "E"],
+ "options": ["F", "E", "G", "D"],
+ "ok": 3,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Beaucoup répondent F",
+ "accroche_pill": "SUITE LOGIQUE N° 93",
+ "accroche_dite": "Suite quatre-vingt-treize : beaucoup répondent F. Et toi ?",
+ "question_dite": "A, C, B, D, C, E… Et ensuite ?",
+ "explication": "On avance de 2 lettres, puis on recule de 1 : A, C, B, D, C, E, puis E − 1 = D.",
+ "explication_dite": "D ! On avance de deux lettres, puis on recule d'une, à tour de rôle.",
+ "fin": "Tu avais dit F ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-quatorze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 94 !",
+ "description": "🔢 Suite logique n° 93 : A, C, B, D, C, E… quelle lettre ensuite ? Beaucoup répondent F, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #alphabet #enigme #publiostudio"
+}
