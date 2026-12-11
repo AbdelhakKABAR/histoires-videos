@@ -1,0 +1,26 @@
+{
+ "title": "Le lieu de chaque sport traditionnel",
+ "subject": "Sport",
+ "banner": "Quiz France : les sports traditionnels",
+ "icon": "🏉",
+ "symbols": ["🏉","⚽","🎯","🐂","🚣","🎳","🏆","🇫🇷","🗺","⭐","🥇","🏟","🎾","🌊","🏔","✨"],
+ "description": "🏉 Quiz France sport : d'où vient chaque sport traditionnel ? Pétanque, course landaise… Ton score sur 4 ? Et la question bonus ? 👇 #quiz #testculturegenerale #sport #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France sport ! Dans quelle région est née la pétanque ?", "qd": "La pétanque est née en…", "a": [["","Bretagne"],["","Alsace"],["","Provence"],["","Normandie"]], "ok": 2, "say": "En Provence !", "level": 0},
+  {"q": "La pelote, jouée contre un fronton, est le sport roi de quelle région ?", "qd": "La pelote et son fronton ?", "a": [["","Pays basque"],["","Corse"],["","Savoie"],["","Lorraine"]], "ok": 0, "say": "Le Pays basque !", "level": 0},
+  {"q": "Le gouren, une lutte traditionnelle, vient de quelle région ?", "qd": "La lutte du gouren ?", "a": [["","Auvergne"],["","Alsace"],["","Picardie"],["","Bretagne"]], "ok": 3, "say": "La Bretagne !", "level": 0},
+  {"q": "La course landaise, où l'on esquive des vaches, se pratique surtout dans quel département ?", "qd": "La course landaise ?", "a": [["","Vosges"],["","Landes"],["","Jura"],["","Ardennes"]], "ok": 1, "say": "Dans les Landes !", "level": 1},
+  {"q": "La boule lyonnaise est née dans quelle ville ?", "qd": "La boule lyonnaise ?", "a": [["","Lyon"],["","Lille"],["","Nice"],["","Brest"]], "ok": 0, "say": "À Lyon, bien sûr !", "level": 1},
+  {"q": "Dans quelle ville les joutes nautiques de la Saint-Louis sont-elles célèbres ?", "qd": "Les joutes de la Saint-Louis ?", "a": [["","Annecy"],["","Arcachon"],["","Sète"],["","Dieppe"]], "ok": 2, "say": "À Sète !", "level": 1},
+  {"q": "Les raseteurs arrachent une cocarde sur les cornes d'un taureau : c'est la course de quelle région ?", "qd": "Raseteurs et cocardes ?", "a": [["","Beauce"],["","Sologne"],["","Bresse"],["","Camargue"]], "ok": 3, "say": "La course camarguaise !", "level": 2},
+  {"q": "Les quilles de huit, avec leurs grosses quilles en bois, sont reines dans quel département ?", "qd": "Les quilles de huit ?", "a": [["","Aveyron"],["","Finistère"],["","Moselle"],["","Gers"]], "ok": 0, "say": "L'Aveyron !", "level": 3}
+ ],
+ "bonus": {"q": "Dans quelle ville du sud de la France la pétanque a-t-elle été inventée ?", "qd": "Dans quelle ville est née la pétanque ?"},
+ "accroche": "Le dernier sport piège 9 Français sur 10",
+ "accroche_dite": "Le dernier sport piège neuf Français sur dix !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
