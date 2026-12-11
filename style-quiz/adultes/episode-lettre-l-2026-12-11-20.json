@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre L",
+ "subject": "Lettre L",
+ "banner": "Quiz lettre L",
+ "mode": "lettre",
+ "letter": "L",
+ "icon": "🧠",
+ "symbols": ["L","A","B","C","?","!","★","✦","L","Z","M","?","●","◆","L","✧"],
+ "description": "🔤 Quiz lettre L : toutes les réponses commencent par L ! De la licorne au Luxembourg… La dernière en piège plus d'un. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel animal imaginaire ressemble à un cheval avec une corne sur le front ?", "qd": "Cheval imaginaire avec une corne ?", "answer": "Licorne", "say": "La licorne !", "level": 0},
+  {"q": "Sur quel meuble dort-on la nuit ?", "qd": "Meuble pour dormir la nuit ?", "answer": "Lit", "say": "Le lit !", "level": 0},
+  {"q": "Quel petit reptile aime se chauffer au soleil sur les murs ?", "qd": "Petit reptile qui lézarde au soleil ?", "answer": "Lézard", "say": "Le lézard !", "level": 0},
+  {"q": "Quel petit pays voisin de la France a une capitale qui porte le même nom que lui ?", "qd": "Pays voisin, capitale du même nom ?", "answer": "Luxembourg", "say": "Le Luxembourg !", "level": 1},
+  {"q": "Quelle grande ville du Nord est célèbre pour sa grande braderie ?", "qd": "Ville du Nord et sa grande braderie ?", "answer": "Lille", "say": "Lille !", "level": 1},
+  {"q": "Quelles petites graines rondes mange-t-on avec du petit salé ?", "qd": "Graines servies avec le petit salé ?", "answer": "Lentilles", "say": "Les lentilles !", "level": 1},
+  {"q": "Quels frères français ont inventé le cinématographe en 1895 ?", "qd": "Frères inventeurs du cinématographe ?", "answer": "Lumière", "say": "Les frères Lumière !", "level": 2},
+  {"q": "Quel roi de France était surnommé le Roi-Soleil ?", "qd": "Roi de France surnommé le Roi-Soleil ?", "answer": "Louis XIV", "say": "Louis Quatorze !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre L !",
+ "intro_speed": 0.9,
+ "accroche": "Presque personne n'a tout bon",
+ "accroche_dite": "Presque personne n'a tout bon !",
+ "accroche_pill": "QUIZ LETTRE L"
+}
