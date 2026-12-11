@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre G",
+ "subject": "Lettre G",
+ "banner": "Quiz lettre G",
+ "mode": "lettre",
+ "letter": "G",
+ "icon": "🧠",
+ "symbols": ["G","A","B","C","?","!","★","✦","G","Z","M","?","●","◆","G","✧"],
+ "description": "🔤 Quiz lettre G : toutes les réponses commencent par G ! De la gomme à la gondole… La dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel objet sert à effacer un trait de crayon ?", "qd": "Objet qui efface le crayon ?", "answer": "Gomme", "say": "La gomme !", "level": 0},
+  {"q": "Quelle articulation se trouve au milieu de la jambe ?", "qd": "Articulation au milieu de la jambe ?", "answer": "Genou", "say": "Le genou !", "level": 0},
+  {"q": "Quelle pâtisserie quadrillée mange-t-on souvent avec du sucre ou de la chantilly ?", "qd": "Pâtisserie quadrillée, avec chantilly ?", "answer": "Gaufre", "say": "La gaufre !", "level": 0},
+  {"q": "Quel bateau noir et allongé est le symbole de Venise ?", "qd": "Bateau noir symbole de Venise ?", "answer": "Gondole", "say": "La gondole !", "level": 1},
+  {"q": "Dans quel sport vise-t-on un trou avec une petite balle blanche et des clubs ?", "qd": "Sport : balle blanche, clubs et trou ?", "answer": "Golf", "say": "Le golf !", "level": 1},
+  {"q": "Quel territoire français d'Amérique du Sud abrite la base spatiale de Kourou ?", "qd": "Territoire français de la base de Kourou ?", "answer": "Guyane", "say": "La Guyane !", "level": 1},
+  {"q": "Quel géant de Rabelais est le père de Pantagruel ?", "qd": "Géant de Rabelais, père de Pantagruel ?", "answer": "Gargantua", "say": "Gargantua !", "level": 2},
+  {"q": "Quel conquérant a fondé l'Empire mongol ?", "qd": "Fondateur de l'Empire mongol ?", "answer": "Gengis Khan", "say": "Gengis Khan !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre G !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 8 sur 10",
+ "accroche_dite": "La dernière question piège huit personnes sur dix !",
+ "accroche_pill": "QUIZ LETTRE G"
+}
