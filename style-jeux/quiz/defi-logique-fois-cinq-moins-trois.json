@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 92",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "5", "2", "10", "7", "35"],
+ "options": ["175", "30", "32", "40"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 175",
+ "accroche_pill": "SUITE LOGIQUE N° 92",
+ "accroche_dite": "Suite quatre-vingt-douze : beaucoup répondent cent soixante-quinze. Et toi ?",
+ "question_dite": "Un, cinq, deux, dix, sept, trente-cinq… Et ensuite ?",
+ "explication": "On alterne ×5 puis −3 : 1, 5, 2, 10, 7, 35, puis 35 − 3 = 32.",
+ "explication_dite": "Trente-deux ! On multiplie par cinq, puis on retire trois, à tour de rôle.",
+ "fin": "Tu avais dit cent soixante-quinze ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-treize arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 93 !",
+ "description": "🔢 Suite logique n° 92 : 1, 5, 2, 10, 7, 35… quel nombre ensuite ? Beaucoup répondent 175, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
