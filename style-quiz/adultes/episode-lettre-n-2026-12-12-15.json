@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre N",
+ "subject": "Lettre N",
+ "banner": "Quiz lettre N",
+ "mode": "lettre",
+ "letter": "N",
+ "icon": "🧠",
+ "symbols": ["N","A","B","C","?","!","★","✦","N","Z","O","?","●","◆","N","✧"],
+ "description": "🔤 Quiz lettre N : toutes les réponses commencent par N ! Du neuf au Népal… Seul 1 joueur sur 4 fait un sans-faute. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre N !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 joueur sur 4 fait un sans-faute",
+ "accroche_dite": "Seul un joueur sur quatre fait un sans-faute !",
+ "accroche_pill": "QUIZ LETTRE N",
+ "questions": [
+  {"q": "Quel nombre vient juste après huit ?", "qd": "Nombre juste après huit ?", "answer": "Neuf", "say": "Neuf !", "level": 0},
+  {"q": "De quelle couleur est le charbon ?", "qd": "Couleur du charbon ?", "answer": "Noir", "say": "Noir !", "level": 0},
+  {"q": "Quel gros fruit à coque pousse sur le cocotier ?", "qd": "Fruit du cocotier ?", "answer": "Noix de coco", "say": "La noix de coco !", "level": 0},
+  {"q": "Quel pays de l'Himalaya a pour capitale Katmandou ?", "qd": "Pays dont la capitale est Katmandou ?", "answer": "Népal", "say": "Le Népal !", "level": 1},
+  {"q": "Quel savant anglais a pensé à la gravitation en voyant tomber une pomme ?", "qd": "Savant de la pomme et de la gravitation ?", "answer": "Newton", "say": "Isaac Newton !", "level": 1},
+  {"q": "Quelle ville de Lorraine est célèbre pour sa place Stanislas ?", "qd": "Ville de la place Stanislas ?", "answer": "Nancy", "say": "Nancy !", "level": 1},
+  {"q": "Quel pays d'Afrique a pour capitale Niamey ?", "qd": "Pays dont la capitale est Niamey ?", "answer": "Niger", "say": "Le Niger !", "level": 2},
+  {"q": "Quelle reine d'Égypte, épouse d'Akhenaton, est célèbre pour son buste ?", "qd": "Reine d'Égypte, épouse d'Akhenaton ?", "answer": "Néfertiti", "say": "Néfertiti !", "level": 3}
+ ]
+}
