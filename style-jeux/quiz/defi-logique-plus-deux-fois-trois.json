@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 97",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "3", "9", "11", "33", "35"],
+ "options": ["37", "70", "99", "105"],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 37",
+ "accroche_pill": "SUITE LOGIQUE N° 97",
+ "accroche_dite": "Suite quatre-vingt-dix-sept : beaucoup répondent trente-sept. Et toi ?",
+ "question_dite": "Un, trois, neuf, onze, trente-trois, trente-cinq… Et ensuite ?",
+ "explication": "On ajoute 2, puis on multiplie par 3, à tour de rôle : 35 × 3 = 105.",
+ "explication_dite": "Cent cinq ! On ajoute deux, puis on multiplie par trois, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-dix-huit arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 98 !",
+ "description": "🔢 Suite logique n° 97 : 1, 3, 9, 11, 33, 35… quel nombre ensuite ? Beaucoup répondent 37. Tu tombes dans le piège ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
