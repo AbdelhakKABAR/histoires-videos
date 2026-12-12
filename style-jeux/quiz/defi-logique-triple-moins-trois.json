@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 95",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "6", "3", "9", "6", "18"],
+ "options": ["54", "21", "15", "12"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 54",
+ "accroche_pill": "SUITE LOGIQUE N° 95",
+ "accroche_dite": "Suite quatre-vingt-quinze : beaucoup répondent cinquante-quatre. Et toi ?",
+ "question_dite": "Deux, six, trois, neuf, six, dix-huit… Et ensuite ?",
+ "explication": "On multiplie par 3, puis on retire 3, à tour de rôle : 18 − 3 = 15.",
+ "explication_dite": "Quinze ! On multiplie par trois, puis on retire trois, à tour de rôle.",
+ "fin": "Tu étais tombé dans le piège ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-seize arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 96 !",
+ "description": "🔢 Suite logique n° 95 : 2, 6, 3, 9, 6, 18… quel nombre ensuite ? Beaucoup répondent 54, le piège ! Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
