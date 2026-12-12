@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre M",
+ "subject": "Lettre M",
+ "banner": "Quiz lettre M",
+ "mode": "lettre",
+ "letter": "M",
+ "icon": "🧠",
+ "symbols": ["M","A","B","C","?","!","★","✦","M","Z","N","?","●","◆","M","✧"],
+ "description": "🔤 Quiz lettre M : toutes les réponses commencent par M ! De la mouche à Madrid… La dernière piège 8 personnes sur 10. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel insecte bourdonne autour de nous et se pose sur la nourriture ?", "qd": "Insecte qui se pose sur la nourriture ?", "answer": "Mouche", "say": "La mouche !", "level": 0},
+  {"q": "Quelle partie du corps a cinq doigts ?", "qd": "Partie du corps avec cinq doigts ?", "answer": "Main", "say": "La main !", "level": 0},
+  {"q": "Quel véhicule à deux roues avance avec un moteur ?", "qd": "Deux roues avec un moteur ?", "answer": "Moto", "say": "La moto !", "level": 0},
+  {"q": "Quelle est la capitale de l'Espagne ?", "qd": "Capitale de l'Espagne ?", "answer": "Madrid", "say": "Madrid !", "level": 1},
+  {"q": "Quel condiment jaune et piquant a rendu la ville de Dijon célèbre ?", "qd": "Condiment piquant de Dijon ?", "answer": "Moutarde", "say": "La moutarde !", "level": 1},
+  {"q": "Quelle course à pied mesure quarante-deux kilomètres cent quatre-vingt-quinze ?", "qd": "Course de 42,195 km ?", "answer": "Marathon", "say": "Le marathon !", "level": 1},
+  {"q": "Quel grand fleuve américain traverse la Nouvelle-Orléans ?", "qd": "Fleuve qui traverse la Nouvelle-Orléans ?", "answer": "Mississippi", "say": "Le Mississippi !", "level": 2},
+  {"q": "Quelle mer, entre Israël et la Jordanie, est si salée qu'on y flotte sans effort ?", "qd": "Mer si salée qu'on y flotte sans effort ?", "answer": "Mer Morte", "say": "La mer Morte !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre M !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 8 personnes sur 10",
+ "accroche_dite": "La dernière question piège huit personnes sur dix !",
+ "accroche_pill": "QUIZ LETTRE M"
+}
