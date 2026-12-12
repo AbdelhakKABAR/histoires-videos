@@ -1,0 +1,26 @@
+{
+ "title": "La rivière de chaque château de la Loire",
+ "subject": "Châteaux",
+ "banner": "Quiz France : les châteaux",
+ "icon": "🏰",
+ "symbols": ["🏰","🌊","👑","⚜","🏯","🌿","🛶","✨","🗝","🌉","⭐","🦢","🍇","✦","🗺","🇫🇷"],
+ "description": "🏰 Quiz France : sur quelle rivière est chaque château de la Loire ? De Chenonceau à Chinon… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #apprendresurtiktok #chateaux #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France, châteaux de la Loire ! Le château de Chenonceau enjambe quelle rivière ?", "qd": "Chenonceau enjambe… ?", "a": [["","La Loire"],["","Le Cher"],["","L'Indre"],["","La Seine"]], "ok": 1, "say": "Le Cher !", "level": 0},
+  {"q": "Le château d'Amboise domine quel fleuve ?", "qd": "Le château d'Amboise ?", "a": [["","Le Cher"],["","La Vienne"],["","La Loire"],["","La Garonne"]], "ok": 2, "say": "La Loire !", "level": 0},
+  {"q": "Le château de Saumur domine quel fleuve ?", "qd": "Le château de Saumur ?", "a": [["","La Loire"],["","La Maine"],["","La Seine"],["","Le Rhône"]], "ok": 0, "say": "La Loire !", "level": 0},
+  {"q": "La forteresse royale de Chinon domine quelle rivière ?", "qd": "La forteresse de Chinon ?", "a": [["","Le Cher"],["","L'Indre"],["","La Creuse"],["","La Vienne"]], "ok": 3, "say": "La Vienne !", "level": 1},
+  {"q": "Le château de Gien, en briques rouges, domine quel fleuve ?", "qd": "Le château de Gien ?", "a": [["","L'Yonne"],["","La Loire"],["","Le Loir"],["","Le Cher"]], "ok": 1, "say": "La Loire !", "level": 1},
+  {"q": "Le château d'Angers et ses dix-sept tours dominent quelle rivière ?", "qd": "Le château d'Angers ?", "a": [["","La Maine"],["","La Mayenne"],["","La Sarthe"],["","La Loire"]], "ok": 0, "say": "La Maine !", "level": 1},
+  {"q": "La cité royale de Loches est au bord de quelle rivière ?", "qd": "La cité royale de Loches ?", "a": [["","Le Cher"],["","La Vienne"],["","L'Indre"],["","La Loire"]], "ok": 2, "say": "L'Indre !", "level": 2},
+  {"q": "Le château de Chambord n'est pas sur la Loire : quelle rivière le borde ?", "qd": "Chambord est bordé par… ?", "a": [["","Le Beuvron"],["","Le Loir"],["","La Sauldre"],["","Le Cosson"]], "ok": 3, "say": "Le Cosson !", "level": 3}
+ ],
+ "bonus": {"q": "Quel est le plus long fleuve de France ?", "qd": "Le plus long fleuve de France ?"},
+ "accroche": "90 % se trompent sur Chambord",
+ "accroche_dite": "Quatre-vingt-dix pour cent des gens se trompent sur Chambord !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
