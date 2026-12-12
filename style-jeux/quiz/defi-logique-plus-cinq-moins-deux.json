@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 96",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["4", "9", "7", "12", "10", "15"],
+ "options": ["20", "13", "18", "17"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 20",
+ "accroche_pill": "SUITE LOGIQUE N° 96",
+ "accroche_dite": "Suite quatre-vingt-seize : beaucoup répondent vingt. Pas toi ?",
+ "question_dite": "Quatre, neuf, sept, douze, dix, quinze… Et ensuite ?",
+ "explication": "On ajoute 5, puis on retire 2, à tour de rôle : 15 − 2 = 13.",
+ "explication_dite": "Treize ! On ajoute cinq, puis on retire deux, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-dix-sept arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 97 !",
+ "description": "🔢 Suite logique n° 96 : 4, 9, 7, 12, 10, 15… quel nombre ensuite ? Beaucoup répondent 20. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
