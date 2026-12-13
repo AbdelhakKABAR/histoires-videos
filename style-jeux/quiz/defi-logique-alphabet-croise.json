@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 100",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["A", "Z", "C", "X", "E"],
+ "options": ["G", "W", "V", "F"],
+ "ok": 2,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Le piège, c'est G",
+ "accroche_pill": "SUITE LOGIQUE N° 100",
+ "accroche_dite": "Suite numéro cent : beaucoup répondent G. Pas toi ?",
+ "question_dite": "A, Z, C, X, E… Et ensuite ?",
+ "explication": "Deux suites mêlées : A, C, E (on avance de 2) et Z, X, V (on recule de 2) → V.",
+ "explication_dite": "V ! Deux suites sont mêlées : A, C, E avance de deux lettres, et Z, X, V recule de deux lettres depuis la fin.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent un arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 101 !",
+ "description": "🔢 Suite logique n° 100 : A, Z, C, X, E… quelle lettre ensuite ? Beaucoup répondent G, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #alphabet #enigme #publiostudio"
+}
