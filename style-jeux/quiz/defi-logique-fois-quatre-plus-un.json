@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 99",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "4", "5", "20", "21", "84"],
+ "options": ["336", "105", "85", "88"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 336",
+ "accroche_pill": "SUITE LOGIQUE N° 99",
+ "accroche_dite": "Suite quatre-vingt-dix-neuf : beaucoup répondent trois cent trente-six. Pas toi ?",
+ "question_dite": "Un, quatre, cinq, vingt, vingt et un, quatre-vingt-quatre… Et ensuite ?",
+ "explication": "On multiplie par 4, puis on ajoute 1, à tour de rôle : 84 + 1 = 85.",
+ "explication_dite": "Quatre-vingt-cinq ! On multiplie par quatre, puis on ajoute un, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 100 !",
+ "description": "🔢 Suite logique n° 99 : 1, 4, 5, 20, 21, 84… quel nombre ensuite ? Beaucoup répondent 336, le piège ! Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
