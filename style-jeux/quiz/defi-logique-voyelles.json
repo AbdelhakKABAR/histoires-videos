@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 98",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["A", "E", "I", "O"],
+ "options": ["S", "U", "Q", "Y"],
+ "ok": 1,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Le piège, c'est S",
+ "accroche_pill": "SUITE LOGIQUE N° 98",
+ "accroche_dite": "Suite quatre-vingt-dix-huit : beaucoup répondent S. Et toi ?",
+ "question_dite": "A, E, I, O… Et ensuite ?",
+ "explication": "Ce sont les voyelles dans l'ordre de l'alphabet : A, E, I, O, puis U.",
+ "explication_dite": "U ! Ce sont les voyelles, dans l'ordre de l'alphabet.",
+ "fin": "Tu avais dit S ? Dis-le en commentaire, et abonne-toi : la suite quatre-vingt-dix-neuf arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 99 !",
+ "description": "🔢 Suite logique n° 98 : A, E, I, O… quelle lettre ensuite ? Beaucoup répondent S, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #alphabet #enigme #publiostudio"
+}
