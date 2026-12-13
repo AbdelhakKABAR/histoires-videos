@@ -1,0 +1,26 @@
+{
+ "title": "La région de chaque fromage",
+ "subject": "Fromages",
+ "banner": "Quiz France : les fromages",
+ "icon": "🧀",
+ "symbols": ["🧀","🐄","🐐","🐑","🥖","🍷","🇫🇷","🗺","⛰","🌿","✨","🍇","🥛","⭐","✦","🏔"],
+ "description": "🧀 Quiz France : de quelle région vient chaque fromage ? Du camembert au munster… Ton score ? Et la question bonus ? 👇 #quiz #testculturegenerale #fromage #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France, les fromages ! Le camembert vient de quelle région ?", "qd": "Le camembert ?", "a": [["","Bretagne"],["","Normandie"],["","Hauts-de-France"],["","Grand Est"]], "ok": 1, "say": "La Normandie !", "level": 0},
+  {"q": "Le roquefort, affiné dans des caves, vient de quelle région ?", "qd": "Le roquefort ?", "a": [["","Occitanie"],["","Corse"],["","Normandie"],["","Bretagne"]], "ok": 0, "say": "L'Occitanie, dans l'Aveyron !", "level": 0},
+  {"q": "Le reblochon, le fromage de la tartiflette, vient de quelle région ?", "qd": "Le reblochon ?", "a": [["","Occitanie"],["","Normandie"],["","Auvergne-Rhône-Alpes"],["","Hauts-de-France"]], "ok": 2, "say": "Auvergne-Rhône-Alpes, en Haute-Savoie !", "level": 0},
+  {"q": "Le munster, au goût très fort, vient de quelle région ?", "qd": "Le munster ?", "a": [["","Normandie"],["","Occitanie"],["","Bretagne"],["","Grand Est"]], "ok": 3, "say": "Le Grand Est, en Alsace et dans les Vosges !", "level": 1},
+  {"q": "Le maroilles, à la croûte orange, vient de quelle région ?", "qd": "Le maroilles ?", "a": [["","Hauts-de-France"],["","Normandie"],["","Grand Est"],["","Pays de la Loire"]], "ok": 0, "say": "Les Hauts-de-France !", "level": 1},
+  {"q": "Le comté, fromage à pâte dure du Jura, vient de quelle région ?", "qd": "Le comté ?", "a": [["","Grand Est"],["","Bourgogne-Franche-Comté"],["","Normandie"],["","Nouvelle-Aquitaine"]], "ok": 1, "say": "La Bourgogne-Franche-Comté !", "level": 1},
+  {"q": "Le crottin de Chavignol, petit fromage de chèvre, vient de quelle région ?", "qd": "Le crottin de Chavignol ?", "a": [["","Pays de la Loire"],["","Normandie"],["","Centre-Val de Loire"],["","Occitanie"]], "ok": 2, "say": "Le Centre-Val de Loire, près de Sancerre !", "level": 2},
+  {"q": "L'ossau-iraty, fromage de brebis des montagnes, vient de quelle région ?", "qd": "L'ossau-iraty ?", "a": [["","Corse"],["","Auvergne-Rhône-Alpes"],["","Provence-Alpes-Côte d'Azur"],["","Nouvelle-Aquitaine"]], "ok": 3, "say": "La Nouvelle-Aquitaine, au Pays basque et en Béarn !", "level": 3}
+ ],
+ "bonus": {"q": "Quel fromage corse est fait avec du petit-lait de brebis ou de chèvre ?", "qd": "Le fromage corse au petit-lait ?"},
+ "accroche": "Personne ne trouve le dernier fromage",
+ "accroche_dite": "Personne ne trouve le dernier fromage !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
