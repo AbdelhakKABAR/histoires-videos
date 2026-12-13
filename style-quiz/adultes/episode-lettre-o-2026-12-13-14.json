@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre O",
+ "subject": "Lettre O",
+ "banner": "Quiz lettre O",
+ "mode": "lettre",
+ "letter": "O",
+ "icon": "🧠",
+ "symbols": ["O","A","B","C","?","!","★","✦","O","Z","M","?","●","◆","O","✧"],
+ "description": "🔤 Quiz lettre O : toutes les réponses commencent par O ! De l'oie à l'Océanie… La dernière piège 3 joueurs sur 4. Ton score ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre O !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 joueurs sur 4",
+ "accroche_dite": "La dernière question piège trois joueurs sur quatre !",
+ "accroche_pill": "QUIZ LETTRE O",
+ "questions": [
+  {"q": "Quel oiseau de la ferme, plus gros que le canard, garde la cour en cacardant ?", "qd": "Oiseau de la ferme qui cacarde ?", "answer": "Oie", "say": "L'oie !", "level": 0},
+  {"q": "Avec quel organe est-ce qu'on voit ?", "qd": "Organe qui sert à voir ?", "answer": "Œil", "say": "L'œil !", "level": 0},
+  {"q": "De quoi est fait notre squelette ?", "qd": "Le squelette est fait de… ?", "answer": "Os", "say": "Les os !", "level": 0},
+  {"q": "Sur quel continent se trouvent l'Australie et la Nouvelle-Zélande ?", "qd": "Continent de l'Australie ?", "answer": "Océanie", "say": "L'Océanie !", "level": 1},
+  {"q": "Le Palais Garnier, à Paris, est une célèbre salle de quel spectacle chanté ?", "qd": "Le Palais Garnier, salle de… ?", "answer": "Opéra", "say": "L'opéra !", "level": 1},
+  {"q": "Quel animal marin ressemble au phoque mais a de petites oreilles visibles ?", "qd": "Cousin du phoque, avec des oreilles ?", "answer": "Otarie", "say": "L'otarie !", "level": 1},
+  {"q": "Quel pays d'Afrique de l'Est a pour capitale Kampala ?", "qd": "Pays dont la capitale est Kampala ?", "answer": "Ouganda", "say": "L'Ouganda !", "level": 2},
+  {"q": "Quel écrivain anglais a écrit le roman 1984 et La Ferme des animaux ?", "qd": "Auteur de 1984 et La Ferme des animaux ?", "answer": "Orwell", "say": "George Orwell !", "level": 3}
+ ]
+}
