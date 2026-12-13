@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre R",
+ "subject": "Lettre R",
+ "banner": "Quiz lettre R",
+ "mode": "lettre",
+ "letter": "R",
+ "icon": "🧠",
+ "symbols": ["R", "A", "B", "C", "?", "!", "★", "✦", "R", "Z", "M", "?", "●", "◆", "R", "✧"],
+ "description": "🔤 Quiz lettre R : toutes les réponses commencent par R ! Du riz au roquefort… La dernière piège 80 % des gens. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre R !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 80 % des gens",
+ "accroche_dite": "La dernière question piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "QUIZ LETTRE R",
+ "questions": [
+  {"q": "Quelle céréale blanche sert à faire les sushis et la paella ?", "qd": "Céréale des sushis et de la paella ?", "answer": "Riz", "say": "Le riz !", "level": 0},
+  {"q": "Quel gros animal d'Afrique porte une ou deux cornes sur le nez ?", "qd": "Animal avec des cornes sur le nez ?", "answer": "Rhinocéros", "say": "Le rhinocéros !", "level": 0},
+  {"q": "Avec quel objet frappe-t-on la balle au tennis ?", "qd": "Au tennis, on frappe avec une… ?", "answer": "Raquette", "say": "La raquette !", "level": 0},
+  {"q": "Quel fromage de brebis à veines bleues s'affine dans les caves de l'Aveyron ?", "qd": "Fromage bleu de brebis de l'Aveyron ?", "answer": "Roquefort", "say": "Le roquefort !", "level": 1},
+  {"q": "Dans quelle ville normande Jeanne d'Arc a-t-elle été brûlée en 1431 ?", "qd": "Ville où Jeanne d'Arc fut brûlée ?", "answer": "Rouen", "say": "Rouen !", "level": 1},
+  {"q": "Comment appelle-t-on l'abri où vit une colonie d'abeilles ?", "qd": "Maison des abeilles ?", "answer": "Ruche", "say": "La ruche !", "level": 1},
+  {"q": "Quel pays d'Afrique a pour capitale Kigali ?", "qd": "Pays dont la capitale est Kigali ?", "answer": "Rwanda", "say": "Le Rwanda !", "level": 2},
+  {"q": "Quel révolutionnaire surnommé l'Incorruptible a été guillotiné en 1794 ?", "qd": "Révolutionnaire surnommé l'Incorruptible ?", "answer": "Robespierre", "say": "Robespierre !", "level": 3}
+ ]
+}
