@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre S",
+ "subject": "Lettre S",
+ "banner": "Quiz lettre S",
+ "mode": "lettre",
+ "letter": "S",
+ "icon": "🧠",
+ "symbols": ["S", "A", "B", "C", "?", "!", "★", "✦", "S", "Z", "M", "?", "●", "◆", "S", "✧"],
+ "description": "🔤 Quiz lettre S : toutes les réponses commencent par S ! Du samedi au saxophone… Seul 1 sur 5 trouve la dernière. Et toi ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre S !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 5 trouve la dernière",
+ "accroche_dite": "Seulement une personne sur cinq trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE S",
+ "questions": [
+  {"q": "Quel jour de la semaine vient juste avant le dimanche ?", "qd": "Le jour juste avant dimanche ?", "answer": "Samedi", "say": "Samedi !", "level": 0},
+  {"q": "Quel animal à huit pattes porte un dard venimeux au bout de la queue ?", "qd": "Animal avec un dard au bout de la queue ?", "answer": "Scorpion", "say": "Le scorpion !", "level": 0},
+  {"q": "Avec quoi construit-on des châteaux sur la plage ?", "qd": "On en fait des châteaux à la plage ?", "answer": "Sable", "say": "Le sable !", "level": 0},
+  {"q": "Quel instrument de jazz a été inventé par le Belge Adolphe Sax ?", "qd": "Instrument inventé par Adolphe Sax ?", "answer": "Saxophone", "say": "Le saxophone !", "level": 1},
+  {"q": "Quel célèbre détective anglais habite au 221 B Baker Street ?", "qd": "Détective du 221B Baker Street ?", "answer": "Sherlock", "say": "Sherlock Holmes !", "level": 1},
+  {"q": "Quel petit poisson est souvent vendu en boîte, serré dans l'huile ?", "qd": "Petit poisson vendu en boîte ?", "answer": "Sardine", "say": "La sardine !", "level": 1},
+  {"q": "Quelle cité-État d'Asie se trouve au bout de la péninsule malaise ?", "qd": "Cité-État au bout de la péninsule malaise ?", "answer": "Singapour", "say": "Singapour !", "level": 2},
+  {"q": "Quel philosophe grec d'Athènes a été condamné à boire la ciguë ?", "qd": "Philosophe grec condamné à boire la ciguë ?", "answer": "Socrate", "say": "Socrate !", "level": 3}
+ ]
+}
