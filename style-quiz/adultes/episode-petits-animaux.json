@@ -1,0 +1,26 @@
+{
+ "title": "Le nom du petit de chaque animal",
+ "subject": "Langue française",
+ "banner": "Quiz France : les petits des animaux",
+ "icon": "🐾",
+ "symbols": ["🐾","🐄","🐎","🐗","🦌","🐺","🫏","🐇","🪿","🐘","🌿","✨","🐣","⭐","🌾","🍃"],
+ "description": "🐾 Quiz France : le nom du petit de chaque animal ! La vache, le cerf… tu connais tous les bébés ? Ton score ? Et la question bonus ? 👇 #quiz #culturegenerale #animaux #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France, les petits des animaux ! Comment appelle-t-on le petit de la vache ?", "qd": "Le petit de la vache ?", "a": [["","Le poulain"],["","Le veau"],["","L'agneau"],["","Le chevreau"]], "ok": 1, "say": "Le veau !", "level": 0},
+  {"q": "Comment appelle-t-on le petit du cheval ?", "qd": "Le petit du cheval ?", "a": [["","Le poulain"],["","L'ânon"],["","Le veau"],["","Le faon"]], "ok": 0, "say": "Le poulain !", "level": 0},
+  {"q": "Comment appelle-t-on le petit du sanglier ?", "qd": "Le petit du sanglier ?", "a": [["","Le louveteau"],["","Le faon"],["","Le porcelet"],["","Le marcassin"]], "ok": 3, "say": "Le marcassin !", "level": 0},
+  {"q": "Comment appelle-t-on le petit du cerf et de la biche ?", "qd": "Le petit du cerf ?", "a": [["","Le chevreau"],["","Le levraut"],["","Le faon"],["","Le lionceau"]], "ok": 2, "say": "Le faon !", "level": 1},
+  {"q": "Comment appelle-t-on le petit du loup ?", "qd": "Le petit du loup ?", "a": [["","Le renardeau"],["","Le louveteau"],["","Le lionceau"],["","L'ourson"]], "ok": 1, "say": "Le louveteau !", "level": 1},
+  {"q": "Comment appelle-t-on le petit de l'âne ?", "qd": "Le petit de l'âne ?", "a": [["","L'ânon"],["","Le chevreau"],["","Le veau"],["","L'agneau"]], "ok": 0, "say": "L'ânon !", "level": 1},
+  {"q": "Attention, piège ! Comment appelle-t-on le petit du lièvre ?", "qd": "Le petit du lièvre ?", "a": [["","Le lapereau"],["","Le faon"],["","Le marcassin"],["","Le levraut"]], "ok": 3, "say": "Le levraut ! Le lapereau, c'est le petit du lapin.", "level": 2},
+  {"q": "Et la dernière : comment appelle-t-on le petit de l'oie ?", "qd": "Le petit de l'oie ?", "a": [["","Le caneton"],["","L'oison"],["","Le poussin"],["","Le dindonneau"]], "ok": 1, "say": "L'oison !", "level": 3}
+ ],
+ "bonus": {"q": "Comment appelle-t-on le petit de l'éléphant ?", "qd": "Le petit de l'éléphant ?"},
+ "accroche": "Personne ne connaît le dernier bébé",
+ "accroche_dite": "Presque personne ne connaît le nom du dernier bébé !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
