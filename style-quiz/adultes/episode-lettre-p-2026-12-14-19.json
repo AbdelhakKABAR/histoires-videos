@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre P",
+ "subject": "Lettre P",
+ "banner": "Quiz lettre P",
+ "mode": "lettre",
+ "letter": "P",
+ "icon": "🧠",
+ "symbols": ["P", "A", "B", "C", "?", "!", "★", "✦", "P", "Z", "M", "?", "●", "◆", "P", "✧"],
+ "description": "🔤 Quiz lettre P : toutes les réponses commencent par P ! De la pieuvre aux pyramides… La dernière piège 3 personnes sur 4. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre P !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 sur 4",
+ "accroche_dite": "La dernière question piège trois personnes sur quatre !",
+ "accroche_pill": "QUIZ LETTRE P",
+ "questions": [
+  {"q": "Quel animal marin a huit bras couverts de ventouses ?", "qd": "Animal marin à huit bras ?", "answer": "Pieuvre", "say": "La pieuvre !", "level": 0},
+  {"q": "Quel métier consiste à éteindre les incendies ?", "qd": "Métier qui éteint les incendies ?", "answer": "Pompier", "say": "Le pompier !", "level": 0},
+  {"q": "Avec quoi saute-t-on d'un avion pour descendre en douceur ?", "qd": "On saute d'un avion avec ?", "answer": "Parachute", "say": "Le parachute !", "level": 0},
+  {"q": "Quels grands monuments en pierre se dressent à Gizeh, en Égypte ?", "qd": "Monuments géants de Gizeh ?", "answer": "Pyramides", "say": "Les pyramides !", "level": 1},
+  {"q": "Quel marin de dessin animé devient très fort en mangeant des épinards ?", "qd": "Marin qui mange des épinards ?", "answer": "Popeye", "say": "Popeye !", "level": 1},
+  {"q": "Quel dieu grec de la mer tient un trident ?", "qd": "Dieu grec de la mer, au trident ?", "answer": "Poséidon", "say": "Poséidon !", "level": 1},
+  {"q": "Quelle ville romaine a été ensevelie par l'éruption du Vésuve ?", "qd": "Ville romaine ensevelie par le Vésuve ?", "answer": "Pompéi", "say": "Pompéi !", "level": 2},
+  {"q": "Quel est le plus long fleuve d'Italie, qui traverse Turin ?", "qd": "Plus long fleuve d'Italie ?", "answer": "Pô", "say": "Le Pô !", "level": 3}
+ ]
+}
