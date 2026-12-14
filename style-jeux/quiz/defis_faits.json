@@ -145,6 +145,7 @@
   "1, 3, 9, 11, 33, 35 → 105 (alternance +2 puis ×3) — n° 97",
   "A, E, I, O → U (les voyelles dans l'ordre de l'alphabet) — n° 98",
   "1, 4, 5, 20, 21, 84 → 85 (alternance ×4 puis +1) — n° 99",
-  "A, Z, C, X, E → V (deux suites mêlées : A, C, E avance de 2 et Z, X, V recule de 2) — n° 100"
+  "A, Z, C, X, E → V (deux suites mêlées : A, C, E avance de 2 et Z, X, V recule de 2) — n° 100",
+  "5, 10, 7, 14, 11, 22 → 19 (alternance ×2 puis −3) — n° 101"
  ]
 }

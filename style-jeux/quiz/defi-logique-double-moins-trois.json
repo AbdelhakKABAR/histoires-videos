@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 101",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["5", "10", "7", "14", "11", "22"],
+ "options": ["44", "19", "25", "18"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 44",
+ "accroche_pill": "SUITE LOGIQUE N° 101",
+ "accroche_dite": "Suite numéro cent un : beaucoup répondent quarante-quatre. Et toi ?",
+ "question_dite": "Cinq, dix, sept, quatorze, onze, vingt-deux… Et ensuite ?",
+ "explication": "On alterne : ×2 puis −3. 5 → 10 → 7 → 14 → 11 → 22 → 19.",
+ "explication_dite": "Dix-neuf ! On alterne : on multiplie par deux, puis on retire trois. Vingt-deux moins trois, ça fait dix-neuf.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent deux arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 102 !",
+ "description": "🔢 Suite logique n° 101 : 5, 10, 7, 14, 11, 22… quel nombre ensuite ? Beaucoup répondent 44. Et toi ? 👇 #suitelogique #quizz #mathematiques #enigme #publiostudio"
+}
