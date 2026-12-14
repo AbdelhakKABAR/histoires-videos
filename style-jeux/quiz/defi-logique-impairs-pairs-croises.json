@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 102",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "1",
+  "8",
+  "3",
+  "6",
+  "5",
+  "4"
+ ],
+ "options": [
+  "2",
+  "9",
+  "7",
+  "3"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est le 2",
+ "accroche_pill": "SUITE LOGIQUE N° 102",
+ "accroche_dite": "Suite numéro cent deux : presque tout le monde répond deux. Et toi ?",
+ "question_dite": "Un, huit, trois, six, cinq, quatre… Et ensuite ?",
+ "explication": "Deux suites mêlées : 1, 3, 5, 7 monte de 2 et 8, 6, 4 descend de 2. Le 7e nombre est donc 7.",
+ "explication_dite": "Sept ! Deux suites mêlées : un, trois, cinq monte de deux, et huit, six, quatre descend. Donc sept.",
+ "fin": "Tu avais dit deux ? Dis-le en commentaire, et abonne-toi pour la suite cent trois !",
+ "fin_ecrite": "Abonne-toi pour la n° 103 !",
+ "description": "🔢 Suite logique n° 102 : 1, 8, 3, 6, 5, 4… quel nombre ensuite ? Presque tout le monde répond 2. Et toi ? 👇 #suitelogique #culturegenerale #mathematiques #enigme #publiostudio"
+}
