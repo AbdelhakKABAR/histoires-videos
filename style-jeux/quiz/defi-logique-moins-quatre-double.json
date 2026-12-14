@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 103",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["10", "6", "12", "8", "16", "12"],
+ "options": ["20", "8", "24", "18"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est le 20",
+ "accroche_pill": "SUITE LOGIQUE N° 103",
+ "accroche_dite": "Suite numéro cent trois : beaucoup répondent vingt. Et toi ?",
+ "question_dite": "Dix, six, douze, huit, seize, douze… Et ensuite ?",
+ "explication": "On alterne : −4 puis ×2. 10 → 6 → 12 → 8 → 16 → 12 → 24.",
+ "explication_dite": "Vingt-quatre ! On alterne : on retire quatre, puis on multiplie par deux. Douze fois deux, ça fait vingt-quatre.",
+ "fin": "Tu avais dit vingt ? Dis-le en commentaire, et abonne-toi : la suite numéro cent quatre arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 104 !",
+ "description": "🔢 Suite logique n° 103 : 10, 6, 12, 8, 16, 12… quel nombre ensuite ? Beaucoup répondent 20. Et toi ? 👇 #suitelogique #testculturegenerale #mathematiques #enigme #publiostudio"
+}
