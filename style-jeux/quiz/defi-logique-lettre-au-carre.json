@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 106",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["B4", "D16", "F36", "H64"],
+ "options": ["J100", "I81", "J81", "J96"],
+ "ok": 0,
+ "consigne": "Qu'est-ce qui vient ensuite ?",
+ "accroche": "I81 est un piège",
+ "accroche_pill": "SUITE LOGIQUE N° 106",
+ "accroche_dite": "Suite logique numéro cent six : attention au piège !",
+ "question_dite": "B quatre, D seize, F trente-six, H soixante-quatre… Et ensuite ?",
+ "explication": "On avance de 2 lettres ; le nombre est le rang de la lettre au carré : J = 10e → 10 × 10 = 100.",
+ "explication_dite": "J cent ! On avance de deux lettres, et le nombre est le rang de la lettre au carré. J est la dixième : dix fois dix, cent.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent sept arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 107 !",
+ "description": "🔢 Suite logique n° 106 : B4, D16, F36, H64… et ensuite ? Attention, I81 est un piège ! Tu réponds quoi ? 👇 #suitelogique #quizz #alphabet #enigme #publiostudio"
+}
