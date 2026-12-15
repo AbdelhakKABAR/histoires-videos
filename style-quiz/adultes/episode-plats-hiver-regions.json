@@ -1,0 +1,243 @@
+{
+ "title": "La région de chaque plat d'hiver",
+ "subject": "Cuisine",
+ "banner": "Quiz France : les plats d'hiver",
+ "icon": "🍲",
+ "symbols": [
+  "🍲",
+  "🧀",
+  "🥔",
+  "🍷",
+  "❄️",
+  "🥖",
+  "🥘",
+  "🧄",
+  "🥓",
+  "🌿",
+  "🧅",
+  "✨",
+  "🥕",
+  "⭐",
+  "🔥",
+  "🍴"
+ ],
+ "description": "🍲 Quiz France : de quelle région vient chaque plat d'hiver ? Tartiflette, carbonade flamande… Ton score ? Et la question bonus ? 👇 #quiz #testculturegenerale #cuisine #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {
+   "q": "Quiz France, les plats d'hiver ! De quelle région vient la tartiflette ?",
+   "qd": "La tartiflette ?",
+   "a": [
+    [
+     "",
+     "La Bretagne"
+    ],
+    [
+     "",
+     "La Provence"
+    ],
+    [
+     "",
+     "La Savoie"
+    ],
+    [
+     "",
+     "La Normandie"
+    ]
+   ],
+   "ok": 2,
+   "say": "La Savoie !",
+   "level": 0
+  },
+  {
+   "q": "De quelle région vient la choucroute garnie ?",
+   "qd": "La choucroute garnie ?",
+   "a": [
+    [
+     "",
+     "L'Alsace"
+    ],
+    [
+     "",
+     "La Corse"
+    ],
+    [
+     "",
+     "La Bretagne"
+    ],
+    [
+     "",
+     "La Provence"
+    ]
+   ],
+   "ok": 0,
+   "say": "L'Alsace !",
+   "level": 0
+  },
+  {
+   "q": "De quelle région vient le bœuf au vin rouge appelé bourguignon ?",
+   "qd": "Le bœuf bourguignon ?",
+   "a": [
+    [
+     "",
+     "La Normandie"
+    ],
+    [
+     "",
+     "La Bourgogne"
+    ],
+    [
+     "",
+     "La Corse"
+    ],
+    [
+     "",
+     "L'Alsace"
+    ]
+   ],
+   "ok": 1,
+   "say": "La Bourgogne !",
+   "level": 0
+  },
+  {
+   "q": "De quelle région vient la carbonade flamande, mijotée à la bière ?",
+   "qd": "La carbonade flamande ?",
+   "a": [
+    [
+     "",
+     "La Provence"
+    ],
+    [
+     "",
+     "Le Pays basque"
+    ],
+    [
+     "",
+     "L'Auvergne"
+    ],
+    [
+     "",
+     "Le Nord"
+    ]
+   ],
+   "ok": 3,
+   "say": "Le Nord !",
+   "level": 1
+  },
+  {
+   "q": "De quelle région vient le cassoulet ?",
+   "qd": "Le cassoulet ?",
+   "a": [
+    [
+     "",
+     "Le Languedoc"
+    ],
+    [
+     "",
+     "La Picardie"
+    ],
+    [
+     "",
+     "La Lorraine"
+    ],
+    [
+     "",
+     "La Bretagne"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le Languedoc !",
+   "level": 1
+  },
+  {
+   "q": "De quelle région vient la truffade, des pommes de terre à la tomme ?",
+   "qd": "La truffade (pommes de terre, tomme) ?",
+   "a": [
+    [
+     "",
+     "La Normandie"
+    ],
+    [
+     "",
+     "La Provence"
+    ],
+    [
+     "",
+     "L'Auvergne"
+    ],
+    [
+     "",
+     "L'Alsace"
+    ]
+   ],
+   "ok": 2,
+   "say": "L'Auvergne !",
+   "level": 1
+  },
+  {
+   "q": "De quelle région vient le kig ha farz, un pot-au-feu au blé noir ?",
+   "qd": "Le kig ha farz (pot-au-feu au blé noir) ?",
+   "a": [
+    [
+     "",
+     "L'Alsace"
+    ],
+    [
+     "",
+     "La Bretagne"
+    ],
+    [
+     "",
+     "Le Pays basque"
+    ],
+    [
+     "",
+     "La Corse"
+    ]
+   ],
+   "ok": 1,
+   "say": "La Bretagne !",
+   "level": 2
+  },
+  {
+   "q": "Et la dernière : de quelle région vient la garbure, une soupe au chou et au confit ?",
+   "qd": "La garbure (soupe au chou et confit) ?",
+   "a": [
+    [
+     "",
+     "La Lorraine"
+    ],
+    [
+     "",
+     "La Franche-Comté"
+    ],
+    [
+     "",
+     "La Picardie"
+    ],
+    [
+     "",
+     "Le Béarn"
+    ]
+   ],
+   "ok": 3,
+   "say": "Le Béarn, au pied des Pyrénées !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Quel fromage met-on dans la tartiflette ?",
+  "qd": "Quel fromage met-on dans la tartiflette ?"
+ },
+ "accroche": "3 Français sur 4 ratent le dernier plat",
+ "accroche_dite": "Trois Français sur quatre ratent le dernier plat !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
