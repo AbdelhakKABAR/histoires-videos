@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre T",
+ "subject": "Lettre T",
+ "banner": "Quiz lettre T",
+ "mode": "lettre",
+ "letter": "T",
+ "icon": "🧠",
+ "symbols": [
+  "T",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "T",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "T",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre T : toutes les réponses commencent par T ! Du taxi à la tulipe… La dernière va te piéger. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre T !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière va te piéger",
+ "accroche_dite": "Quiz lettre T : la dernière question va te piéger !",
+ "accroche_pill": "QUIZ LETTRE T",
+ "questions": [
+  {
+   "q": "Quelle voiture avec chauffeur appelle-t-on pour une course en ville ?",
+   "qd": "Voiture avec chauffeur, en ville ?",
+   "answer": "Taxi",
+   "say": "Le taxi !",
+   "level": 0
+  },
+  {
+   "q": "Quel instrument de musique frappe-t-on avec des baguettes ?",
+   "qd": "Instrument frappé avec des baguettes ?",
+   "answer": "Tambour",
+   "say": "Le tambour !",
+   "level": 0
+  },
+  {
+   "q": "Quel engin à deux roues a un guidon et une planche pour les pieds ?",
+   "qd": "Deux roues, un guidon, une planche ?",
+   "answer": "Trottinette",
+   "say": "La trottinette !",
+   "level": 0
+  },
+  {
+   "q": "Quelle fleur est l'emblème des Pays-Bas ?",
+   "qd": "Fleur emblème des Pays-Bas ?",
+   "answer": "Tulipe",
+   "say": "La tulipe !",
+   "level": 1
+  },
+  {
+   "q": "Quel dessert italien se prépare avec du café et du mascarpone ?",
+   "qd": "Dessert italien, café et mascarpone ?",
+   "answer": "Tiramisu",
+   "say": "Le tiramisu !",
+   "level": 1
+  },
+  {
+   "q": "Quel héros de la jungle a été élevé par des singes ?",
+   "qd": "Héros élevé par des singes ?",
+   "answer": "Tarzan",
+   "say": "Tarzan !",
+   "level": 1
+  },
+  {
+   "q": "Quel pays d'Asie a pour capitale Bangkok ?",
+   "qd": "Pays dont la capitale est Bangkok ?",
+   "answer": "Thaïlande",
+   "say": "La Thaïlande !",
+   "level": 2
+  },
+  {
+   "q": "Quel compositeur russe a écrit la musique du Lac des cygnes ?",
+   "qd": "Compositeur du Lac des cygnes ?",
+   "answer": "Tchaïkovski",
+   "say": "Tchaïkovski !",
+   "level": 3
+  }
+ ]
+}
