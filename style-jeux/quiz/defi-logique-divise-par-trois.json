@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 105",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["243", "81", "27", "9", "3"],
+ "options": ["0", "2", "1", "6"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent zéro",
+ "accroche_pill": "SUITE LOGIQUE N° 105",
+ "accroche_dite": "Suite logique numéro cent cinq : beaucoup de gens répondent zéro, et toi ?",
+ "question_dite": "Deux cent quarante-trois, quatre-vingt-un, vingt-sept, neuf, trois… Et ensuite ?",
+ "explication": "On divise par 3 à chaque fois : 243 → 81 → 27 → 9 → 3 → 1.",
+ "explication_dite": "Un ! On divise par trois à chaque fois. Trois divisé par trois, ça fait un, et pas zéro.",
+ "fin": "Tu avais dit zéro ? Dis-le en commentaire, et abonne-toi : la suite numéro cent six arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 106 !",
+ "description": "🔢 Suite logique n° 105 : 243, 81, 27, 9, 3… quel nombre ensuite ? Beaucoup répondent 0. Et toi ? 👇 #suitelogique #testculturegenerale #mathematiques #enigme #publiostudio"
+}
