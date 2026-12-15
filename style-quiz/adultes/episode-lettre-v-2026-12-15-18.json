@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre V",
+ "subject": "Lettre V",
+ "banner": "Quiz lettre V",
+ "mode": "lettre",
+ "letter": "V",
+ "icon": "🧠",
+ "symbols": [
+  "V",
+  "A",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "V",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "V",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre V : toutes les réponses commencent par V ! Du veau au Vatican… Seul 1 joueur sur 4 trouve la dernière. Et toi, ton score ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre V !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 4 trouve la dernière",
+ "accroche_dite": "Quiz lettre V : seul un joueur sur quatre trouve la dernière !",
+ "accroche_pill": "QUIZ LETTRE V",
+ "questions": [
+  {
+   "q": "Comment s'appelle le petit de la vache ?",
+   "qd": "Petit de la vache ?",
+   "answer": "Veau",
+   "say": "Le veau !",
+   "level": 0
+  },
+  {
+   "q": "Que tourne-t-on avec les mains pour diriger une voiture ?",
+   "qd": "On le tourne pour diriger une voiture ?",
+   "answer": "Volant",
+   "say": "Le volant !",
+   "level": 0
+  },
+  {
+   "q": "Sur quoi glisse un surfeur, à la mer ?",
+   "qd": "Le surfeur glisse dessus, à la mer ?",
+   "answer": "Vague",
+   "say": "La vague !",
+   "level": 0
+  },
+  {
+   "q": "Dans quel tout petit État, entouré par Rome, habite le pape ?",
+   "qd": "Petit État où habite le pape ?",
+   "answer": "Vatican",
+   "say": "Le Vatican !",
+   "level": 1
+  },
+  {
+   "q": "Quel peuple de guerriers scandinaves naviguait sur des drakkars ?",
+   "qd": "Guerriers scandinaves sur des drakkars ?",
+   "answer": "Vikings",
+   "say": "Les Vikings !",
+   "level": 1
+  },
+  {
+   "q": "Quel serpent venimeux peut-on croiser en France, en randonnée ?",
+   "qd": "Serpent venimeux qui vit en France ?",
+   "answer": "Vipère",
+   "say": "La vipère !",
+   "level": 1
+  },
+  {
+   "q": "Quel compositeur italien a écrit Les Quatre Saisons ?",
+   "qd": "Compositeur des Quatre Saisons ?",
+   "answer": "Vivaldi",
+   "say": "Vivaldi !",
+   "level": 2
+  },
+  {
+   "q": "Quel écrivain français a écrit Candide ?",
+   "qd": "Écrivain français, auteur de Candide ?",
+   "answer": "Voltaire",
+   "say": "Voltaire !",
+   "level": 3
+  }
+ ]
+}
