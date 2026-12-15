@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 104",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["6", "3", "12", "6", "24", "12"],
+ "options": ["6", "36", "24", "48"],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le 6 est un piège",
+ "accroche_pill": "SUITE LOGIQUE N° 104",
+ "accroche_dite": "Suite logique numéro cent quatre : attention, le six est un piège !",
+ "question_dite": "Six, trois, douze, six, vingt-quatre, douze… Et ensuite ?",
+ "explication": "On alterne : ÷2 puis ×4. 6 → 3 → 12 → 6 → 24 → 12 → 48.",
+ "explication_dite": "Quarante-huit ! On alterne : on divise par deux, puis on multiplie par quatre. Douze fois quatre, ça fait quarante-huit.",
+ "fin": "Tu avais dit six ? Dis-le en commentaire, et abonne-toi : la suite numéro cent cinq arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 105 !",
+ "description": "🔢 Suite logique n° 104 : 6, 3, 12, 6, 24, 12… quel nombre ensuite ? Le 6 est un piège ! Tu réponds quoi ? 👇 #suitelogique #apprendresurtiktok #mathematiques #enigme #publiostudio"
+}
