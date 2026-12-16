@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 108",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["99", "90", "82", "75", "69"],
+ "options": ["63", "64", "62", "65"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Attention, le 63 est un piège",
+ "accroche_pill": "SUITE LOGIQUE N° 108",
+ "accroche_dite": "Suite logique numéro cent huit : attention au piège !",
+ "question_dite": "Quatre-vingt-dix-neuf, quatre-vingt-dix, quatre-vingt-deux, soixante-quinze, soixante-neuf… Et ensuite ?",
+ "explication": "On retire 9, puis 8, 7, 6… et enfin 5 : 69 − 5 = 64.",
+ "explication_dite": "Soixante-quatre ! On retire neuf, puis huit, sept, six, et enfin cinq.",
+ "fin": "Trouvé ? Dis-le en commentaire, et abonne-toi pour la suite numéro cent neuf !",
+ "fin_ecrite": "Abonne-toi pour la n° 109 !",
+ "description": "🔢 Suite logique n° 108 : 99, 90, 82, 75, 69… quel nombre ensuite ? Le 63 est un piège ! Tu réponds quoi ? 👇 #suitelogique #quizz #mathematiques #enigme #publiostudio"
+}

@@ -152,6 +152,7 @@
   "6, 3, 12, 6, 24, 12 → 48 (alternance ÷2 puis ×4) — n° 104",
   "243, 81, 27, 9, 3 → 1 (on divise par 3 à chaque fois) — n° 105",
   "B4, D16, F36, H64 → J100 (on avance de 2 lettres, nombre = rang de la lettre au carré) — n° 106",
-  "12, 21, 23, 32, 34, 43 → 45 (alternance chiffres inversés puis +2) — n° 107"
+  "12, 21, 23, 32, 34, 43 → 45 (alternance chiffres inversés puis +2) — n° 107",
+  "99, 90, 82, 75, 69 → 64 (on retire 9, 8, 7, 6, 5) — n° 108"
  ]
 }
