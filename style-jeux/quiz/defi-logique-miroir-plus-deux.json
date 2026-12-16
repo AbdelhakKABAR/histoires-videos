@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 107",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["12", "21", "23", "32", "34", "43"],
+ "options": ["54", "52", "45", "47"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 54",
+ "accroche_pill": "SUITE LOGIQUE N° 107",
+ "accroche_dite": "Suite logique numéro cent sept : beaucoup répondent cinquante-quatre !",
+ "question_dite": "Douze, vingt et un, vingt-trois, trente-deux, trente-quatre, quarante-trois… Et ensuite ?",
+ "explication": "On inverse les chiffres, puis on ajoute 2 : 34 → 43, puis 43 + 2 = 45.",
+ "explication_dite": "Quarante-cinq ! On inverse les chiffres, puis on ajoute deux.",
+ "fin": "Trouvé ? Dis-le en commentaire, et abonne-toi pour la suite numéro cent huit !",
+ "fin_ecrite": "Abonne-toi pour la n° 108 !",
+ "description": "🔢 Suite logique n° 107 : 12, 21, 23, 32, 34, 43… quel nombre ensuite ? Beaucoup répondent 54. Et toi ? 👇 #suitelogique #culturegenerale #mathematiques #enigme #publiostudio"
+}
