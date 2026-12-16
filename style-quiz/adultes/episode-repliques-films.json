@@ -1,0 +1,243 @@
+{
+ "title": "Le film de chaque réplique culte",
+ "subject": "Cinéma",
+ "banner": "Quiz : les répliques cultes",
+ "icon": "🎬",
+ "symbols": [
+  "🎬",
+  "🎥",
+  "🎞",
+  "🍿",
+  "⭐",
+  "🎭",
+  "📽",
+  "🎟",
+  "✨",
+  "🎦",
+  "🎙",
+  "🌟",
+  "💬",
+  "🏆",
+  "😂",
+  "✦"
+ ],
+ "description": "🎬 Quiz cinéma français : de quel film vient chaque réplique culte ? « Comment est votre blanquette ? »… Ton score ? Et la question bonus ? 👇 #quiz #apprendresurtiktok #cinema #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {
+   "q": "Quiz cinéma, les répliques cultes ! De quel film vient : « C'est cela, oui » ?",
+   "qd": "« C'est cela, oui… » ?",
+   "a": [
+    [
+     "",
+     "Les Visiteurs"
+    ],
+    [
+     "",
+     "Le Dîner de cons"
+    ],
+    [
+     "",
+     "Le père Noël est une ordure"
+    ],
+    [
+     "",
+     "La Grande Vadrouille"
+    ]
+   ],
+   "ok": 2,
+   "say": "Le père Noël est une ordure !",
+   "level": 0
+  },
+  {
+   "q": "De quel film vient : « Il s'appelle Juste Leblanc » ?",
+   "qd": "« Il s'appelle Juste Leblanc » ?",
+   "a": [
+    [
+     "",
+     "Le Dîner de cons"
+    ],
+    [
+     "",
+     "Les Bronzés"
+    ],
+    [
+     "",
+     "La Chèvre"
+    ],
+    [
+     "",
+     "Taxi"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le Dîner de cons !",
+   "level": 0
+  },
+  {
+   "q": "De quel film vient : « Je ne crois pas qu'il y ait de bonne ou de mauvaise situation » ?",
+   "qd": "« …de bonne ou de mauvaise situation » ?",
+   "a": [
+    [
+     "",
+     "Les Visiteurs"
+    ],
+    [
+     "",
+     "Astérix : Mission Cléopâtre"
+    ],
+    [
+     "",
+     "Brice de Nice"
+    ],
+    [
+     "",
+     "Intouchables"
+    ]
+   ],
+   "ok": 1,
+   "say": "Astérix, Mission Cléopâtre !",
+   "level": 0
+  },
+  {
+   "q": "De quel film vient : « Comment est votre blanquette ? »",
+   "qd": "« Comment est votre blanquette ? »",
+   "a": [
+    [
+     "",
+     "Camping"
+    ],
+    [
+     "",
+     "Les Bronzés"
+    ],
+    [
+     "",
+     "Brice de Nice"
+    ],
+    [
+     "",
+     "OSS 117"
+    ]
+   ],
+   "ok": 3,
+   "say": "OSS cent dix-sept, avec Jean Dujardin !",
+   "level": 1
+  },
+  {
+   "q": "De quel film vient : « Jusqu'ici, tout va bien » ?",
+   "qd": "« Jusqu'ici, tout va bien » ?",
+   "a": [
+    [
+     "",
+     "La Haine"
+    ],
+    [
+     "",
+     "Léon"
+    ],
+    [
+     "",
+     "Taxi"
+    ],
+    [
+     "",
+     "Nikita"
+    ]
+   ],
+   "ok": 0,
+   "say": "La Haine !",
+   "level": 1
+  },
+  {
+   "q": "De quel film vient : « Les cons, ça ose tout » ?",
+   "qd": "« Les cons, ça ose tout… » ?",
+   "a": [
+    [
+     "",
+     "Fantômas"
+    ],
+    [
+     "",
+     "La Traversée de Paris"
+    ],
+    [
+     "",
+     "Les Tontons flingueurs"
+    ],
+    [
+     "",
+     "Le Corniaud"
+    ]
+   ],
+   "ok": 2,
+   "say": "Les Tontons flingueurs !",
+   "level": 1
+  },
+  {
+   "q": "De quel film vient : « Prenez un chewing-gum, Émile » ?",
+   "qd": "“Prenez un chewing-gum, Émile”",
+   "a": [
+    [
+     "",
+     "Le Grand Blond"
+    ],
+    [
+     "",
+     "La Cité de la peur"
+    ],
+    [
+     "",
+     "Les Visiteurs"
+    ],
+    [
+     "",
+     "La Chèvre"
+    ]
+   ],
+   "ok": 1,
+   "say": "La Cité de la peur !",
+   "level": 2
+  },
+  {
+   "q": "Et la dernière : de quel film vient : « T'as de beaux yeux, tu sais » ?",
+   "qd": "« T'as d'beaux yeux, tu sais » ?",
+   "a": [
+    [
+     "",
+     "Hôtel du Nord"
+    ],
+    [
+     "",
+     "La Bête humaine"
+    ],
+    [
+     "",
+     "Les Enfants du paradis"
+    ],
+    [
+     "",
+     "Le Quai des brumes"
+    ]
+   ],
+   "ok": 3,
+   "say": "Le Quai des brumes, avec Jean Gabin !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Quel acteur joue Jacquouille la Fripouille dans Les Visiteurs ?",
+  "qd": "Qui joue Jacquouille dans Les Visiteurs ?"
+ },
+ "accroche": "4 Français sur 5 ratent la dernière réplique",
+ "accroche_dite": "Quatre Français sur cinq ratent la dernière réplique !",
+ "accroche_pill": "SPÉCIAL CINÉMA"
+}
