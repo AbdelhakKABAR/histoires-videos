@@ -1179,6 +1179,21 @@
     "Vivaldi",
     "Voltaire"
    ]
+  },
+  {
+   "lettre": "A",
+   "date": "2026-12-16",
+   "fichier": "episode-lettre-a-2026-12-16-09.json",
+   "reponses": [
+    "Ampoule",
+    "Agneau",
+    "Aquarium",
+    "Aladin",
+    "Avignon",
+    "Atlantique",
+    "Ariane",
+    "Ankara"
+   ]
   }
  ]
 }

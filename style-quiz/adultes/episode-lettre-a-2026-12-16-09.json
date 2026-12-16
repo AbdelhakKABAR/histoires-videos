@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre A",
+ "subject": "Lettre A",
+ "banner": "Quiz lettre A",
+ "mode": "lettre",
+ "letter": "A",
+ "icon": "🧠",
+ "symbols": [
+  "A",
+  "V",
+  "B",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "A",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "A",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre A : toutes les réponses commencent par A ! De l'ampoule à Aladin… Beaucoup se trompent à la dernière. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre A !",
+ "intro_speed": 0.9,
+ "accroche": "2 joueurs sur 3 ratent la dernière",
+ "accroche_dite": "Quiz lettre A : deux joueurs sur trois ratent la dernière !",
+ "accroche_pill": "QUIZ LETTRE A",
+ "questions": [
+  {
+   "q": "Que visse-t-on dans une lampe pour avoir de la lumière ?",
+   "qd": "On la visse dans une lampe pour éclairer ?",
+   "answer": "Ampoule",
+   "say": "C'est une ampoule !",
+   "level": 0
+  },
+  {
+   "q": "Comment s'appelle le petit de la brebis ?",
+   "qd": "Petit de la brebis ?",
+   "answer": "Agneau",
+   "say": "L'agneau !",
+   "level": 0
+  },
+  {
+   "q": "Dans quoi vivent les poissons qu'on garde à la maison ?",
+   "qd": "Bac en verre où vivent les poissons ?",
+   "answer": "Aquarium",
+   "say": "L'aquarium !",
+   "level": 0
+  },
+  {
+   "q": "Quel héros frotte une lampe magique et fait apparaître un génie ?",
+   "qd": "Héros à la lampe magique et au génie ?",
+   "answer": "Aladin",
+   "say": "Aladin !",
+   "level": 1
+  },
+  {
+   "q": "Dans quelle ville de France peut-on voir le palais des Papes ?",
+   "qd": "Ville française du palais des Papes ?",
+   "answer": "Avignon",
+   "say": "Avignon !",
+   "level": 1
+  },
+  {
+   "q": "Quel océan sépare la France des États-Unis ?",
+   "qd": "Océan entre la France et les États-Unis ?",
+   "answer": "Atlantique",
+   "say": "L'Atlantique !",
+   "level": 1
+  },
+  {
+   "q": "Dans la mythologie, quelle princesse donne un fil à Thésée pour sortir du labyrinthe ?",
+   "qd": "Son fil aide Thésée dans le labyrinthe ?",
+   "answer": "Ariane",
+   "say": "Ariane !",
+   "level": 2
+  },
+  {
+   "q": "Quelle est la capitale de la Turquie ? Attention, ce n'est pas Istanbul !",
+   "qd": "Capitale de la Turquie ? (pas Istanbul !)",
+   "answer": "Ankara",
+   "say": "Ankara !",
+   "level": 3
+  }
+ ]
+}
