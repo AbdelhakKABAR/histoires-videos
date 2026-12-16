@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 109",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "81",
+  "27",
+  "54",
+  "18",
+  "36",
+  "12"
+ ],
+ "options": [
+  "4",
+  "6",
+  "24",
+  "18"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 4",
+ "accroche_pill": "SUITE LOGIQUE N° 109",
+ "accroche_dite": "Suite logique numéro cent neuf : beaucoup répondent quatre. Et toi ?",
+ "question_dite": "Quatre-vingt-un, vingt-sept, cinquante-quatre, dix-huit, trente-six, douze… Et ensuite ?",
+ "explication": "On divise par 3, puis on multiplie par 2 : 12 × 2 = 24.",
+ "explication_dite": "Vingt-quatre ! On divise par trois, puis on multiplie par deux, et on recommence.",
+ "fin": "Tu avais dit quatre ? Dis-le en commentaire, et abonne-toi : la suite numéro cent dix arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 110 !",
+ "description": "🔢 Suite logique n° 109 : 81, 27, 54, 18, 36, 12… quel nombre ensuite ? Beaucoup répondent 4. Et toi ? 👇 #suitelogique #apprendresurtiktok #mathematiques #enigme #publiostudio"
+}
