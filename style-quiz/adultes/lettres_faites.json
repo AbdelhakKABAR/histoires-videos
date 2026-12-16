@@ -1194,6 +1194,21 @@
     "Ariane",
     "Ankara"
    ]
+  },
+  {
+   "lettre": "B",
+   "date": "2026-12-16",
+   "fichier": "episode-lettre-b-2026-12-16-14.json",
+   "reponses": [
+    "Balai",
+    "Bouche",
+    "Bonnet",
+    "Batman",
+    "Boussole",
+    "Bastille",
+    "Bollywood",
+    "Bosphore"
+   ]
   }
  ]
 }

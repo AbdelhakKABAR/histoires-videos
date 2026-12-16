@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre B",
+ "subject": "Lettre B",
+ "banner": "Quiz lettre B",
+ "mode": "lettre",
+ "letter": "B",
+ "icon": "🧠",
+ "symbols": [
+  "B",
+  "V",
+  "A",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "B",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "B",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre B : toutes les réponses commencent par B ! Du balai à Batman… et une dernière bien corsée. Tu as eu combien ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Dis ton score en commentaire, et abonne-toi pour la prochaine lettre !",
+ "intro": "Toutes les réponses commencent par la lettre B !",
+ "intro_speed": 0.9,
+ "accroche": "Tu vas caler sur la dernière",
+ "accroche_dite": "Quiz lettre B : tu vas caler sur la dernière !",
+ "accroche_pill": "QUIZ LETTRE B",
+ "questions": [
+  {
+   "q": "Avec quoi vole une sorcière ?",
+   "qd": "Objet volant des sorcières ?",
+   "answer": "Balai",
+   "say": "Le balai !",
+   "level": 0
+  },
+  {
+   "q": "Dans quelle partie du visage se trouvent les dents ?",
+   "qd": "Partie du visage où sont les dents ?",
+   "answer": "Bouche",
+   "say": "La bouche !",
+   "level": 0
+  },
+  {
+   "q": "Que met-on sur la tête en hiver pour avoir chaud aux oreilles ?",
+   "qd": "En laine, il couvre la tête en hiver ?",
+   "answer": "Bonnet",
+   "say": "Le bonnet !",
+   "level": 0
+  },
+  {
+   "q": "Quel super-héros protège la ville de Gotham ?",
+   "qd": "Super-héros de Gotham ?",
+   "answer": "Batman",
+   "say": "Batman !",
+   "level": 1
+  },
+  {
+   "q": "Quel instrument indique le nord avec une aiguille ?",
+   "qd": "Son aiguille indique le nord ?",
+   "answer": "Boussole",
+   "say": "La boussole !",
+   "level": 1
+  },
+  {
+   "q": "Quelle prison parisienne a été prise le 14 juillet 1789 ?",
+   "qd": "Prison prise le 14 juillet 1789 ?",
+   "answer": "Bastille",
+   "say": "La Bastille !",
+   "level": 1
+  },
+  {
+   "q": "Quel surnom donne-t-on au cinéma indien de Bombay ?",
+   "qd": "Surnom du cinéma indien de Bombay ?",
+   "answer": "Bollywood",
+   "say": "Bollywood !",
+   "level": 2
+  },
+  {
+   "q": "Quel détroit traverse la ville d'Istanbul ?",
+   "qd": "Détroit qui traverse Istanbul ?",
+   "answer": "Bosphore",
+   "say": "Le Bosphore !",
+   "level": 3
+  }
+ ]
+}
