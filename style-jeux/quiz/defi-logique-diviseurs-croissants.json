@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 110",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["720", "360", "120", "30"],
+ "options": ["15", "6", "10", "5"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 15",
+ "accroche_pill": "SUITE LOGIQUE N° 110",
+ "accroche_dite": "Suite logique numéro cent dix : beaucoup répondent quinze. Et toi ?",
+ "question_dite": "Sept cent vingt, trois cent soixante, cent vingt, trente… Et ensuite ?",
+ "explication": "On divise par 2, puis par 3, puis par 4, et enfin par 5 : 30 ÷ 5 = 6.",
+ "explication_dite": "Six ! On divise par deux, puis par trois, puis par quatre, et enfin par cinq.",
+ "fin": "Tu avais dit quinze ? Dis-le en commentaire, et abonne-toi : la suite numéro cent onze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 111 !",
+ "description": "🔢 Suite logique n° 110 : 720, 360, 120, 30… quel nombre ensuite ? Beaucoup répondent 15. Et toi ? 👇 #suitelogique #testculturegenerale #mathematiques #enigme #publiostudio"
+}
