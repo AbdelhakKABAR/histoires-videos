@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre H",
+ "subject": "Lettre H",
+ "banner": "Quiz lettre H",
+ "mode": "lettre",
+ "letter": "H",
+ "icon": "🧠",
+ "symbols": [
+  "H",
+  "V",
+  "B",
+  "A",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "H",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "H",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre H : toutes les réponses commencent par H ! De l'herbe au homard… La dernière fait tout rater. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre H !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière question fait tout rater",
+ "accroche_dite": "Quiz lettre H : la dernière question fait tout rater !",
+ "accroche_pill": "QUIZ LETTRE H",
+ "questions": [
+  {
+   "q": "Dans le jardin, que coupe la tondeuse ?",
+   "qd": "La tondeuse la coupe au jardin ?",
+   "answer": "Herbe",
+   "say": "L'herbe !",
+   "level": 0
+  },
+  {
+   "q": "Quel nombre vient juste après sept ?",
+   "qd": "Nombre juste après sept ?",
+   "answer": "Huit",
+   "say": "Huit !",
+   "level": 0
+  },
+  {
+   "q": "Quel outil le bûcheron utilise-t-il pour fendre du bois ?",
+   "qd": "Outil du bûcheron pour fendre le bois ?",
+   "answer": "Hache",
+   "say": "La hache !",
+   "level": 0
+  },
+  {
+   "q": "Quel crustacé a deux grosses pinces et devient rouge à la cuisson ?",
+   "qd": "Crustacé à grosses pinces, rouge une fois cuit ?",
+   "answer": "Homard",
+   "say": "Le homard !",
+   "level": 1
+  },
+  {
+   "q": "Quel quartier de Los Angeles est la capitale du cinéma américain ?",
+   "qd": "Quartier de Los Angeles, capitale du cinéma ?",
+   "answer": "Hollywood",
+   "say": "Hollywood !",
+   "level": 1
+  },
+  {
+   "q": "Quelle purée de pois chiches mange-t-on à l'apéritif ?",
+   "qd": "Purée de pois chiches du Moyen-Orient ?",
+   "answer": "Houmous",
+   "say": "Le houmous !",
+   "level": 1
+  },
+  {
+   "q": "Quel pays des Caraïbes a pour capitale Port-au-Prince ?",
+   "qd": "Pays dont la capitale est Port-au-Prince ?",
+   "answer": "Haïti",
+   "say": "Haïti !",
+   "level": 2
+  },
+  {
+   "q": "Dans quelle pièce de Shakespeare entend-on : être ou ne pas être ?",
+   "qd": "Pièce de Shakespeare : « Être ou ne pas être » ?",
+   "answer": "Hamlet",
+   "say": "Hamlet !",
+   "level": 3
+  }
+ ]
+}
