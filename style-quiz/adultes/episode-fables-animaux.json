@@ -1,0 +1,243 @@
+{
+ "title": "L'animal de chaque fable de La Fontaine",
+ "subject": "Fables",
+ "banner": "Quiz : les fables",
+ "icon": "🦊",
+ "symbols": [
+  "🦊",
+  "🐦",
+  "🧀",
+  "🐢",
+  "🐇",
+  "🐜",
+  "🦁",
+  "🐀",
+  "🐸",
+  "🐂",
+  "🐑",
+  "🐺",
+  "📖",
+  "🪶",
+  "✨",
+  "🌳"
+ ],
+ "description": "🦊 Quiz fables de La Fontaine : quel animal manque dans chaque fable ? Le corbeau et le… ? La dernière est une vraie colle. Ton score ? Et la question bonus ? 👇 #quiz #culturegenerale #lafontaine #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {
+   "q": "Quiz fables de La Fontaine ! Complète le titre : Le Corbeau et le… ?",
+   "qd": "Le Corbeau et le… ?",
+   "a": [
+    [
+     "",
+     "Loup"
+    ],
+    [
+     "",
+     "Renard"
+    ],
+    [
+     "",
+     "Chat"
+    ],
+    [
+     "",
+     "Rat"
+    ]
+   ],
+   "ok": 1,
+   "say": "Le Renard !",
+   "level": 0
+  },
+  {
+   "q": "Le Lièvre et la… ?",
+   "qd": "Le Lièvre et la… ?",
+   "a": [
+    [
+     "",
+     "Tortue"
+    ],
+    [
+     "",
+     "Souris"
+    ],
+    [
+     "",
+     "Poule"
+    ],
+    [
+     "",
+     "Belette"
+    ]
+   ],
+   "ok": 0,
+   "say": "La Tortue !",
+   "level": 0
+  },
+  {
+   "q": "La Cigale et la… ?",
+   "qd": "La Cigale et la… ?",
+   "a": [
+    [
+     "",
+     "Mouche"
+    ],
+    [
+     "",
+     "Abeille"
+    ],
+    [
+     "",
+     "Coccinelle"
+    ],
+    [
+     "",
+     "Fourmi"
+    ]
+   ],
+   "ok": 3,
+   "say": "La Fourmi !",
+   "level": 0
+  },
+  {
+   "q": "La Grenouille veut devenir aussi grosse que quel animal ?",
+   "qd": "La Grenouille veut être aussi grosse que… ?",
+   "a": [
+    [
+     "",
+     "L'éléphant"
+    ],
+    [
+     "",
+     "L'ours"
+    ],
+    [
+     "",
+     "Le bœuf"
+    ],
+    [
+     "",
+     "Le cheval"
+    ]
+   ],
+   "ok": 2,
+   "say": "Le bœuf !",
+   "level": 1
+  },
+  {
+   "q": "Quel petit animal sauve le Lion en rongeant son filet ?",
+   "qd": "Qui sauve le Lion pris au filet ?",
+   "a": [
+    [
+     "",
+     "Le rat"
+    ],
+    [
+     "",
+     "Le lapin"
+    ],
+    [
+     "",
+     "L'écureuil"
+    ],
+    [
+     "",
+     "Le hérisson"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le rat !",
+   "level": 1
+  },
+  {
+   "q": "Au bord d'un ruisseau, le Loup s'en prend à quel animal ?",
+   "qd": "Au ruisseau, le Loup et l'… ?",
+   "a": [
+    [
+     "",
+     "L'âne"
+    ],
+    [
+     "",
+     "L'agneau"
+    ],
+    [
+     "",
+     "L'oie"
+    ],
+    [
+     "",
+     "L'écrevisse"
+    ]
+   ],
+   "ok": 1,
+   "say": "L'agneau !",
+   "level": 1
+  },
+  {
+   "q": "Quel oiseau sert à dîner au Renard dans un vase à long col ?",
+   "qd": "Qui piège le Renard avec un vase ?",
+   "a": [
+    [
+     "",
+     "Le héron"
+    ],
+    [
+     "",
+     "Le corbeau"
+    ],
+    [
+     "",
+     "Le paon"
+    ],
+    [
+     "",
+     "La cigogne"
+    ]
+   ],
+   "ok": 3,
+   "say": "La cigogne !",
+   "level": 2
+  },
+  {
+   "q": "Et la dernière : dans Les Animaux malades de la peste, quel animal est condamné ?",
+   "qd": "Les Animaux malades de la peste : qui est condamné ?",
+   "a": [
+    [
+     "",
+     "Le loup"
+    ],
+    [
+     "",
+     "Le renard"
+    ],
+    [
+     "",
+     "L'âne"
+    ],
+    [
+     "",
+     "Le mouton"
+    ]
+   ],
+   "ok": 2,
+   "say": "L'âne, pour un peu d'herbe !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Dans la fable, quelle plante plie, mais ne rompt pas, face au Chêne ?",
+  "qd": "Quelle plante plie mais ne rompt pas ?"
+ },
+ "accroche": "La dernière fable va te piéger",
+ "accroche_dite": "La dernière fable va te piéger !",
+ "accroche_pill": "SPÉCIAL FABLES"
+}
