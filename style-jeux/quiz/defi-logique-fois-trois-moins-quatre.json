@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 111",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "3",
+  "9",
+  "5",
+  "15",
+  "11",
+  "33"
+ ],
+ "options": [
+  "99",
+  "37",
+  "31",
+  "29"
+ ],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Tu réponds 99 ? Regarde bien",
+ "accroche_pill": "SUITE LOGIQUE N° 111",
+ "accroche_dite": "Suite logique numéro cent onze : si tu réponds quatre-vingt-dix-neuf, regarde bien !",
+ "question_dite": "Trois, neuf, cinq, quinze, onze, trente-trois… Et ensuite ?",
+ "explication": "On multiplie par 3, puis on retire 4 : 33 − 4 = 29.",
+ "explication_dite": "Vingt-neuf ! On multiplie par trois, puis on retire quatre, et on recommence.",
+ "fin": "Tu avais trouvé vingt-neuf ? Dis-le en commentaire, et abonne-toi : la suite numéro cent douze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 112 !",
+ "description": "🔢 Suite logique n° 111 : 3, 9, 5, 15, 11, 33… quel nombre ensuite ? Le 99 est un piège ! Tu réponds quoi ? 👇 #suitelogique #apprendresurtiktok #mathematiques #enigme #publiostudio"
+}
