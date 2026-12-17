@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre C",
+ "subject": "Lettre C",
+ "banner": "Quiz lettre C",
+ "mode": "lettre",
+ "letter": "C",
+ "icon": "🧠",
+ "symbols": [
+  "C",
+  "V",
+  "B",
+  "A",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "C",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "C",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre C : toutes les réponses commencent par C ! Du cochon au Colisée… et un piège pour finir. Tu as fait un sans-faute ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre C !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière cache un vrai piège",
+ "accroche_dite": "Quiz lettre C : la dernière cache un vrai piège !",
+ "accroche_pill": "QUIZ LETTRE C",
+ "questions": [
+  {
+   "q": "Quel animal de la ferme a un groin et une queue en tire-bouchon ?",
+   "qd": "Animal de la ferme avec un groin ?",
+   "answer": "Cochon",
+   "say": "Le cochon !",
+   "level": 0
+  },
+  {
+   "q": "Que tourne-t-on dans une serrure pour ouvrir une porte ?",
+   "qd": "On la tourne dans la serrure ?",
+   "answer": "Clé",
+   "say": "La clé !",
+   "level": 0
+  },
+  {
+   "q": "Que doit-on porter sur la tête pour rouler à moto ?",
+   "qd": "Obligatoire sur la tête à moto ?",
+   "answer": "Casque",
+   "say": "Le casque !",
+   "level": 0
+  },
+  {
+   "q": "Dans quel monument de Rome les gladiateurs combattaient-ils ?",
+   "qd": "Arène des gladiateurs à Rome ?",
+   "answer": "Colisée",
+   "say": "Le Colisée !",
+   "level": 1
+  },
+  {
+   "q": "Quelle plante du désert est couverte de piquants ?",
+   "qd": "Plante du désert pleine de piquants ?",
+   "answer": "Cactus",
+   "say": "Le cactus !",
+   "level": 1
+  },
+  {
+   "q": "Quelle ville du sud de la France est célèbre pour sa cité médiévale et ses remparts ?",
+   "qd": "Ville de l'Aude, célèbre cité médiévale ?",
+   "answer": "Carcassonne",
+   "say": "Carcassonne !",
+   "level": 1
+  },
+  {
+   "q": "Dans la mythologie, quel géant n'a qu'un seul œil ?",
+   "qd": "Géant mythologique à un seul œil ?",
+   "answer": "Cyclope",
+   "say": "Le cyclope !",
+   "level": 2
+  },
+  {
+   "q": "Quelle est la plus grande ville du Maroc ? Attention, ce n'est pas la capitale !",
+   "qd": "Plus grande ville du Maroc ? (pas la capitale !)",
+   "answer": "Casablanca",
+   "say": "Casablanca !",
+   "level": 3
+  }
+ ]
+}
