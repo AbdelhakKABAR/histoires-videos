@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 112",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "10",
+  "11",
+  "13",
+  "17",
+  "25"
+ ],
+ "options": [
+  "33",
+  "41",
+  "37",
+  "50"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "33 ? C'est le piège !",
+ "accroche_pill": "SUITE LOGIQUE N° 112",
+ "accroche_dite": "Suite logique numéro cent douze : trente-trois, c'est le piège !",
+ "question_dite": "Dix, onze, treize, dix-sept, vingt-cinq… Et ensuite ?",
+ "explication": "On ajoute 1, 2, 4, 8, puis 16 : l'écart double. 25 + 16 = 41.",
+ "explication_dite": "Quarante et un ! On ajoute un, deux, quatre, huit, puis seize : l'écart double à chaque fois.",
+ "fin": "Tu avais trouvé quarante et un ? Dis-le en commentaire, et abonne-toi : la suite numéro cent treize arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 113 !",
+ "description": "🔢 Suite logique n° 112 : 10, 11, 13, 17, 25… quel nombre ensuite ? Le 33 est un piège ! Tu réponds quoi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
