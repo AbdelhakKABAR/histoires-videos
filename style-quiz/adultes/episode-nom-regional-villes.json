@@ -1,0 +1,26 @@
+{
+ "title": "Le nom régional de chaque ville",
+ "subject": "Langues régionales",
+ "banner": "Quiz France : villes en langue régionale",
+ "icon": "🗣",
+ "symbols": ["🗣","🇫🇷","🏙","📜","✨","🗺","⭐","🏰","💬","🔤","🌍","⚓","✦","🧭","🎶","🏛"],
+ "description": "🗣 Quiz France : quelle ville se cache sous son nom en langue régionale ? Tolosa, Naoned… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #quizz #languesregionales #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France ! Quelle ville s'appelle Tolosa en occitan ?", "qd": "Tolosa en occitan ?", "a": [["","Toulon"],["","Tours"],["","Toulouse"],["","Troyes"]], "ok": 2, "say": "Toulouse, la ville rose !", "level": 0},
+  {"q": "Quelle ville s'appelle Marselha en occitan ?", "qd": "Marselha en occitan ?", "a": [["","Marseille"],["","Martigues"],["","Montpellier"],["","Metz"]], "ok": 0, "say": "Marseille !", "level": 0},
+  {"q": "Quelle ville s'appelle Perpinyà en catalan ?", "qd": "Perpinyà en catalan ?", "a": [["","Pau"],["","Perpignan"],["","Poitiers"],["","Périgueux"]], "ok": 1, "say": "Perpignan !", "level": 0},
+  {"q": "Quelle ville s'appelle Naoned en breton ?", "qd": "Naoned en breton ?", "a": [["","Nancy"],["","Nîmes"],["","Niort"],["","Nantes"]], "ok": 3, "say": "Nantes !", "level": 1},
+  {"q": "Quelle ville s'appelle Bordèu en gascon ?", "qd": "Bordèu en gascon ?", "a": [["","Bourges"],["","Bordeaux"],["","Béziers"],["","Brest"]], "ok": 1, "say": "Bordeaux !", "level": 1},
+  {"q": "Quelle ville s'appelle Strossburi en alsacien ?", "qd": "Strossburi en alsacien ?", "a": [["","Saint-Étienne"],["","Sedan"],["","Strasbourg"],["","Saint-Dié"]], "ok": 2, "say": "Strasbourg !", "level": 1},
+  {"q": "Quelle ville s'appelle Roazhon en breton ?", "qd": "Roazhon en breton ?", "a": [["","Rennes"],["","Rouen"],["","Roanne"],["","Royan"]], "ok": 0, "say": "Rennes, la capitale de la Bretagne !", "level": 2},
+  {"q": "Et la plus dure : quelle ville s'appelle Rijsel en flamand ?", "qd": "Rijsel en flamand ?", "a": [["","Reims"],["","Roubaix"],["","Lens"],["","Lille"]], "ok": 3, "say": "Lille ! Rijsel vient de « l'île », comme Lille.", "level": 3}
+ ],
+ "bonus": {"q": "Comment dit-on « Bretagne » en breton ?", "qd": "« Bretagne » en breton ?"},
+ "accroche": "Personne ne trouve la dernière ville",
+ "accroche_dite": "Personne ne trouve la dernière ville !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
