@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 115",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "100",
+  "97",
+  "91",
+  "82",
+  "70"
+ ],
+ "options": [
+  "58",
+  "55",
+  "52",
+  "61"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Tu dis 58 ? Perdu !",
+ "accroche_pill": "SUITE LOGIQUE N° 115",
+ "accroche_dite": "Suite numéro cent quinze : si tu dis cinquante-huit, c'est perdu !",
+ "question_dite": "Cent, quatre-vingt-dix-sept, quatre-vingt-onze, quatre-vingt-deux, soixante-dix… Et ensuite ?",
+ "explication": "On retire 3, puis 6, 9, 12, et maintenant 15 → 70 − 15 = 55.",
+ "explication_dite": "Cinquante-cinq ! On retire trois, six, neuf, douze, puis quinze.",
+ "fin": "Trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent seize !",
+ "fin_ecrite": "Abonne-toi pour la n° 116 !",
+ "description": "🔢 Suite logique n° 115 : 100, 97, 91, 82, 70… quel nombre ensuite ? Beaucoup répondent 58, le piège ! Et toi ? 👇 #suitelogique #quizz #mathematiques #enigme #publiostudio"
+}
