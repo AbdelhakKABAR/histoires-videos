@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre D",
+ "subject": "Lettre D",
+ "banner": "Quiz lettre D",
+ "mode": "lettre",
+ "letter": "D",
+ "icon": "🧠",
+ "symbols": ["D","A","B","E","?","!","★","✦","D","Z","M","?","●","◆","D","✧"],
+ "description": "🔤 Quiz lettre D : toutes les réponses commencent par D ! De la douzaine à Dubaï… La dernière piège 8 personnes sur 10. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Combien y a-t-il d'œufs dans une douzaine ?", "qd": "Nombre d'œufs dans une douzaine ?", "answer": "Douze", "say": "Douze !", "level": 0},
+  {"q": "On en a cinq à chaque main : que sont-ils ?", "qd": "On en a cinq à chaque main ?", "answer": "Doigts", "say": "Les doigts !", "level": 0},
+  {"q": "Comment appelle-t-on aussi le médecin ?", "qd": "Autre nom du médecin ?", "answer": "Docteur", "say": "Le docteur !", "level": 0},
+  {"q": "Dans quelle ville se trouve Burj Khalifa, la plus haute tour du monde ?", "qd": "Ville de Burj Khalifa ?", "answer": "Dubaï", "say": "Dubaï !", "level": 1},
+  {"q": "Quelle station normande accueille un festival du cinéma américain ?", "qd": "Station normande du festival du cinéma américain ?", "answer": "Deauville", "say": "Deauville !", "level": 1},
+  {"q": "Quel département porte le nom d'une rivière et abrite la grotte de Lascaux ?", "qd": "Département de la grotte de Lascaux ?", "answer": "Dordogne", "say": "La Dordogne !", "level": 1},
+  {"q": "Quel philosophe français a dit : je pense, donc je suis ?", "qd": "« Je pense, donc je suis » ?", "answer": "Descartes", "say": "Descartes !", "level": 2},
+  {"q": "Quel peintre impressionniste est célèbre pour ses danseuses de ballet ?", "qd": "Peintre impressionniste des danseuses ?", "answer": "Degas", "say": "Edgar Degas !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre D !",
+ "intro_speed": 0.9,
+ "accroche": "8 sur 10 ratent la dernière",
+ "accroche_dite": "Huit personnes sur dix ratent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE D"
+}

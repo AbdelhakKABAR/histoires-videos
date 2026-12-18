@@ -1239,6 +1239,21 @@
     "Haïti",
     "Hamlet"
    ]
+  },
+  {
+   "lettre": "D",
+   "date": "2026-12-18",
+   "fichier": "episode-lettre-d-2026-12-18-12.json",
+   "reponses": [
+    "Douze",
+    "Doigts",
+    "Docteur",
+    "Dubaï",
+    "Deauville",
+    "Dordogne",
+    "Descartes",
+    "Degas"
+   ]
   }
  ]
 }
