@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 114",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "3",
+  "6",
+  "15",
+  "42"
+ ],
+ "options": [
+  "84",
+  "69",
+  "126",
+  "123"
+ ],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Tu dis 126 ? Perdu !",
+ "accroche_pill": "SUITE LOGIQUE N° 114",
+ "accroche_dite": "Suite numéro cent quatorze : si tu dis cent vingt-six, c'est perdu !",
+ "question_dite": "Deux, trois, six, quinze, quarante-deux… Et ensuite ?",
+ "explication": "L'écart est multiplié par 3 : +1, +3, +9, +27, puis +81 → 42 + 81 = 123.",
+ "explication_dite": "Cent vingt-trois ! L'écart triple : un, trois, neuf, vingt-sept, puis quatre-vingt-un.",
+ "fin": "Trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent quinze !",
+ "fin_ecrite": "Abonne-toi pour la n° 115 !",
+ "description": "🔢 Suite logique n° 114 : 2, 3, 6, 15, 42… quel nombre ensuite ? Le piège est juste à côté de la bonne réponse. Et toi ? 👇 #suitelogique #testculturegenerale #mathematiques #enigme #publiostudio"
+}
