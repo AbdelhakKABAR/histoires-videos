@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 113",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "4",
+  "2",
+  "6",
+  "4",
+  "12",
+  "10"
+ ],
+ "options": [
+  "20",
+  "14",
+  "30",
+  "8"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Tu dis 20 ? Perdu !",
+ "accroche_pill": "SUITE LOGIQUE N° 113",
+ "accroche_dite": "Suite logique numéro cent treize : si tu dis vingt, c'est perdu !",
+ "question_dite": "Quatre, deux, six, quatre, douze, dix… Et ensuite ?",
+ "explication": "On retire 2, puis on multiplie par 3, et on recommence : 10 × 3 = 30.",
+ "explication_dite": "Trente ! On retire deux, puis on multiplie par trois, et on recommence : dix fois trois, trente.",
+ "fin": "Tu avais trouvé trente ? Dis-le en commentaire, et abonne-toi : la suite numéro cent quatorze arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 114 !",
+ "description": "🔢 Suite logique n° 113 : 4, 2, 6, 4, 12, 10… quel nombre ensuite ? Beaucoup répondent 20, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #mathematiques #enigme #publiostudio"
+}
