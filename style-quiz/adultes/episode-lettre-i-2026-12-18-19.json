@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre I",
+ "subject": "Lettre I",
+ "banner": "Quiz lettre I",
+ "mode": "lettre",
+ "letter": "I",
+ "icon": "🧠",
+ "symbols": ["I","A","B","E","?","!","★","✦","I","Z","M","?","●","◆","I","✧"],
+ "description": "🔤 Quiz lettre I : toutes les réponses commencent par I ! De l'iris à Ikea… La dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quelle partie colorée de l'œil entoure la pupille ?", "qd": "Partie colorée de l'œil ?", "answer": "Iris", "say": "L'iris !", "level": 0},
+  {"q": "Quel réseau social sert surtout à partager des photos et des stories ?", "qd": "Réseau social des photos et stories ?", "answer": "Instagram", "say": "Instagram !", "level": 0},
+  {"q": "Quel long organe prend le relais de l'estomac pour digérer ?", "qd": "Organe qui digère après l'estomac ?", "answer": "Intestin", "say": "L'intestin !", "level": 0},
+  {"q": "Quelle enseigne suédoise vend des meubles en kit ?", "qd": "Enseigne suédoise de meubles en kit ?", "answer": "Ikea", "say": "Ikea !", "level": 1},
+  {"q": "Quel archéologue de cinéma porte un chapeau et un fouet ?", "qd": "Archéologue au chapeau et au fouet ?", "answer": "Indiana Jones", "say": "Indiana Jones !", "level": 1},
+  {"q": "Comment s'appelle le peuple du Grand Nord qui construisait des igloos ?", "qd": "Peuple du Grand Nord, bâtisseur d'igloos ?", "answer": "Inuits", "say": "Les Inuits !", "level": 1},
+  {"q": "Comment appelle-t-on une bande de terre étroite entre deux mers, comme à Panama ?", "qd": "Bande de terre étroite entre deux mers ?", "answer": "Isthme", "say": "Un isthme !", "level": 2},
+  {"q": "Quel oiseau au long bec courbé était sacré dans l'Égypte antique ?", "qd": "Oiseau sacré de l'Égypte antique ?", "answer": "Ibis", "say": "L'ibis !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre I !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège presque tout le monde",
+ "accroche_dite": "La dernière question piège presque tout le monde !",
+ "accroche_pill": "QUIZ LETTRE I"
+}
