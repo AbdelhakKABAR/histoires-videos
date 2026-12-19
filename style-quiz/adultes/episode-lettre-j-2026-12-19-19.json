@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre J",
+ "subject": "Lettre J",
+ "banner": "Quiz lettre J",
+ "mode": "lettre",
+ "letter": "J",
+ "icon": "🧠",
+ "symbols": ["J","A","B","C","?","!","★","✦","J","Z","M","?","●","◆","J","✧"],
+ "description": "🔤 Quiz lettre J : toutes les réponses commencent par J ! De la jambe à la joue… La dernière piège 8 personnes sur 10. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quelle partie du corps relie la hanche au pied ?", "qd": "Partie du corps entre la hanche et le pied ?", "answer": "Jambe", "say": "La jambe !", "level": 0},
+  {"q": "Quel papier imprimé chaque jour donne les nouvelles ?", "qd": "Papier imprimé chaque jour avec les nouvelles ?", "answer": "Journal", "say": "Le journal !", "level": 0},
+  {"q": "Où plante-t-on des fleurs et des légumes, derrière la maison ?", "qd": "Où plante-t-on fleurs et légumes chez soi ?", "answer": "Jardin", "say": "Le jardin !", "level": 0},
+  {"q": "Sur quelle partie du visage fait-on la bise ?", "qd": "Partie du visage où l'on fait la bise ?", "answer": "Joue", "say": "La joue !", "level": 1},
+  {"q": "Pendant quel mois commence l'été ?", "qd": "Mois où commence l'été ?", "answer": "Juin", "say": "Juin !", "level": 1},
+  {"q": "Quel instrument à deux tubes permet de voir très loin ?", "qd": "Instrument à deux tubes pour voir de loin ?", "answer": "Jumelles", "say": "Les jumelles !", "level": 1},
+  {"q": "Quel ministre a rendu l'école gratuite, laïque et obligatoire dans les années 1880 ?", "qd": "Ministre de l'école gratuite, laïque et obligatoire ?", "answer": "Jules Ferry", "say": "Jules Ferry !", "level": 2},
+  {"q": "Quelle est la ville la plus peuplée d'Afrique du Sud ?", "qd": "Ville la plus peuplée d'Afrique du Sud ?", "answer": "Johannesburg", "say": "Johannesburg !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre J !",
+ "intro_speed": 0.9,
+ "accroche": "8 sur 10 ratent la dernière",
+ "accroche_dite": "Huit personnes sur dix ratent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE J"
+}
