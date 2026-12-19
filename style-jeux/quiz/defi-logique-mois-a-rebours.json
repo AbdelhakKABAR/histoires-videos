@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 118",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "D",
+  "N",
+  "O",
+  "S",
+  "A"
+ ],
+ "options": [
+  "M",
+  "J",
+  "A",
+  "O"
+ ],
+ "ok": 1,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Beaucoup répondent M. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 118",
+ "accroche_dite": "Suite numéro cent dix-huit : beaucoup répondent M. Et toi ?",
+ "question_dite": "D, N, O, S, A… Quelle lettre vient ensuite ?",
+ "explication": "Les mois à rebours : décembre, novembre, octobre, septembre, août… puis juillet → J.",
+ "explication_dite": "J ! Ce sont les mois à l'envers : décembre, novembre, octobre, septembre, août… puis juillet.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent dix-neuf !",
+ "fin_ecrite": "Abonne-toi pour la n° 119 !",
+ "description": "🔢 Suite logique n° 118 : D, N, O, S, A… quelle lettre ensuite ? Beaucoup répondent M. Et toi ? 👇 #suitelogique #culturegenerale #calendrier #enigme #publiostudio"
+}
