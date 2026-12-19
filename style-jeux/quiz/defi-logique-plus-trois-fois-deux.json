@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 117",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "4", "8", "11", "22", "25"],
+ "options": ["28", "47", "50", "44"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 28. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 117",
+ "accroche_dite": "Suite numéro cent dix-sept : beaucoup répondent vingt-huit. Et toi ?",
+ "question_dite": "Un, quatre, huit, onze, vingt-deux, vingt-cinq… Quel nombre vient ensuite ?",
+ "explication": "On alterne +3 puis ×2 : 1+3=4, 4×2=8, 8+3=11, 11×2=22, 22+3=25, 25×2=50.",
+ "explication_dite": "Cinquante ! On ajoute trois, puis on multiplie par deux, chacun son tour : vingt-cinq fois deux, cinquante.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent dix-huit arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 118 !",
+ "description": "🔢 Suite logique n° 117 : 1, 4, 8, 11, 22, 25… quel nombre ensuite ? Beaucoup répondent 28. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
