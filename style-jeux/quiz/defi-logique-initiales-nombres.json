@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 116",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "U",
+  "D",
+  "T",
+  "Q",
+  "C",
+  "S"
+ ],
+ "options": [
+  "H",
+  "S",
+  "N",
+  "R"
+ ],
+ "ok": 1,
+ "consigne": "Quelle lettre vient ensuite ?",
+ "accroche": "Beaucoup répondent H. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 116",
+ "accroche_dite": "Suite numéro cent seize : beaucoup répondent H. Et toi ?",
+ "question_dite": "U, D, T, Q, C, S… Quelle lettre vient ensuite ?",
+ "explication": "Initiales des nombres : Un, Deux, Trois, Quatre, Cinq, Six… puis Sept → S.",
+ "explication_dite": "S ! Ce sont les initiales des nombres : un, deux, trois, quatre, cinq, six… et sept.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent dix-sept arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 117 !",
+ "description": "🔢 Suite logique n° 116 : U, D, T, Q, C, S… quelle lettre ensuite ? Beaucoup répondent H. Et toi ? 👇 #suitelogique #culturegenerale #languefrancaise #enigme #publiostudio"
+}
