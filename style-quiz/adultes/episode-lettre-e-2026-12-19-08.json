@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre E",
+ "subject": "Lettre E",
+ "banner": "Quiz lettre E",
+ "mode": "lettre",
+ "letter": "E",
+ "icon": "🧠",
+ "symbols": ["E","A","B","É","?","!","★","✦","E","Z","M","?","●","◆","E","✧"],
+ "description": "🔤 Quiz lettre E : toutes les réponses commencent par E ! De l'écharpe aux États-Unis… La dernière piège 9 personnes sur 10. Ton score ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel long vêtement enroule-t-on autour du cou quand il fait froid ?", "qd": "Vêtement enroulé autour du cou en hiver ?", "answer": "Écharpe", "say": "L'écharpe !", "level": 0},
+  {"q": "Par quoi monte-t-on, marche après marche, d'un étage à l'autre ?", "qd": "Marches pour monter d'un étage à l'autre ?", "answer": "Escalier", "say": "L'escalier !", "level": 0},
+  {"q": "Quel bonhomme de paille fait peur aux oiseaux dans les champs ?", "qd": "Bonhomme de paille qui effraie les oiseaux ?", "answer": "Épouvantail", "say": "L'épouvantail !", "level": 0},
+  {"q": "Quel grand pays a pour capitale Washington ?", "qd": "Pays dont la capitale est Washington ?", "answer": "États-Unis", "say": "Les États-Unis !", "level": 1},
+  {"q": "Quelle monnaie utilise-t-on en France depuis 2002 ?", "qd": "Monnaie de la France depuis 2002 ?", "answer": "Euro", "say": "L'euro !", "level": 1},
+  {"q": "Comment appelle-t-on le moment où la Lune cache le Soleil ?", "qd": "Quand la Lune cache le Soleil ?", "answer": "Éclipse", "say": "Une éclipse !", "level": 1},
+  {"q": "Sur quelle île de Méditerranée Napoléon a-t-il été exilé en 1814 ?", "qd": "Île du 1er exil de Napoléon, en 1814 ?", "answer": "Elbe", "say": "L'île d'Elbe !", "level": 2},
+  {"q": "Quelle célèbre école anglaise, près de Windsor, a accueilli les princes William et Harry ?", "qd": "École anglaise des princes William et Harry ?", "answer": "Eton", "say": "Eton !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre E !",
+ "intro_speed": 0.9,
+ "accroche": "9 sur 10 ratent la dernière",
+ "accroche_dite": "Neuf personnes sur dix ratent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE E"
+}

@@ -1269,6 +1269,21 @@
     "Isthme",
     "Ibis"
    ]
+  },
+  {
+   "lettre": "E",
+   "date": "2026-12-19",
+   "fichier": "episode-lettre-e-2026-12-19-08.json",
+   "reponses": [
+    "Écharpe",
+    "Escalier",
+    "Épouvantail",
+    "États-Unis",
+    "Euro",
+    "Éclipse",
+    "Elbe",
+    "Eton"
+   ]
   }
  ]
 }
