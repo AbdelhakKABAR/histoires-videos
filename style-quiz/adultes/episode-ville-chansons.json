@@ -1,0 +1,26 @@
+{
+ "title": "La ville de chaque chanson célèbre",
+ "subject": "Chansons",
+ "banner": "Quiz France : la ville de chaque chanson",
+ "icon": "🎤",
+ "symbols": ["🎤","🇫🇷","🎶","🎵","🎼","🏙","🌉","☔","⭐","🎙","📻","🗼","✨","🎸","💿","🏛"],
+ "description": "🎤 Quiz France : la ville de chaque chanson ? Avignon, Nantes… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #testculturegenerale #chanson #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France ! Sur le pont de quelle ville l'on y danse, tous en rond ?", "qd": "« Sur le pont d'… »", "a": [["","Avignon"],["","Paris"],["","Lyon"],["","Arles"]], "ok": 0, "say": "Avignon ! Sur le pont d'Avignon !", "level": 0},
+  {"q": "Quelle ville rose Claude Nougaro a-t-il chantée ?", "qd": "La ville de Claude Nougaro ?", "a": [["","Bordeaux"],["","Marseille"],["","Toulouse"],["","Nice"]], "ok": 2, "say": "Toulouse ! Ô Toulouse !", "level": 0},
+  {"q": "Dans quelle ville se trouvent les Champs-Élysées de Joe Dassin ?", "qd": "Les Champs-Élysées de Joe Dassin ?", "a": [["","Lyon"],["","Lille"],["","Nice"],["","Paris"]], "ok": 3, "say": "Paris, bien sûr !", "level": 0},
+  {"q": "Dans la chanson de Barbara, il pleut sur quelle ville ?", "qd": "Barbara : « Il pleut sur… »", "a": [["","Brest"],["","Nantes"],["","Rennes"],["","Rouen"]], "ok": 1, "say": "Nantes ! Il pleut sur Nantes.", "level": 1},
+  {"q": "Jacques Brel chante : t'as voulu voir… quelle ville ?", "qd": "Brel : « T'as voulu voir… »", "a": [["","Vierzon"],["","Valence"],["","Vesoul"],["","Vannes"]], "ok": 2, "say": "Vesoul ! Et on a vu Vesoul.", "level": 1},
+  {"q": "Dans « Barbara » de Prévert, il pleuvait sans cesse sur quelle ville ?", "qd": "Prévert : « il pleuvait sur… »", "a": [["","Brest"],["","Le Havre"],["","Cherbourg"],["","Lorient"]], "ok": 0, "say": "Brest ! Rappelle-toi Barbara.", "level": 1},
+  {"q": "La berceuse « Le P'tit Quinquin » est l'hymne de quelle ville ?", "qd": "« Le P'tit Quinquin » ?", "a": [["","Reims"],["","Amiens"],["","Calais"],["","Lille"]], "ok": 3, "say": "Lille ! C'est son hymne non officiel.", "level": 2},
+  {"q": "Et la plus dure : dans quelle ville La Marseillaise a-t-elle été composée ?", "qd": "La Marseillaise composée à… ?", "a": [["","Marseille"],["","Strasbourg"],["","Paris"],["","Lyon"]], "ok": 1, "say": "Strasbourg ! Par Rouget de Lisle, en 1792.", "level": 3}
+ ],
+ "bonus": {"q": "Selon Apollinaire, quel fleuve coule sous le pont Mirabeau ?", "qd": "Quel fleuve sous le pont Mirabeau ?"},
+ "accroche": "90 % se trompent à la dernière",
+ "accroche_dite": "Quatre-vingt-dix pour cent des gens se trompent à la dernière !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
