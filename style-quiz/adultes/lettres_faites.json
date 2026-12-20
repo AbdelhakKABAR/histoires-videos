@@ -1299,6 +1299,21 @@
     "Jules Ferry",
     "Johannesburg"
    ]
+  },
+  {
+   "lettre": "F",
+   "date": "2026-12-20",
+   "fichier": "episode-lettre-f-2026-12-20-15.json",
+   "reponses": [
+    "Fenêtre",
+    "Facteur",
+    "Fantôme",
+    "Février",
+    "Fraternité",
+    "Fjord",
+    "Fahrenheit",
+    "Fibonacci"
+   ]
   }
  ]
 }

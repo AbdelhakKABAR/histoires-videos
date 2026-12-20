@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre F",
+ "subject": "Lettre F",
+ "banner": "Quiz lettre F",
+ "mode": "lettre",
+ "letter": "F",
+ "icon": "🧠",
+ "symbols": ["F","B","C","D","?","!","★","✦","F","Z","M","?","●","◆","F","✧"],
+ "description": "🔤 Quiz lettre F : toutes les réponses commencent par F ! De la fenêtre à février… Seuls 3 sur 10 trouvent la dernière. Ton score ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Par quelle ouverture vitrée dans un mur la lumière entre-t-elle dans la maison ?", "qd": "Ouverture vitrée dans un mur ?", "answer": "Fenêtre", "say": "La fenêtre !", "level": 0},
+  {"q": "Qui distribue le courrier dans les boîtes aux lettres ?", "qd": "Il distribue le courrier ?", "answer": "Facteur", "say": "Le facteur !", "level": 0},
+  {"q": "Quel esprit, caché sous un drap blanc, hante les vieux châteaux ?", "qd": "Esprit en drap blanc qui hante les châteaux ?", "answer": "Fantôme", "say": "Le fantôme !", "level": 0},
+  {"q": "Quel est le mois le plus court de l'année ?", "qd": "Mois le plus court de l'année ?", "answer": "Février", "say": "Février !", "level": 1},
+  {"q": "Quel mot complète la devise de la France : Liberté, Égalité… ?", "qd": "Liberté, Égalité… ?", "answer": "Fraternité", "say": "Fraternité !", "level": 1},
+  {"q": "Comment appelle-t-on un long bras de mer entre de hautes falaises, typique de la Norvège ?", "qd": "Bras de mer entre falaises, en Norvège ?", "answer": "Fjord", "say": "Le fjord !", "level": 1},
+  {"q": "Quelle échelle de température utilise-t-on aux États-Unis à la place des degrés Celsius ?", "qd": "Échelle de température des États-Unis ?", "answer": "Fahrenheit", "say": "Fahrenheit !", "level": 2},
+  {"q": "Quel mathématicien italien a donné son nom à la suite un, un, deux, trois, cinq, huit ?", "qd": "Mathématicien de la suite 1, 1, 2, 3, 5, 8 ?", "answer": "Fibonacci", "say": "Fibonacci !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre F !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls 3 sur 10 trouvent la dernière",
+ "accroche_dite": "Seulement trois personnes sur dix trouvent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE F"
+}
