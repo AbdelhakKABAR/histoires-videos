@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 120",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "6",
+  "12",
+  "16",
+  "32",
+  "36"
+ ],
+ "options": [
+  "40",
+  "68",
+  "64",
+  "72"
+ ],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 40. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 120",
+ "accroche_dite": "Suite numéro cent vingt : beaucoup répondent quarante. Et toi ?",
+ "question_dite": "Deux, six, douze, seize, trente-deux, trente-six… Quel nombre vient ensuite ?",
+ "explication": "Alternance +4 puis ×2 : 2, 6, 12, 16, 32, 36 → 36 × 2 = 72.",
+ "explication_dite": "Soixante-douze ! On ajoute quatre, puis on double : trente-six fois deux, soixante-douze.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite numéro cent vingt et un !",
+ "fin_ecrite": "Abonne-toi pour la n° 121 !",
+ "description": "🔢 Suite logique n° 120 : 2, 6, 12, 16, 32, 36… quel nombre ensuite ? Beaucoup répondent 40, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
