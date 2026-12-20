@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 119",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "6", "3", "8", "5", "10"],
+ "options": ["9", "12", "7", "15"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 12. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 119",
+ "accroche_dite": "Suite numéro cent dix-neuf : beaucoup répondent douze. Et toi ?",
+ "question_dite": "Un, six, trois, huit, cinq, dix… Quel nombre vient ensuite ?",
+ "explication": "Alternance +5 puis −3 : 1, 6, 3, 8, 5, 10 → 10 − 3 = 7.",
+ "explication_dite": "Sept ! On ajoute cinq, puis on retire trois, à chaque fois : dix moins trois, ça fait sept.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent vingt arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 120 !",
+ "description": "🔢 Suite logique n° 119 : 1, 6, 3, 8, 5, 10… quel nombre ensuite ? Beaucoup répondent 12, le piège ! Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
