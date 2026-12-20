@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre G",
+ "subject": "Lettre G",
+ "banner": "Quiz lettre G",
+ "mode": "lettre",
+ "letter": "G",
+ "icon": "🧠",
+ "symbols": ["G","B","C","D","?","!","★","✦","G","Z","M","?","●","◆","G","✧"],
+ "description": "🔤 Quiz lettre G : toutes les réponses commencent par G ! De la gare aux Gaulois… La dernière piège 7 personnes sur 10. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Dans quel bâtiment va-t-on pour prendre le train ?", "qd": "On y prend le train ?", "answer": "Gare", "say": "La gare !", "level": 0},
+  {"q": "Quel petit cube d'eau gelée met-on dans sa boisson pour la rafraîchir ?", "qd": "Petit cube d'eau gelée dans un verre ?", "answer": "Glaçon", "say": "Le glaçon !", "level": 0},
+  {"q": "Comment appelle-t-on la mère de ton père ou de ta mère ?", "qd": "La mère de ton père ou de ta mère ?", "answer": "Grand-mère", "say": "La grand-mère !", "level": 0},
+  {"q": "Comment appelle-t-on les habitants de l'ancienne Gaule, comme Astérix et Obélix ?", "qd": "Peuple d'Astérix et Obélix ?", "answer": "Gaulois", "say": "Les Gaulois !", "level": 1},
+  {"q": "Quel objet, posé sur les toits, tourne pour indiquer la direction du vent ?", "qd": "Sur les toits, indique le vent ?", "answer": "Girouette", "say": "La girouette !", "level": 1},
+  {"q": "Quelle soupe de tomates, venue d'Espagne, se mange froide ?", "qd": "Soupe froide de tomates espagnole ?", "answer": "Gaspacho", "say": "Le gaspacho !", "level": 1},
+  {"q": "Quel grand désert d'Asie s'étend entre la Chine et la Mongolie ?", "qd": "Désert entre la Chine et la Mongolie ?", "answer": "Gobi", "say": "Le désert de Gobi !", "level": 2},
+  {"q": "Dans quel archipel du Pacifique Charles Darwin a-t-il observé des tortues géantes ?", "qd": "Archipel des tortues géantes de Darwin ?", "answer": "Galápagos", "say": "Les Galápagos !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre G !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 7 sur 10",
+ "accroche_dite": "La dernière question piège sept personnes sur dix !",
+ "accroche_pill": "QUIZ LETTRE G"
+}

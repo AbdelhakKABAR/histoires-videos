@@ -1314,6 +1314,21 @@
     "Fahrenheit",
     "Fibonacci"
    ]
+  },
+  {
+   "lettre": "G",
+   "date": "2026-12-20",
+   "fichier": "episode-lettre-g-2026-12-20-19.json",
+   "reponses": [
+    "Gare",
+    "Glaçon",
+    "Grand-mère",
+    "Gaulois",
+    "Girouette",
+    "Gaspacho",
+    "Gobi",
+    "Galápagos"
+   ]
   }
  ]
 }
