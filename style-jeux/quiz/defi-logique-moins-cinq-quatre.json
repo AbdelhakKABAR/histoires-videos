@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 121",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "50",
+  "45",
+  "41",
+  "38",
+  "36"
+ ],
+ "options": [
+  "34",
+  "35",
+  "31",
+  "33"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 34. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 121",
+ "accroche_dite": "Suite numéro cent vingt et un : beaucoup répondent trente-quatre. Et toi ?",
+ "question_dite": "Cinquante, quarante-cinq, quarante et un, trente-huit, trente-six… Quel nombre vient ensuite ?",
+ "explication": "On retire 5, 4, 3, 2, puis 1 : 36 − 1 = 35.",
+ "explication_dite": "Trente-cinq ! On retire cinq, quatre, trois, deux, puis un.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite numéro cent vingt-deux !",
+ "fin_ecrite": "Abonne-toi pour la n° 122 !",
+ "description": "🔢 Suite logique n° 121 : 50, 45, 41, 38, 36… quel nombre ensuite ? Beaucoup répondent 34, le piège ! Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}

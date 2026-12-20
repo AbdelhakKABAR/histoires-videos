@@ -165,6 +165,7 @@
   "1, 4, 8, 11, 22, 25 → 50 (alternance +3 puis ×2) — n° 117",
   "D, N, O, S, A → J (initiales des mois à rebours : décembre… août, juillet) — n° 118",
   "1, 6, 3, 8, 5, 10 → 7 (alternance +5 puis −3) — n° 119",
-  "2, 6, 12, 16, 32, 36 → 72 (alternance +4 puis ×2) — n° 120"
+  "2, 6, 12, 16, 32, 36 → 72 (alternance +4 puis ×2) — n° 120",
+  "50, 45, 41, 38, 36 → 35 (on retire 5, 4, 3, 2, 1) — n° 121"
  ]
 }
