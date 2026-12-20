@@ -1,0 +1,243 @@
+{
+ "title": "Le massif de chaque col du Tour",
+ "subject": "Cyclisme",
+ "banner": "Quiz : les cols du Tour",
+ "icon": "🚴",
+ "symbols": [
+  "🚴",
+  "⛰",
+  "🏔",
+  "🇫🇷",
+  "🟡",
+  "🚵",
+  "🏁",
+  "⭐",
+  "🗻",
+  "🧗",
+  "🌄",
+  "🏆",
+  "🚲",
+  "✨",
+  "🗺",
+  "🥇"
+ ],
+ "description": "🚴 Quiz France : dans quel massif est chaque col du Tour de France ? Tourmalet, Galibier… Lequel t'a piégé ? 👇 #quiz #testculturegenerale #tourdefrance #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {
+   "q": "Quiz cols du Tour de France ! Le col du Tourmalet est dans quel massif ?",
+   "qd": "Le col du Tourmalet ?",
+   "a": [
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Pyrénées"
+    ],
+    [
+     "",
+     "Vosges"
+    ],
+    [
+     "",
+     "Jura"
+    ]
+   ],
+   "ok": 1,
+   "say": "Les Pyrénées !",
+   "level": 0
+  },
+  {
+   "q": "La célèbre montée de l'Alpe d'Huez est dans quel massif ?",
+   "qd": "L'Alpe d'Huez ?",
+   "a": [
+    [
+     "",
+     "Pyrénées"
+    ],
+    [
+     "",
+     "Massif central"
+    ],
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Vosges"
+    ]
+   ],
+   "ok": 2,
+   "say": "Les Alpes, en Isère !",
+   "level": 0
+  },
+  {
+   "q": "Le puy de Dôme, le volcan d'Auvergne, est dans quel massif ?",
+   "qd": "Le puy de Dôme ?",
+   "a": [
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Jura"
+    ],
+    [
+     "",
+     "Vosges"
+    ],
+    [
+     "",
+     "Massif central"
+    ]
+   ],
+   "ok": 3,
+   "say": "Le Massif central !",
+   "level": 0
+  },
+  {
+   "q": "Le col du Galibier est dans quel massif ?",
+   "qd": "Le col du Galibier ?",
+   "a": [
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Pyrénées"
+    ],
+    [
+     "",
+     "Jura"
+    ],
+    [
+     "",
+     "Massif central"
+    ]
+   ],
+   "ok": 0,
+   "say": "Les Alpes, en Savoie !",
+   "level": 1
+  },
+  {
+   "q": "Le Ballon d'Alsace est dans quel massif ?",
+   "qd": "Le Ballon d'Alsace ?",
+   "a": [
+    [
+     "",
+     "Jura"
+    ],
+    [
+     "",
+     "Vosges"
+    ],
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Massif central"
+    ]
+   ],
+   "ok": 1,
+   "say": "Les Vosges !",
+   "level": 1
+  },
+  {
+   "q": "Le col d'Aubisque est dans quel massif ?",
+   "qd": "Le col d'Aubisque ?",
+   "a": [
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Vosges"
+    ],
+    [
+     "",
+     "Pyrénées"
+    ],
+    [
+     "",
+     "Jura"
+    ]
+   ],
+   "ok": 2,
+   "say": "Les Pyrénées !",
+   "level": 1
+  },
+  {
+   "q": "La Planche des Belles Filles, arrivée mythique du Tour, est dans quel massif ?",
+   "qd": "La Planche des Belles Filles ?",
+   "a": [
+    [
+     "",
+     "Jura"
+    ],
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Massif central"
+    ],
+    [
+     "",
+     "Vosges"
+    ]
+   ],
+   "ok": 3,
+   "say": "Les Vosges, en Haute-Saône !",
+   "level": 2
+  },
+  {
+   "q": "Le Grand Colombier, souvent gravi par le Tour, est dans quel massif ?",
+   "qd": "Le Grand Colombier ?",
+   "a": [
+    [
+     "",
+     "Jura"
+    ],
+    [
+     "",
+     "Alpes"
+    ],
+    [
+     "",
+     "Vosges"
+    ],
+    [
+     "",
+     "Massif central"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le Jura, dans l'Ain !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Le col de la Faucille, près de Genève, est dans quel massif ?",
+  "qd": "Dans quel massif est le col de la Faucille ?"
+ },
+ "accroche": "Seuls les vrais fans trouvent tout",
+ "accroche_dite": "Seuls les vrais fans du Tour de France trouvent tout !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
