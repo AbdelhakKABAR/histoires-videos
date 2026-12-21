@@ -4,7 +4,7 @@
  "banner": "Quiz : les héros d'Astérix",
  "icon": "🛡",
  "symbols": ["🛡","⚔️","🐗","🌿","🪨","🏺","🍗","🐟","🔨","🎻","🌳","🏛","⭐","🪶","🥘","✨"],
- "description": "🛡 Quiz France : le rôle de chaque personnage d'Astérix ! Panoramix, Assurancetourix… Ton score sur 8 ? Et la question bonus ? 👇 #quiz #culturegenerale #bd #france #publiostudio",
+ "description": "🛡 Quiz France : le rôle de chaque personnage d'Astérix ! Panoramix, Assurancetourix… Ton score ? Et la question bonus ? 👇 #quiz #culturegenerale #bd #france #publiostudio",
  "wait": 5,
  "skip_first_level": true,
  "levels": ["facile","normal","difficile","impossible"],
