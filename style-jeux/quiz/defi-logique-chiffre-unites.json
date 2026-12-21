@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 122",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "12",
+  "14",
+  "18",
+  "26",
+  "32",
+  "34"
+ ],
+ "options": [
+  "36",
+  "42",
+  "38",
+  "40"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 36. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 122",
+ "accroche_dite": "Suite numéro cent vingt-deux : beaucoup répondent trente-six. Et toi ?",
+ "question_dite": "Douze, quatorze, dix-huit, vingt-six, trente-deux, trente-quatre… Quel nombre vient ensuite ?",
+ "explication": "On ajoute le chiffre des unités : 34 + 4 = 38.",
+ "explication_dite": "Trente-huit ! On ajoute à chaque fois le chiffre des unités : trente-quatre plus quatre, trente-huit.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite numéro cent vingt-trois !",
+ "fin_ecrite": "Abonne-toi pour la n° 123 !",
+ "description": "🔢 Suite logique n° 122 : 12, 14, 18, 26, 32, 34… quel nombre ensuite ? Beaucoup répondent 36, le piège ! Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
