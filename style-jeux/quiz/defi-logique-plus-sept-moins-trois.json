@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 124",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "3",
+  "10",
+  "7",
+  "14",
+  "11",
+  "18"
+ ],
+ "options": [
+  "21",
+  "15",
+  "25",
+  "14"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 25. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 124",
+ "accroche_dite": "Suite numéro cent vingt-quatre : le piège, c'est vingt-cinq. Et toi ?",
+ "question_dite": "Trois, dix, sept, quatorze, onze, dix-huit… Quel nombre vient ensuite ?",
+ "explication": "On alterne +7 puis −3 : 18 − 3 = 15.",
+ "explication_dite": "Quinze ! On alterne : plus sept, puis moins trois.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent vingt-cinq arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 125 !",
+ "description": "🔢 Suite logique n° 124 : 3, 10, 7, 14, 11, 18… quel nombre ensuite ? Le piège, c'est 25 ! Tu as trouvé ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
