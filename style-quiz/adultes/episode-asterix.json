@@ -1,0 +1,26 @@
+{
+ "title": "Le rôle de chaque personnage d'Astérix",
+ "subject": "Bande dessinée",
+ "banner": "Quiz : les héros d'Astérix",
+ "icon": "🛡",
+ "symbols": ["🛡","⚔️","🐗","🌿","🪨","🏺","🍗","🐟","🔨","🎻","🌳","🏛","⭐","🪶","🥘","✨"],
+ "description": "🛡 Quiz France : le rôle de chaque personnage d'Astérix ! Panoramix, Assurancetourix… Ton score sur 8 ? Et la question bonus ? 👇 #quiz #culturegenerale #bd #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi, un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz Astérix ! Panoramix, celui qui prépare la potion magique, est le … du village ?", "qd": "Panoramix est le … du village ?", "a": [["","Forgeron"],["","Druide"],["","Barde"],["","Chef"]], "ok": 1, "say": "Le druide !", "level": 0},
+  {"q": "Quel est le métier d'Obélix, le meilleur ami d'Astérix ?", "qd": "Le métier d'Obélix ?", "a": [["","Livreur de menhirs"],["","Poissonnier"],["","Bûcheron"],["","Pêcheur"]], "ok": 0, "say": "Livreur de menhirs !", "level": 0},
+  {"q": "Abraracourcix, porté sur son bouclier, est le … du village ?", "qd": "Abraracourcix est le … ?", "a": [["","Doyen"],["","Druide"],["","Forgeron"],["","Chef"]], "ok": 3, "say": "Le chef du village !", "level": 0},
+  {"q": "Assurancetourix, qu'on attache à un arbre pendant le banquet, est le … du village ?", "qd": "Assurancetourix est le … ?", "a": [["","Poissonnier"],["","Chef"],["","Barde"],["","Druide"]], "ok": 2, "say": "Le barde !", "level": 1},
+  {"q": "Quel est le métier de Cétautomatix ?", "qd": "Le métier de Cétautomatix ?", "a": [["","Boulanger"],["","Forgeron"],["","Poissonnier"],["","Charpentier"]], "ok": 1, "say": "Forgeron !", "level": 1},
+  {"q": "Quel est le métier d'Ordralfabétix, accusé de vendre du poisson pas frais ?", "qd": "Le métier d'Ordralfabétix ?", "a": [["","Forgeron"],["","Boucher"],["","Pêcheur"],["","Poissonnier"]], "ok": 3, "say": "Poissonnier !", "level": 1},
+  {"q": "Dans Astérix et Cléopâtre, quel est le métier de Numérobis ?", "qd": "Le métier de Numérobis ?", "a": [["","Architecte"],["","Scribe"],["","Pharaon"],["","Marchand"]], "ok": 0, "say": "Architecte !", "level": 2},
+  {"q": "Et Agecanonix, quel est son rôle dans le village ?", "qd": "Agecanonix est le … du village ?", "a": [["","Barde"],["","Forgeron"],["","Doyen"],["","Druide"]], "ok": 2, "say": "Le doyen, le plus vieux du village !", "level": 3}
+ ],
+ "bonus": {"q": "Comment s'appelle le petit chien d'Obélix ?", "qd": "Le nom du petit chien d'Obélix ?"},
+ "accroche": "La dernière piège 8 fans sur 10",
+ "accroche_dite": "La dernière question piège huit fans sur dix !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
