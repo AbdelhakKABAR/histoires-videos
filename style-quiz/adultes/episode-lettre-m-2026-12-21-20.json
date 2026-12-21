@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre M",
+ "subject": "Lettre M",
+ "banner": "Quiz lettre M",
+ "mode": "lettre",
+ "letter": "M",
+ "icon": "🧠",
+ "symbols": ["M", "A", "B", "C", "?", "!", "★", "✦", "M", "Z", "P", "?", "●", "◆", "M", "✧"],
+ "description": "🔤 Quiz lettre M : toutes les réponses commencent par M ! Du mercredi à Mario… 3 personnes sur 4 ratent la dernière. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre M !",
+ "intro_speed": 0.9,
+ "accroche": "3 sur 4 ratent la dernière",
+ "accroche_dite": "Trois personnes sur quatre ratent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE M",
+ "questions": [
+  {"q": "Quel jour de la semaine vient juste après mardi ?", "qd": "Le jour qui suit mardi ?", "answer": "Mercredi", "say": "Mercredi !", "level": 0},
+  {"q": "Quel outil sert à enfoncer un clou ?", "qd": "Outil pour enfoncer un clou ?", "answer": "Marteau", "say": "Le marteau !", "level": 0},
+  {"q": "Quel cousin poilu et disparu de l'éléphant vivait pendant l'ère glaciaire ?", "qd": "Éléphant poilu de l'ère glaciaire ?", "answer": "Mammouth", "say": "Le mammouth !", "level": 0},
+  {"q": "Quel plombier moustachu à casquette rouge est le héros de Nintendo ?", "qd": "Plombier à casquette rouge de Nintendo ?", "answer": "Mario", "say": "Mario !", "level": 1},
+  {"q": "Quel joueur argentin a gagné la Coupe du monde de football en 2022 ?", "qd": "Star argentine, championne du monde 2022 ?", "answer": "Messi", "say": "Lionel Messi !", "level": 1},
+  {"q": "Quel département français est une île de l'océan Indien, près de Madagascar ?", "qd": "Île française près de Madagascar ?", "answer": "Mayotte", "say": "Mayotte !", "level": 1},
+  {"q": "Quel peintre français a peint Le Déjeuner sur l'herbe et Olympia ?", "qd": "Peintre du Déjeuner sur l'herbe ?", "answer": "Manet", "say": "Édouard Manet !", "level": 2},
+  {"q": "Quelle est la capitale des Philippines ?", "qd": "Capitale des Philippines ?", "answer": "Manille", "say": "Manille !", "level": 3}
+ ]
+}

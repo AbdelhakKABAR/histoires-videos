@@ -1344,6 +1344,21 @@
     "Laponie",
     "Liberia"
    ]
+  },
+  {
+   "lettre": "M",
+   "date": "2026-12-21",
+   "fichier": "episode-lettre-m-2026-12-21-20.json",
+   "reponses": [
+    "Mercredi",
+    "Marteau",
+    "Mammouth",
+    "Mario",
+    "Messi",
+    "Mayotte",
+    "Manet",
+    "Manille"
+   ]
   }
  ]
 }
