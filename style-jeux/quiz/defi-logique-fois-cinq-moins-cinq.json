@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 123",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "10",
+  "5",
+  "25",
+  "20",
+  "100"
+ ],
+ "options": [
+  "500",
+  "105",
+  "95",
+  "90"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 500. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 123",
+ "accroche_dite": "Suite numéro cent vingt-trois : beaucoup répondent cinq cents. Et toi ?",
+ "question_dite": "Deux, dix, cinq, vingt-cinq, vingt, cent… Quel nombre vient ensuite ?",
+ "explication": "On alterne ×5 puis −5 : 100 − 5 = 95.",
+ "explication_dite": "Quatre-vingt-quinze ! On alterne : fois cinq, puis moins cinq.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite numéro cent vingt-quatre !",
+ "fin_ecrite": "Abonne-toi pour la n° 124 !",
+ "description": "🔢 Suite logique n° 123 : 2, 10, 5, 25, 20, 100… quel nombre ensuite ? Beaucoup répondent 500, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
