@@ -1,0 +1,99 @@
+{
+ "title": "Quiz lettre L",
+ "subject": "Lettre L",
+ "banner": "Quiz lettre L",
+ "mode": "lettre",
+ "letter": "L",
+ "icon": "🧠",
+ "symbols": [
+  "L",
+  "B",
+  "C",
+  "D",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "L",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "L",
+  "✧"
+ ],
+ "description": "🔤 Quiz lettre L : toutes les réponses commencent par L ! De la lampe au Liban… Seule 1 personne sur 5 trouve la dernière. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {
+   "q": "Quel objet pose-t-on sur une table de nuit pour lire le soir ?",
+   "qd": "Objet qui éclaire la table de nuit ?",
+   "answer": "Lampe",
+   "say": "La lampe !",
+   "level": 0
+  },
+  {
+   "q": "Quel organe, dans la bouche, sert à goûter les aliments ?",
+   "qd": "Organe de la bouche qui sert à goûter ?",
+   "answer": "Langue",
+   "say": "La langue !",
+   "level": 0
+  },
+  {
+   "q": "Quelle matière vient des moutons et sert à tricoter des pulls ?",
+   "qd": "Matière des moutons pour tricoter ?",
+   "answer": "Laine",
+   "say": "La laine !",
+   "level": 0
+  },
+  {
+   "q": "Quel pays a un cèdre vert sur son drapeau ?",
+   "qd": "Pays avec un cèdre sur son drapeau ?",
+   "answer": "Liban",
+   "say": "Le Liban !",
+   "level": 1
+  },
+  {
+   "q": "Quel jouet danois est fait de petites briques en plastique ?",
+   "qd": "Jouet danois en briques de plastique ?",
+   "answer": "Lego",
+   "say": "Les Lego !",
+   "level": 1
+  },
+  {
+   "q": "Quel grand félin tacheté hisse ses proies dans les arbres ?",
+   "qd": "Félin tacheté qui monte ses proies aux arbres ?",
+   "answer": "Léopard",
+   "say": "Le léopard !",
+   "level": 1
+  },
+  {
+   "q": "Quelle région du nord de la Finlande est appelée le pays du père Noël ?",
+   "qd": "Région finlandaise du père Noël ?",
+   "answer": "Laponie",
+   "say": "La Laponie !",
+   "level": 2
+  },
+  {
+   "q": "Quel pays d'Afrique a pour capitale Monrovia ?",
+   "qd": "Pays africain de capitale Monrovia ?",
+   "answer": "Liberia",
+   "say": "Le Liberia !",
+   "level": 3
+  }
+ ],
+ "intro": "Toutes les réponses commencent par la lettre L !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 5 trouve la dernière",
+ "accroche_dite": "Seule une personne sur cinq trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE L"
+}
