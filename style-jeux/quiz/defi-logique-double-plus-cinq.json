@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 126",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "2", "7", "14", "19", "38"],
+ "options": ["76", "43", "40", "45"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 76. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 126",
+ "accroche_dite": "Suite numéro cent vingt-six : beaucoup répondent soixante-seize. Et toi ?",
+ "question_dite": "Un, deux, sept, quatorze, dix-neuf, trente-huit… Quel nombre vient ensuite ?",
+ "explication": "On alterne ×2 puis +5 : 38 + 5 = 43.",
+ "explication_dite": "Quarante-trois ! On alterne : fois deux, puis plus cinq.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent vingt-sept arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 127 !",
+ "description": "🔢 Suite logique n° 126 : 1, 2, 7, 14, 19, 38… quel nombre ensuite ? Beaucoup répondent 76. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
