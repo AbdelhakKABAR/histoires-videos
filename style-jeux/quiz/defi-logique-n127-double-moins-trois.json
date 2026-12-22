@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 127",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["4", "5", "7", "11", "19"],
+ "options": ["27", "33", "35", "38"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 27. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 127",
+ "accroche_dite": "Suite numéro cent vingt-sept : beaucoup répondent vingt-sept. Et toi ?",
+ "question_dite": "Quatre, cinq, sept, onze, dix-neuf… Quel nombre vient ensuite ?",
+ "explication": "On double puis on retire 3 : 19 × 2 − 3 = 35 (l'écart double : +1, +2, +4, +8, +16).",
+ "explication_dite": "Trente-cinq ! À chaque fois, on double le nombre puis on retire trois : dix-neuf fois deux, moins trois.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent vingt-huit arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 128 !",
+ "description": "🔢 Suite logique n° 127 : 4, 5, 7, 11, 19… quel nombre ensuite ? Beaucoup répondent 27, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
