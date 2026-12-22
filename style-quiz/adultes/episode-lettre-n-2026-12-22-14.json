@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre N",
+ "subject": "Lettre N",
+ "banner": "Quiz lettre N",
+ "mode": "lettre",
+ "letter": "N",
+ "icon": "🧠",
+ "symbols": ["N", "A", "B", "C", "?", "!", "★", "✦", "N", "Z", "P", "?", "●", "◆", "N", "✧"],
+ "description": "🔤 Quiz lettre N : toutes les réponses commencent par N ! Du nœud à la Normandie… la dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre N !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 80 % des gens",
+ "accroche_dite": "La dernière question piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "QUIZ LETTRE N",
+ "questions": [
+  {"q": "Que fait-on avec ses lacets pour attacher ses chaussures ?", "qd": "On le fait avec ses lacets ?", "answer": "Nœud", "say": "Un nœud !", "level": 0},
+  {"q": "Avec quelle partie de son corps le poisson nage-t-il ?", "qd": "Ce qui fait nager le poisson ?", "answer": "Nageoire", "say": "La nageoire !", "level": 0},
+  {"q": "Comment s'appelle le petit creux au milieu du ventre ?", "qd": "Petit creux au milieu du ventre ?", "answer": "Nombril", "say": "Le nombril !", "level": 0},
+  {"q": "Dans quelle région française se trouve le Mont-Saint-Michel ?", "qd": "Région du Mont-Saint-Michel ?", "answer": "Normandie", "say": "La Normandie !", "level": 1},
+  {"q": "Quel prix suédois récompense chaque année la paix, la littérature et la physique ?", "qd": "Célèbre prix suédois de la paix ?", "answer": "Nobel", "say": "Le prix Nobel !", "level": 1},
+  {"q": "Léonardo, Raphaël, Donatello et Michelangelo sont les tortues… quoi ?", "qd": "Les tortues… de Donatello ?", "answer": "Ninja", "say": "Les Tortues Ninja !", "level": 1},
+  {"q": "Quelle ville japonaise a subi la deuxième bombe atomique, en 1945 ?", "qd": "2e ville bombardée à l'atome, 1945 ?", "answer": "Nagasaki", "say": "Nagasaki !", "level": 2},
+  {"q": "Quel pays d'Amérique centrale a pour capitale Managua ?", "qd": "Pays dont la capitale est Managua ?", "answer": "Nicaragua", "say": "Le Nicaragua !", "level": 3}
+ ]
+}
