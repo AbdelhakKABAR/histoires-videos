@@ -169,6 +169,7 @@
   "50, 45, 41, 38, 36 → 35 (on retire 5, 4, 3, 2, 1) — n° 121",
   "12, 14, 18, 26, 32, 34 → 38 (on ajoute le chiffre des unités) — n° 122",
   "2, 10, 5, 25, 20, 100 → 95 (alternance ×5 puis −5) — n° 123",
-  "3, 10, 7, 14, 11, 18 → 15 (alternance +7 puis −3) — n° 124"
+  "3, 10, 7, 14, 11, 18 → 15 (alternance +7 puis −3) — n° 124",
+  "36, 18, 28, 14, 24, 12 → 22 (alternance ÷2 puis +10) — n° 125"
  ]
 }

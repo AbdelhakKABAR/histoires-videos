@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 125",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "36",
+  "18",
+  "28",
+  "14",
+  "24",
+  "12"
+ ],
+ "options": [
+  "6",
+  "10",
+  "20",
+  "22"
+ ],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège ? Répondre 6 !",
+ "accroche_pill": "SUITE LOGIQUE N° 125",
+ "accroche_dite": "Suite numéro cent vingt-cinq : le piège, c'est de répondre six !",
+ "question_dite": "Trente-six, dix-huit, vingt-huit, quatorze, vingt-quatre, douze… Quel nombre vient ensuite ?",
+ "explication": "On alterne ÷2 puis +10 : 12 + 10 = 22.",
+ "explication_dite": "Vingt-deux ! On alterne : divisé par deux, puis plus dix.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent vingt-six arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 126 !",
+ "description": "🔢 Suite logique n° 125 : 36, 18, 28, 14, 24, 12… quel nombre ensuite ? Beaucoup tombent dans le piège du 6. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
