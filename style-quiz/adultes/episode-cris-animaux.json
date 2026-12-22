@@ -1,0 +1,27 @@
+{
+ "title": "Le cri de chaque animal",
+ "subject": "Langue française",
+ "banner": "Quiz France : le cri des animaux",
+ "icon": "🐾",
+ "symbols": ["🐾","🐱","🐮","🦁","🐴","🐸","🐑","🐘","🐪","🦌","🦉","🐶","🐓","🐺","🦊","🐷"],
+ "description": "🐾 Quiz France : le cri de chaque animal ! Le chat miaule… et le cheval ? Le dernier piège presque tout le monde. Ton score ? 👇 #quiz #testculturegenerale #animaux #france #publiostudio",
+ "wait": 5,
+ "max_duration": 75,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France, le cri de chaque animal ! Le chat, que fait-il ?", "qd": "Le chat… ?", "a": [["","Il miaule"],["","Il aboie"],["","Il rugit"],["","Il bêle"]], "ok": 0, "say": "Le chat miaule !", "level": 0},
+  {"q": "Et la vache, que fait-elle ?", "qd": "La vache… ?", "a": [["","Elle hennit"],["","Elle meugle"],["","Elle bêle"],["","Elle grogne"]], "ok": 1, "say": "La vache meugle !", "level": 0},
+  {"q": "Le lion, quel est son cri ?", "qd": "Le lion… ?", "a": [["","Il barrit"],["","Il hurle"],["","Il rugit"],["","Il miaule"]], "ok": 2, "say": "Le lion rugit !", "level": 0},
+  {"q": "Le cheval, que fait-il ?", "qd": "Le cheval… ?", "a": [["","Il brame"],["","Il bêle"],["","Il glousse"],["","Il hennit"]], "ok": 3, "say": "Le cheval hennit !", "level": 1},
+  {"q": "La grenouille, attention au piège, que fait-elle ?", "qd": "La grenouille… ?", "a": [["","Elle croasse"],["","Elle coasse"],["","Elle siffle"],["","Elle caquette"]], "ok": 1, "say": "La grenouille coasse ! C'est le corbeau qui croasse.", "level": 1},
+  {"q": "Le mouton, que fait-il ?", "qd": "Le mouton… ?", "a": [["","Il meugle"],["","Il grogne"],["","Il barrit"],["","Il bêle"]], "ok": 3, "say": "Le mouton bêle !", "level": 1},
+  {"q": "L'éléphant, quel est son cri ?", "qd": "L'éléphant… ?", "a": [["","Il barrit"],["","Il rugit"],["","Il mugit"],["","Il jappe"]], "ok": 0, "say": "L'éléphant barrit !", "level": 2},
+  {"q": "Et le chameau, que fait-il ?", "qd": "Le chameau… ?", "a": [["","Il jacasse"],["","Il glapit"],["","Il blatère"],["","Il hulule"]], "ok": 2, "say": "Le chameau blatère !", "level": 3}
+ ],
+ "bonus": {"q": "Quel est le cri du cerf, la nuit, en automne ?", "qd": "Le cri du cerf en automne ?"},
+ "accroche": "97 % ratent le dernier cri",
+ "accroche_dite": "Quatre-vingt-dix-sept pour cent des gens ratent le dernier cri !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
