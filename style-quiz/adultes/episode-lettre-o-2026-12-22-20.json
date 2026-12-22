@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre O",
+ "subject": "Lettre O",
+ "banner": "Quiz lettre O",
+ "mode": "lettre",
+ "letter": "O",
+ "icon": "🧠",
+ "symbols": ["O", "A", "B", "C", "?", "!", "★", "✦", "O", "Z", "P", "?", "●", "◆", "O", "✧"],
+ "description": "🔤 Quiz lettre O : toutes les réponses commencent par O ! D'octobre à Obélix… mais la dernière en piège plus d'un. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre O !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 4 trouve la dernière",
+ "accroche_dite": "Seulement une personne sur quatre trouve la dernière !",
+ "accroche_pill": "QUIZ LETTRE O",
+ "questions": [
+  {"q": "Quel est le dixième mois de l'année ?", "qd": "Le dixième mois de l'année ?", "answer": "Octobre", "say": "Octobre !", "level": 0},
+  {"q": "Sur quoi pose-t-on sa tête pour dormir ?", "qd": "On y pose la tête pour dormir ?", "answer": "Oreiller", "say": "L'oreiller !", "level": 0},
+  {"q": "Quelle machine a un clavier, une souris et un écran ?", "qd": "Clavier, souris et écran ?", "answer": "Ordinateur", "say": "L'ordinateur !", "level": 0},
+  {"q": "Quel ami d'Astérix est tombé dans la marmite de potion magique ?", "qd": "L'ami d'Astérix tombé dans la potion ?", "answer": "Obélix", "say": "Obélix !", "level": 1},
+  {"q": "Shrek, le gros personnage vert, est un… quoi ?", "qd": "Shrek est un… ?", "answer": "Ogre", "say": "Un ogre !", "level": 1},
+  {"q": "Quelle herbe aromatique saupoudre-t-on souvent sur les pizzas ?", "qd": "Herbe aromatique des pizzas ?", "answer": "Origan", "say": "L'origan !", "level": 1},
+  {"q": "Quelle célèbre université anglaise est la grande rivale de Cambridge ?", "qd": "Rivale de Cambridge ?", "answer": "Oxford", "say": "Oxford !", "level": 2},
+  {"q": "Quel dieu égyptien, frère et mari d'Isis, règne sur le monde des morts ?", "qd": "Dieu égyptien des morts, mari d'Isis ?", "answer": "Osiris", "say": "Osiris !", "level": 3}
+ ]
+}

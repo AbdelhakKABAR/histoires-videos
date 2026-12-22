@@ -1374,6 +1374,21 @@
     "Nagasaki",
     "Nicaragua"
    ]
+  },
+  {
+   "lettre": "O",
+   "date": "2026-12-22",
+   "fichier": "episode-lettre-o-2026-12-22-20.json",
+   "reponses": [
+    "Octobre",
+    "Oreiller",
+    "Ordinateur",
+    "Obélix",
+    "Ogre",
+    "Origan",
+    "Oxford",
+    "Osiris"
+   ]
   }
  ]
 }
