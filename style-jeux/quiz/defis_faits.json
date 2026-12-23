@@ -173,6 +173,7 @@
   "36, 18, 28, 14, 24, 12 → 22 (alternance ÷2 puis +10) — n° 125",
   "1, 2, 7, 14, 19, 38 → 43 (alternance ×2 puis +5) — n° 126",
   "4, 5, 7, 11, 19 → 35 (on double puis on retire 3) — n° 127",
-  "2, 8, 5, 20, 17, 68 → 65 (alternance ×4 puis −3) — n° 128"
+  "2, 8, 5, 20, 17, 68 → 65 (alternance ×4 puis −3) — n° 128",
+  "200, 199, 197, 193, 185 → 169 (on retire 1, 2, 4, 8, 16 : l'écart double) — n° 129"
  ]
 }

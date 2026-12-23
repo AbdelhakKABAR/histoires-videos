@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 129",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "200",
+  "199",
+  "197",
+  "193",
+  "185"
+ ],
+ "options": [
+  "177",
+  "165",
+  "169",
+  "175"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup tombent dans le piège 177",
+ "accroche_pill": "SUITE LOGIQUE N° 129",
+ "accroche_dite": "Suite cent vingt-neuf : beaucoup disent cent soixante-dix-sept !",
+ "question_dite": "Deux cents, cent quatre-vingt-dix-neuf, quatre-vingt-dix-sept, quatre-vingt-treize, quatre-vingt-cinq… Et ensuite ?",
+ "explication": "On retire 1, 2, 4, 8, puis 16 (l'écart double) : 185 − 16 = 169.",
+ "explication_dite": "Cent soixante-neuf ! On retire un, deux, quatre, huit, puis seize.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente !",
+ "fin_ecrite": "Abonne-toi pour la n° 130 !",
+ "description": "🔢 Suite logique n° 129 : 200, 199, 197, 193, 185… quel nombre ensuite ? Beaucoup répondent 177, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
