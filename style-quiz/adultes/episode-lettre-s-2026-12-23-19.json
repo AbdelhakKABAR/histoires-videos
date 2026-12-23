@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre S",
+ "subject": "Lettre S",
+ "banner": "Quiz lettre S",
+ "mode": "lettre",
+ "letter": "S",
+ "icon": "🧠",
+ "symbols": ["S", "A", "B", "C", "?", "!", "★", "✦", "S", "Z", "M", "?", "●", "◆", "S", "✧"],
+ "description": "🔤 Quiz lettre S : toutes les réponses commencent par S ! De la sorcière aux spaghettis… mais 7 sur 10 sèchent sur la dernière. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre S !",
+ "intro_speed": 0.9,
+ "accroche": "7 sur 10 sèchent sur la dernière",
+ "accroche_dite": "Sept personnes sur dix sèchent sur la dernière question !",
+ "accroche_pill": "QUIZ LETTRE S",
+ "questions": [
+  {"q": "Quel personnage des contes porte un chapeau pointu et vole sur un balai ?", "qd": "Elle vole sur un balai, chapeau pointu ?", "answer": "Sorcière", "say": "La sorcière !", "level": 0},
+  {"q": "Quel animal sauvage, cousin du cochon, Obélix adore-t-il manger ?", "qd": "Le plat préféré d'Obélix ?", "answer": "Sanglier", "say": "Le sanglier !", "level": 0},
+  {"q": "Quel objet porte-t-on sur le dos pour aller à l'école ?", "qd": "On le porte sur le dos pour l'école ?", "answer": "Sac", "say": "Le sac !", "level": 0},
+  {"q": "Quelles longues pâtes fines mange-t-on à la bolognaise ?", "qd": "Longues pâtes fines à la bolognaise ?", "answer": "Spaghettis", "say": "Les spaghettis !", "level": 1},
+  {"q": "Comment s'appellent les petits personnages bleus qui vivent dans des champignons ?", "qd": "Petits personnages bleus des champignons ?", "answer": "Schtroumpfs", "say": "Les Schtroumpfs !", "level": 1},
+  {"q": "Quelle grande île italienne, au bout de la botte, abrite le volcan Etna ?", "qd": "Île italienne où se trouve l'Etna ?", "answer": "Sicile", "say": "La Sicile !", "level": 1},
+  {"q": "Quelle statue géante à corps de lion et tête humaine garde les pyramides de Gizeh ?", "qd": "Corps de lion, tête humaine, à Gizeh ?", "answer": "Sphinx", "say": "Le Sphinx !", "level": 2},
+  {"q": "Quel célèbre cercle de pierres préhistorique se dresse dans le sud de l'Angleterre ?", "qd": "Cercle de pierres préhistorique anglais ?", "answer": "Stonehenge", "say": "Stonehenge !", "level": 3}
+ ]
+}
