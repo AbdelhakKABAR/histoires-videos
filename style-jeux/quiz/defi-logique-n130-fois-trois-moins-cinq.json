@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 130",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "4",
+  "12",
+  "7",
+  "21",
+  "16",
+  "48"
+ ],
+ "options": [
+  "144",
+  "43",
+  "44",
+  "38"
+ ],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 144",
+ "accroche_pill": "SUITE LOGIQUE N° 130",
+ "accroche_dite": "Suite cent trente : presque tout le monde dit cent quarante-quatre !",
+ "question_dite": "Quatre, douze, sept, vingt et un, seize, quarante-huit… Et ensuite ?",
+ "explication": "On alterne ×3 puis −5 : 48 − 5 = 43.",
+ "explication_dite": "Quarante-trois ! On multiplie par trois, puis on retire cinq, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente et un !",
+ "fin_ecrite": "Abonne-toi pour la n° 131 !",
+ "description": "🔢 Suite logique n° 130 : 4, 12, 7, 21, 16, 48… quel nombre ensuite ? Presque tout le monde dit 144. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
