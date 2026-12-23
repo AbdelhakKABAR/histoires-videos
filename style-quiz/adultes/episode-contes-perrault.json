@@ -3,24 +3,241 @@
  "subject": "Contes",
  "banner": "Quiz : les contes de Perrault",
  "icon": "📚",
- "symbols": ["📚","🏰","👑","🐺","🎃","👠","🐈","🥾","✨","🧚","🌹","🔑","🕯️","⭐","📖","✦"],
+ "symbols": [
+  "📚",
+  "🏰",
+  "👑",
+  "🐺",
+  "🎃",
+  "👠",
+  "🐈",
+  "🥾",
+  "✨",
+  "🧚",
+  "🌹",
+  "🔑",
+  "🕯️",
+  "⭐",
+  "📖",
+  "✦"
+ ],
  "description": "📚 Quiz France : les contes de Perrault ! Petit Chaperon rouge, Chat botté… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #testculturegenerale #contes #france #publiostudio",
  "wait": 5,
  "skip_first_level": true,
- "levels": ["facile","normal","difficile","impossible"],
- "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
- "questions": [
-  {"q": "Quiz contes de Perrault ! Quel conte met en scène une fillette, une galette et un petit pot de beurre ?", "qd": "La galette et le petit pot de beurre ?", "a": [["","Cendrillon"],["","Le Petit Chaperon rouge"],["","Peau d'Âne"],["","Blanche-Neige"]], "ok": 1, "say": "Le Petit Chaperon rouge !", "level": 0},
-  {"q": "Dans Cendrillon, que perd l'héroïne en quittant le bal ?", "qd": "Ce que Cendrillon perd au bal ?", "a": [["","Sa couronne"],["","Un gant"],["","Une pantoufle de verre"],["","Son collier"]], "ok": 2, "say": "Une pantoufle de verre !", "level": 0},
-  {"q": "Dans La Belle au bois dormant, combien de temps la princesse dort-elle ?", "qd": "La Belle au bois dormant dort… ?", "a": [["","Un an"],["","Dix ans"],["","Mille ans"],["","Cent ans"]], "ok": 3, "say": "Cent ans !", "level": 0},
-  {"q": "Quel animal rusé fait la fortune de son maître, le marquis de Carabas ?", "qd": "L'animal du marquis de Carabas ?", "a": [["","Le chat"],["","Le renard"],["","Le chien"],["","Le corbeau"]], "ok": 0, "say": "Le chat, le célèbre Chat botté !", "level": 1},
-  {"q": "Dans Le Petit Poucet, quelles bottes magiques le héros prend-il à l'ogre ?", "qd": "Les bottes de l'ogre ?", "a": [["","De cent lieues"],["","De sept lieues"],["","De mille lieues"],["","De trois lieues"]], "ok": 1, "say": "Les bottes de sept lieues !", "level": 1},
-  {"q": "Dans Cendrillon, en quoi la fée marraine transforme-t-elle une citrouille ?", "qd": "La citrouille devient… ?", "a": [["","Un château"],["","Un carrosse"],["","Une robe"],["","Un cheval"]], "ok": 1, "say": "Un carrosse !", "level": 1},
-  {"q": "Dans La Barbe bleue, quel objet garde une tache de sang impossible à effacer ?", "qd": "L'objet taché de sang ?", "a": [["","Le couteau"],["","La robe"],["","La clé"],["","Le miroir"]], "ok": 2, "say": "La clé du petit cabinet !", "level": 2},
-  {"q": "Le recueil de Perrault, paru en 1697, est connu sous un autre titre : les Contes de… qui ?", "qd": "Les Contes de… ?", "a": [["","La vieille fée"],["","Mon grand-père"],["","La reine Margot"],["","Ma mère l'Oye"]], "ok": 3, "say": "Les Contes de ma mère l'Oye !", "level": 3}
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
  ],
- "bonus": {"q": "Dans Cendrillon, à quelle heure le charme de la fée prend-il fin ?", "qd": "À quelle heure le charme prend-il fin ?"},
- "accroche": "La dernière piège 9 personnes sur 10",
- "accroche_dite": "La dernière question piège neuf personnes sur dix !",
+ "outro": "Ton score en commentaire, et abonne-toi !",
+ "questions": [
+  {
+   "q": "Quiz Perrault ! Quel conte a une galette et un petit pot de beurre ?",
+   "qd": "La galette et le petit pot de beurre ?",
+   "a": [
+    [
+     "",
+     "Cendrillon"
+    ],
+    [
+     "",
+     "Le Petit Chaperon rouge"
+    ],
+    [
+     "",
+     "Peau d'Âne"
+    ],
+    [
+     "",
+     "Blanche-Neige"
+    ]
+   ],
+   "ok": 1,
+   "say": "Le Petit Chaperon rouge !",
+   "level": 0
+  },
+  {
+   "q": "Que perd Cendrillon en quittant le bal ?",
+   "qd": "Ce que Cendrillon perd au bal ?",
+   "a": [
+    [
+     "",
+     "Sa couronne"
+    ],
+    [
+     "",
+     "Un gant"
+    ],
+    [
+     "",
+     "Une pantoufle de verre"
+    ],
+    [
+     "",
+     "Son collier"
+    ]
+   ],
+   "ok": 2,
+   "say": "Une pantoufle de verre !",
+   "level": 0
+  },
+  {
+   "q": "Combien de temps dort la Belle au bois dormant ?",
+   "qd": "La Belle au bois dormant dort… ?",
+   "a": [
+    [
+     "",
+     "Un an"
+    ],
+    [
+     "",
+     "Dix ans"
+    ],
+    [
+     "",
+     "Mille ans"
+    ],
+    [
+     "",
+     "Cent ans"
+    ]
+   ],
+   "ok": 3,
+   "say": "Cent ans !",
+   "level": 0
+  },
+  {
+   "q": "Quel animal rusé sert le marquis de Carabas ?",
+   "qd": "L'animal du marquis de Carabas ?",
+   "a": [
+    [
+     "",
+     "Le chat"
+    ],
+    [
+     "",
+     "Le renard"
+    ],
+    [
+     "",
+     "Le chien"
+    ],
+    [
+     "",
+     "Le corbeau"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le Chat botté !",
+   "level": 1
+  },
+  {
+   "q": "Quelles bottes le Petit Poucet prend-il à l'ogre ?",
+   "qd": "Les bottes de l'ogre ?",
+   "a": [
+    [
+     "",
+     "De cent lieues"
+    ],
+    [
+     "",
+     "De sept lieues"
+    ],
+    [
+     "",
+     "De mille lieues"
+    ],
+    [
+     "",
+     "De trois lieues"
+    ]
+   ],
+   "ok": 1,
+   "say": "Sept lieues !",
+   "level": 1
+  },
+  {
+   "q": "En quoi la fée change-t-elle la citrouille ?",
+   "qd": "La citrouille devient… ?",
+   "a": [
+    [
+     "",
+     "Un château"
+    ],
+    [
+     "",
+     "Un carrosse"
+    ],
+    [
+     "",
+     "Une robe"
+    ],
+    [
+     "",
+     "Un cheval"
+    ]
+   ],
+   "ok": 1,
+   "say": "Un carrosse !",
+   "level": 1
+  },
+  {
+   "q": "Dans La Barbe bleue, quel objet reste taché de sang ?",
+   "qd": "L'objet taché de sang ?",
+   "a": [
+    [
+     "",
+     "Le couteau"
+    ],
+    [
+     "",
+     "La robe"
+    ],
+    [
+     "",
+     "La clé"
+    ],
+    [
+     "",
+     "Le miroir"
+    ]
+   ],
+   "ok": 2,
+   "say": "La clé !",
+   "level": 2
+  },
+  {
+   "q": "Le recueil de Perrault s'appelle aussi les Contes de… qui ?",
+   "qd": "Les Contes de… ?",
+   "a": [
+    [
+     "",
+     "La vieille fée"
+    ],
+    [
+     "",
+     "Mon grand-père"
+    ],
+    [
+     "",
+     "La reine Margot"
+    ],
+    [
+     "",
+     "Ma mère l'Oye"
+    ]
+   ],
+   "ok": 3,
+   "say": "Ma mère l'Oye !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Dans Cendrillon, à quelle heure le charme prend-il fin ?",
+  "qd": "À quelle heure le charme prend-il fin ?"
+ },
+ "accroche": "9 sur 10 ratent la dernière",
+ "accroche_dite": "Neuf sur dix ratent la dernière !",
  "accroche_pill": "SPÉCIAL CONTES"
 }
