@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre R",
+ "subject": "Lettre R",
+ "banner": "Quiz lettre R",
+ "mode": "lettre",
+ "letter": "R",
+ "icon": "🧠",
+ "symbols": ["R", "A", "B", "C", "?", "!", "★", "✦", "R", "Z", "M", "?", "●", "◆", "R", "✧"],
+ "description": "🔤 Quiz lettre R : toutes les réponses commencent par R ! De la roue à la raclette… mais la dernière en piège plus d'un. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre R !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 joueurs sur 4",
+ "accroche_dite": "La dernière question piège trois joueurs sur quatre !",
+ "accroche_pill": "QUIZ LETTRE R",
+ "questions": [
+  {"q": "Une voiture en a quatre, un vélo en a deux. Qu'est-ce que c'est ?", "qd": "4 sur une voiture, 2 sur un vélo ?", "answer": "Roue", "say": "La roue !", "level": 0},
+  {"q": "Aux échecs, quelle pièce faut-il protéger à tout prix ?", "qd": "Pièce à protéger aux échecs ?", "answer": "Roi", "say": "Le roi !", "level": 0},
+  {"q": "Quel outil de jardin à dents sert à ramasser les feuilles mortes ?", "qd": "Outil pour ramasser les feuilles ?", "answer": "Râteau", "say": "Le râteau !", "level": 0},
+  {"q": "Quel plat savoyard se mange avec du fromage fondu sur des pommes de terre ?", "qd": "Fromage fondu sur des pommes de terre ?", "answer": "Raclette", "say": "La raclette !", "level": 1},
+  {"q": "Chez Shakespeare, comment s'appelle l'amoureux de Juliette ?", "qd": "L'amoureux de Juliette ?", "answer": "Roméo", "say": "Roméo !", "level": 1},
+  {"q": "Comment appelle-t-on une machine qui imite l'humain, comme R2-D2 dans Star Wars ?", "qd": "Machine comme R2-D2 ?", "answer": "Robot", "say": "Un robot !", "level": 1},
+  {"q": "Quel peintre impressionniste a peint le Bal du moulin de la Galette ?", "qd": "Peintre du Bal du moulin de la Galette ?", "answer": "Renoir", "say": "Renoir !", "level": 2},
+  {"q": "Quel pharaon a fait construire les temples d'Abou Simbel ?", "qd": "Pharaon des temples d'Abou Simbel ?", "answer": "Ramsès", "say": "Ramsès deux !", "level": 3}
+ ]
+}
