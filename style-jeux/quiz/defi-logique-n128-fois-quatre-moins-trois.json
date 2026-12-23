@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 128",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "8", "5", "20", "17", "68"],
+ "options": ["71", "272", "65", "62"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 272",
+ "accroche_pill": "SUITE LOGIQUE N° 128",
+ "accroche_dite": "Suite numéro cent vingt-huit : presque tout le monde répond deux cent soixante-douze. Et toi ?",
+ "question_dite": "Deux, huit, cinq, vingt, dix-sept, soixante-huit… Quel nombre vient ensuite ?",
+ "explication": "On alterne ×4 puis −3 : 68 − 3 = 65.",
+ "explication_dite": "Soixante-cinq ! On alterne : fois quatre, puis moins trois. Soixante-huit moins trois.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite numéro cent vingt-neuf arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 129 !",
+ "description": "🔢 Suite logique n° 128 : 2, 8, 5, 20, 17, 68… quel nombre ensuite ? Presque tout le monde dit 272. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
