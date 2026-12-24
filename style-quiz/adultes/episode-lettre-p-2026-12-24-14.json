@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre P",
+ "subject": "Lettre P",
+ "banner": "Quiz lettre P",
+ "mode": "lettre",
+ "letter": "P",
+ "icon": "🧠",
+ "symbols": ["P", "A", "B", "C", "?", "!", "★", "✦", "P", "Z", "M", "?", "●", "◆", "P", "✧"],
+ "description": "🔤 Quiz lettre P : toutes les réponses commencent par P ! Du Père Noël au pirate… mais la dernière piège 8 sur 10. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #noel #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre P !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 8 sur 10",
+ "accroche_dite": "La dernière question piège huit personnes sur dix !",
+ "accroche_pill": "QUIZ LETTRE P",
+ "questions": [
+  {"q": "Qui apporte les cadeaux sous le sapin dans la nuit du vingt-quatre au vingt-cinq décembre ?", "qd": "Il apporte les cadeaux le 24 décembre ?", "answer": "Père Noël", "say": "Le Père Noël !", "level": 0},
+  {"q": "Quel fruit en forme de goutte existe en variété Williams ou Conférence ?", "qd": "Fruit en forme de goutte, variété Williams ?", "answer": "Poire", "say": "La poire !", "level": 0},
+  {"q": "Quel est le doigt le plus court et le plus gros de la main ?", "qd": "Le doigt le plus court et le plus gros ?", "answer": "Pouce", "say": "Le pouce !", "level": 0},
+  {"q": "Quel bandit des mers porte souvent un bandeau sur l'œil et cherche des trésors ?", "qd": "Bandit des mers avec un bandeau sur l'œil ?", "answer": "Pirate", "say": "Le pirate !", "level": 1},
+  {"q": "Quelle fête du printemps est célèbre pour ses œufs en chocolat ?", "qd": "Fête des œufs en chocolat ?", "answer": "Pâques", "say": "Pâques !", "level": 1},
+  {"q": "Quelle région du sud-est de la France est célèbre pour ses champs de lavande et ses cigales ?", "qd": "Région de la lavande et des cigales ?", "answer": "Provence", "say": "La Provence !", "level": 1},
+  {"q": "Quel personnage de Saint-Exupéry demande : s'il vous plaît, dessine-moi un mouton ?", "qd": "« Dessine-moi un mouton », qui le dit ?", "answer": "Petit Prince", "say": "Le Petit Prince !", "level": 2},
+  {"q": "Comment s'appelle le célèbre cheval ailé de la mythologie grecque ?", "qd": "Cheval ailé de la mythologie grecque ?", "answer": "Pégase", "say": "Pégase !", "level": 3}
+ ]
+}
