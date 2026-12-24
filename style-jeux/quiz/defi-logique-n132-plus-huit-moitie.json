@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 132",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "40",
+  "48",
+  "24",
+  "32",
+  "16",
+  "24"
+ ],
+ "options": [
+  "32",
+  "8",
+  "12",
+  "16"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 32",
+ "accroche_pill": "SUITE LOGIQUE N° 132",
+ "accroche_dite": "Suite cent trente-deux : beaucoup répondent trente-deux. Pas toi ?",
+ "question_dite": "Quarante, quarante-huit, vingt-quatre, trente-deux, seize, vingt-quatre… Et ensuite ?",
+ "explication": "On alterne +8 puis ÷2 : 24 ÷ 2 = 12.",
+ "explication_dite": "Douze ! On ajoute huit, puis on divise par deux, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente-trois !",
+ "fin_ecrite": "Abonne-toi pour la n° 133 !",
+ "description": "🔢 Suite logique n° 132 : 40, 48, 24, 32, 16, 24… quel nombre ensuite ? Beaucoup répondent 32, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
