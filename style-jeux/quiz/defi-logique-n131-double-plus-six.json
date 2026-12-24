@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 131",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "3",
+  "6",
+  "12",
+  "24",
+  "30",
+  "60"
+ ],
+ "options": [
+  "90",
+  "120",
+  "66",
+  "64"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 120",
+ "accroche_pill": "SUITE LOGIQUE N° 131",
+ "accroche_dite": "Suite cent trente et un : presque tout le monde dit cent vingt !",
+ "question_dite": "Trois, six, douze, vingt-quatre, trente, soixante… Et ensuite ?",
+ "explication": "On alterne ×2 puis +6 : 60 + 6 = 66.",
+ "explication_dite": "Soixante-six ! On multiplie par deux, puis on ajoute six, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente-deux !",
+ "fin_ecrite": "Abonne-toi pour la n° 132 !",
+ "description": "🔢 Suite logique n° 131 : 3, 6, 12, 24, 30, 60… quel nombre ensuite ? Presque tout le monde dit 120. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
