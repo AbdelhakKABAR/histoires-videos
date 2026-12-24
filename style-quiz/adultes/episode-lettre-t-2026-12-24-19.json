@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre T",
+ "subject": "Lettre T",
+ "banner": "Quiz lettre T",
+ "mode": "lettre",
+ "letter": "T",
+ "icon": "🧠",
+ "symbols": ["T", "A", "B", "C", "?", "!", "★", "✦", "T", "Z", "M", "?", "●", "◆", "T", "✧"],
+ "description": "🔤 Quiz lettre T : toutes les réponses commencent par T ! Du traîneau du Père Noël à la truffe… seul 1 sur 10 fait un sans-faute. Et toi ? 👇 #quizlettre #culturegenerale #quiz #noel #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre T !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 10 fait un sans-faute",
+ "accroche_dite": "Seule une personne sur dix fait un sans-faute !",
+ "accroche_pill": "QUIZ LETTRE T",
+ "questions": [
+  {"q": "Dans quoi le Père Noël voyage-t-il, tiré par ses rennes ?", "qd": "Le Père Noël voyage dedans, tiré par des rennes ?", "answer": "Traîneau", "say": "Le traîneau !", "level": 0},
+  {"q": "Dans quel récipient avec une anse boit-on son café ou son thé ?", "qd": "Récipient à anse pour boire le café ?", "answer": "Tasse", "say": "La tasse !", "level": 0},
+  {"q": "Quel outil sert à serrer ou desserrer une vis ?", "qd": "Outil pour serrer une vis ?", "answer": "Tournevis", "say": "Le tournevis !", "level": 0},
+  {"q": "Quel champignon noir très cher est la fierté du Périgord ?", "qd": "Champignon noir très cher du Périgord ?", "answer": "Truffe", "say": "La truffe !", "level": 1},
+  {"q": "Quel reporter belge à la houppette voyage avec son chien Milou ?", "qd": "Reporter à houppette, avec son chien Milou ?", "answer": "Tintin", "say": "Tintin !", "level": 1},
+  {"q": "Quel monument de fer de Paris a été construit pour l'Exposition universelle de mille huit cent quatre-vingt-neuf ?", "qd": "Monument de fer de Paris, Expo de 1889 ?", "answer": "Tour Eiffel", "say": "La tour Eiffel !", "level": 1},
+  {"q": "Comment appelle-t-on la vague géante provoquée par un séisme sous la mer ?", "qd": "Vague géante causée par un séisme sous-marin ?", "answer": "Tsunami", "say": "Le tsunami !", "level": 2},
+  {"q": "Dans quelle ville antique les Grecs sont-ils entrés cachés dans un cheval de bois ?", "qd": "Ville prise grâce au cheval de bois ?", "answer": "Troie", "say": "Troie !", "level": 3}
+ ]
+}

@@ -1434,6 +1434,21 @@
     "Petit Prince",
     "Pégase"
    ]
+  },
+  {
+   "lettre": "T",
+   "date": "2026-12-24",
+   "fichier": "episode-lettre-t-2026-12-24-19.json",
+   "reponses": [
+    "Traîneau",
+    "Tasse",
+    "Tournevis",
+    "Truffe",
+    "Tintin",
+    "Tour Eiffel",
+    "Tsunami",
+    "Troie"
+   ]
   }
  ]
 }
