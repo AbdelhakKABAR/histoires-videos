@@ -1,0 +1,26 @@
+{
+ "title": "L'arrondissement de chaque monument de Paris",
+ "subject": "Paris",
+ "banner": "Quiz Paris : l'arrondissement de chaque monument",
+ "icon": "🗼",
+ "symbols": ["🗼","🏛️","⛪","🎭","🌳","⚽","🖼️","🥐","🚇","🌉","⭐","📍","🇫🇷","✨","🗺️","✦"],
+ "description": "🗼 Quiz Paris : l'arrondissement de chaque monument ! Tour Eiffel, Notre-Dame… La dernière piège même les Parisiens. Ton score ? 👇 #quiz #culturegenerale #paris #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz Paris ! Dans quel arrondissement se trouve la tour Eiffel ?", "qd": "L'arrondissement de la tour Eiffel ?", "a": [["","13e"],["","7e"],["","19e"],["","2e"]], "ok": 1, "say": "Le septième !", "level": 0},
+  {"q": "Dans quel arrondissement se trouve le musée du Louvre ?", "qd": "L'arrondissement du Louvre ?", "a": [["","1er"],["","20e"],["","14e"],["","11e"]], "ok": 0, "say": "Le premier !", "level": 0},
+  {"q": "Dans quel arrondissement se trouve le Sacré-Cœur ?", "qd": "L'arrondissement du Sacré-Cœur ?", "a": [["","3e"],["","12e"],["","18e"],["","6e"]], "ok": 2, "say": "Le dix-huitième, à Montmartre !", "level": 0},
+  {"q": "Dans quel arrondissement se trouve Notre-Dame de Paris ?", "qd": "L'arrondissement de Notre-Dame ?", "a": [["","15e"],["","9e"],["","17e"],["","4e"]], "ok": 3, "say": "Le quatrième !", "level": 1},
+  {"q": "Dans quel arrondissement se trouve le Panthéon ?", "qd": "L'arrondissement du Panthéon ?", "a": [["","16e"],["","5e"],["","10e"],["","19e"]], "ok": 1, "say": "Le cinquième !", "level": 1},
+  {"q": "Dans quel arrondissement se trouve l'opéra Garnier ?", "qd": "L'arrondissement de l'opéra Garnier ?", "a": [["","20e"],["","13e"],["","9e"],["","2e"]], "ok": 2, "say": "Le neuvième !", "level": 1},
+  {"q": "Dans quel arrondissement se trouve le cimetière du Père-Lachaise ?", "qd": "L'arrondissement du Père-Lachaise ?", "a": [["","20e"],["","14e"],["","6e"],["","1er"]], "ok": 0, "say": "Le vingtième !", "level": 2},
+  {"q": "Dans quel arrondissement se trouve le Parc des Princes ?", "qd": "L'arrondissement du Parc des Princes ?", "a": [["","15e"],["","17e"],["","12e"],["","16e"]], "ok": 3, "say": "Le seizième !", "level": 3}
+ ],
+ "bonus": {"q": "Dans quel arrondissement se trouve le musée d'Orsay ?", "qd": "L'arrondissement du musée d'Orsay ?"},
+ "accroche": "Même les Parisiens ratent la dernière",
+ "accroche_dite": "Même les Parisiens ratent la dernière !",
+ "accroche_pill": "SPÉCIAL PARIS"
+}
