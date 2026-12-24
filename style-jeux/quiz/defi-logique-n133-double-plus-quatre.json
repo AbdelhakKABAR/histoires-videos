@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 133",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "1",
+  "6",
+  "16",
+  "36",
+  "76"
+ ],
+ "options": [
+  "152",
+  "116",
+  "136",
+  "156"
+ ],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 152",
+ "accroche_pill": "SUITE LOGIQUE N° 133",
+ "accroche_dite": "Suite cent trente-trois : presque tout le monde répond cent cinquante-deux. Et toi ?",
+ "question_dite": "Un, six, seize, trente-six, soixante-seize… Et ensuite ?",
+ "explication": "On double puis on ajoute 4 : 76 × 2 + 4 = 156.",
+ "explication_dite": "Cent cinquante-six ! On multiplie par deux, puis on ajoute quatre.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente-quatre !",
+ "fin_ecrite": "Abonne-toi pour la n° 134 !",
+ "description": "🔢 Suite logique n° 133 : 1, 6, 16, 36, 76… quel nombre ensuite ? Presque tout le monde dit 152. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
