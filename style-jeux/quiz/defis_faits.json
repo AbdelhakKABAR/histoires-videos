@@ -180,6 +180,7 @@
   "40, 48, 24, 32, 16, 24 → 12 (alternance +8 puis ÷2) — n° 132",
   "1, 6, 16, 36, 76 → 156 (on multiplie par 2 puis on ajoute 4) — n° 133",
   "3, 6, 13, 26, 33, 66 → 73 (alternance ×2 puis +7) — n° 134",
-  "2, 5, 7, 12, 19, 31 → 50 (somme des deux précédents, départ 2 et 5) — n° 135"
+  "2, 5, 7, 12, 19, 31 → 50 (somme des deux précédents, départ 2 et 5) — n° 135",
+  "7, 14, 10, 20, 16, 32 → 28 (alternance ×2 puis −4) — n° 136"
  ]
 }

@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 136",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "7",
+  "14",
+  "10",
+  "20",
+  "16",
+  "32"
+ ],
+ "options": [
+  "64",
+  "36",
+  "28",
+  "24"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 64",
+ "accroche_pill": "SUITE LOGIQUE N° 136",
+ "accroche_dite": "Suite cent trente-six : beaucoup répondent soixante-quatre. Pas toi ?",
+ "question_dite": "Sept, quatorze, dix, vingt, seize, trente-deux… Et ensuite ?",
+ "explication": "On alterne ×2 puis −4 : 32 − 4 = 28.",
+ "explication_dite": "Vingt-huit ! On multiplie par deux, puis on retire quatre, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente-sept !",
+ "fin_ecrite": "Abonne-toi pour la n° 137 !",
+ "description": "🔢 Suite logique n° 136 : 7, 14, 10, 20, 16, 32… quel nombre ensuite ? Beaucoup répondent 64, le piège ! Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
