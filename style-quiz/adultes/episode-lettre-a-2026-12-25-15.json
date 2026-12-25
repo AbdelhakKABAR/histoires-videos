@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre A",
+ "subject": "Lettre A",
+ "banner": "Quiz lettre A",
+ "mode": "lettre",
+ "letter": "A",
+ "icon": "🧠",
+ "symbols": ["A", "B", "C", "?", "!", "★", "✦", "A", "Z", "M", "?", "●", "◆", "A", "✧", "★"],
+ "description": "🔤 Quiz lettre A : toutes les réponses commencent par A ! De l'ange du sapin au calendrier de l'Avent… la dernière fait tomber presque tout le monde. Ton score ? 👇 #quizlettre #quizz #quiz #noel #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre A !",
+ "intro_speed": 0.9,
+ "accroche": "La finale piège 9 sur 10",
+ "accroche_dite": "La question finale piège neuf personnes sur dix !",
+ "accroche_pill": "SPÉCIAL NOËL",
+ "questions": [
+  {"q": "Quel personnage avec des ailes place-t-on souvent tout en haut du sapin de Noël ?", "qd": "Personnage ailé au sommet du sapin ?", "answer": "Ange", "say": "L'ange !", "level": 0},
+  {"q": "Quelle langue parle-t-on au Royaume-Uni et aux États-Unis ?", "qd": "Langue du Royaume-Uni et des États-Unis ?", "answer": "Anglais", "say": "L'anglais !", "level": 0},
+  {"q": "Quel objet du jardin, avec un long bec, sert à arroser les plantes ?", "qd": "Objet à long bec pour arroser les plantes ?", "answer": "Arrosoir", "say": "L'arrosoir !", "level": 0},
+  {"q": "Quel calendrier ouvre-t-on case par case, du premier au vingt-quatre décembre ?", "qd": "Calendrier ouvert du 1er au 24 décembre ?", "answer": "Avent", "say": "Le calendrier de l'Avent !", "level": 1},
+  {"q": "Quel continent glacé se trouve au pôle Sud ?", "qd": "Continent glacé du pôle Sud ?", "answer": "Antarctique", "say": "L'Antarctique !", "level": 1},
+  {"q": "Comment appelle-t-on une personne qui voyage dans l'espace, comme Thomas Pesquet ?", "qd": "Voyageur de l'espace, comme Thomas Pesquet ?", "answer": "Astronaute", "say": "L'astronaute !", "level": 1},
+  {"q": "Quel métal léger sert à fabriquer les canettes de soda et le papier de cuisine brillant ?", "qd": "Métal léger des canettes de soda ?", "answer": "Aluminium", "say": "L'aluminium !", "level": 2},
+  {"q": "Quel immense site de temples, avec Angkor Vat, se trouve au Cambodge ?", "qd": "Site de temples géant du Cambodge ?", "answer": "Angkor", "say": "Angkor !", "level": 3}
+ ]
+}

@@ -1464,6 +1464,21 @@
     "Volga",
     "Victoria"
    ]
+  },
+  {
+   "lettre": "A",
+   "date": "2026-12-25",
+   "fichier": "episode-lettre-a-2026-12-25-15.json",
+   "reponses": [
+    "Ange",
+    "Anglais",
+    "Arrosoir",
+    "Avent",
+    "Antarctique",
+    "Astronaute",
+    "Aluminium",
+    "Angkor"
+   ]
   }
  ]
 }
