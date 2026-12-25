@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 135",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "5", "7", "12", "19", "31"],
+ "options": ["50", "43", "62", "48"],
+ "ok": 0,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 43",
+ "accroche_pill": "SUITE LOGIQUE N° 135",
+ "accroche_dite": "Suite cent trente-cinq : beaucoup répondent quarante-trois. Et toi ?",
+ "question_dite": "Deux, cinq, sept, douze, dix-neuf, trente et un… Et ensuite ?",
+ "explication": "Chaque nombre = somme des deux précédents : 19 + 31 = 50.",
+ "explication_dite": "Cinquante ! Chaque nombre est la somme des deux précédents : dix-neuf plus trente et un.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente-six !",
+ "fin_ecrite": "Abonne-toi pour la n° 136 !",
+ "description": "🔢 Suite logique n° 135 : 2, 5, 7, 12, 19, 31… quel nombre ensuite ? Beaucoup répondent 43, le piège ! Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
