@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 134",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "6", "13", "26", "33", "66"],
+ "options": ["132", "99", "73", "79"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège, c'est 132",
+ "accroche_pill": "SUITE LOGIQUE N° 134",
+ "accroche_dite": "Suite cent trente-quatre : beaucoup foncent sur cent trente-deux. Pas toi ?",
+ "question_dite": "Trois, six, treize, vingt-six, trente-trois, soixante-six… Et ensuite ?",
+ "explication": "On alterne ×2 puis +7 : 66 + 7 = 73.",
+ "explication_dite": "Soixante-treize ! On multiplie par deux, puis on ajoute sept, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente-cinq !",
+ "fin_ecrite": "Abonne-toi pour la n° 135 !",
+ "description": "🔢 Suite logique n° 134 : 3, 6, 13, 26, 33, 66… quel nombre ensuite ? Beaucoup foncent sur 132. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
