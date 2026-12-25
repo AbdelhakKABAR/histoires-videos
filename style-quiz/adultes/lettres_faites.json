@@ -1449,6 +1449,21 @@
     "Tsunami",
     "Troie"
    ]
+  },
+  {
+   "lettre": "V",
+   "date": "2026-12-25",
+   "fichier": "episode-lettre-v-2026-12-25-09.json",
+   "reponses": [
+    "Vacances",
+    "Voiture",
+    "Ver",
+    "Vin chaud",
+    "Volley",
+    "Vosges",
+    "Volga",
+    "Victoria"
+   ]
   }
  ]
 }

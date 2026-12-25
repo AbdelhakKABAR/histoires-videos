@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre V",
+ "subject": "Lettre V",
+ "banner": "Quiz lettre V",
+ "mode": "lettre",
+ "letter": "V",
+ "icon": "🧠",
+ "symbols": ["V", "A", "B", "C", "?", "!", "★", "✦", "V", "Z", "M", "?", "●", "◆", "V", "✧"],
+ "description": "🔤 Quiz lettre V : toutes les réponses commencent par V ! Des vacances au vin chaud de Noël… la dernière piège 8 personnes sur 10. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #noel #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile", "normal", "difficile", "impossible"],
+ "outro": "Joyeux Noël ! Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre V !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 80 % des gens",
+ "accroche_dite": "La dernière question piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "SPÉCIAL NOËL",
+ "questions": [
+  {"q": "Comment appelle-t-on les jours sans école, comme en ce moment à Noël ?", "qd": "Les jours sans école, comme à Noël ?", "answer": "Vacances", "say": "Les vacances !", "level": 0},
+  {"q": "Quel véhicule à quatre roues conduit-on avec un volant ?", "qd": "Véhicule à quatre roues, avec un volant ?", "answer": "Voiture", "say": "La voiture !", "level": 0},
+  {"q": "Quel petit animal sans pattes vit dans la terre du jardin ?", "qd": "Petit animal sans pattes qui vit dans la terre ?", "answer": "Ver", "say": "Le ver de terre !", "level": 0},
+  {"q": "Quelle boisson chaude aux épices boit-on sur les marchés de Noël ?", "qd": "Boisson chaude épicée des marchés de Noël ?", "answer": "Vin chaud", "say": "Le vin chaud !", "level": 1},
+  {"q": "Dans quel sport se renvoie-t-on un ballon avec les mains, au-dessus d'un filet, à six contre six ?", "qd": "Sport de ballon, filet, six contre six ?", "answer": "Volley", "say": "Le volley !", "level": 1},
+  {"q": "Quel massif de l'est de la France est célèbre pour ses forêts de sapins et le ballon d'Alsace ?", "qd": "Massif de l'est, sapins et ballon d'Alsace ?", "answer": "Vosges", "say": "Les Vosges !", "level": 1},
+  {"q": "Quel fleuve de Russie est le plus long d'Europe ?", "qd": "Fleuve russe, le plus long d'Europe ?", "answer": "Volga", "say": "La Volga !", "level": 2},
+  {"q": "Quelles chutes géantes du Zambèze se trouvent entre la Zambie et le Zimbabwe ?", "qd": "Chutes du Zambèze, Zambie-Zimbabwe ?", "answer": "Victoria", "say": "Les chutes Victoria !", "level": 3}
+ ]
+}
