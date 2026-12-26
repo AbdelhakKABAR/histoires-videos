@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 137",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "4", "12", "15", "45", "48"],
+ "options": ["51", "144", "96", "135"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 51",
+ "accroche_pill": "SUITE LOGIQUE N° 137",
+ "accroche_dite": "Suite cent trente-sept : presque tout le monde répond cinquante et un. Et toi ?",
+ "question_dite": "Un, quatre, douze, quinze, quarante-cinq, quarante-huit… Et ensuite ?",
+ "explication": "On alterne +3 puis ×3 : 48 × 3 = 144.",
+ "explication_dite": "Cent quarante-quatre ! On ajoute trois, puis on multiplie par trois, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent trente-huit arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 138 !",
+ "description": "🔢 Suite logique n° 137 : 1, 4, 12, 15, 45, 48… quel nombre ensuite ? Presque tout le monde dit 51. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
