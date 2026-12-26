@@ -1,0 +1,100 @@
+{
+ "title": "Quiz lettre C",
+ "subject": "Lettre C",
+ "banner": "Quiz lettre C",
+ "mode": "lettre",
+ "letter": "C",
+ "icon": "🧠",
+ "symbols": [
+  "C",
+  "A",
+  "B",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "C",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "C",
+  "✧",
+  "★"
+ ],
+ "description": "🔤 Quiz lettre C : toutes les réponses commencent par C ! Du chien au Chili… la dernière piège presque tout le monde. Tu as eu combien ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "intro": "Toutes les réponses commencent par la lettre C !",
+ "intro_speed": 0.9,
+ "accroche": "Presque personne ne trouve la dernière",
+ "accroche_dite": "Presque personne ne trouve la dernière !",
+ "accroche_pill": "QUIZ LETTRE C",
+ "questions": [
+  {
+   "q": "Quel animal, meilleur ami de l'homme, aboie ?",
+   "qd": "Animal qui aboie ?",
+   "answer": "Chien",
+   "say": "Le chien !",
+   "level": 0
+  },
+  {
+   "q": "Quel organe bat dans notre poitrine ?",
+   "qd": "Organe qui bat dans la poitrine ?",
+   "answer": "Cœur",
+   "say": "Le cœur !",
+   "level": 0
+  },
+  {
+   "q": "Quel grand bâtiment avec des tours et des douves habitaient les seigneurs au Moyen Âge ?",
+   "qd": "Demeure des seigneurs, avec des tours ?",
+   "answer": "Château",
+   "say": "Le château fort !",
+   "level": 0
+  },
+  {
+   "q": "Quel pays d'Amérique du Sud, très long et très étroit, a pour capitale Santiago ?",
+   "qd": "Pays long et étroit, capitale Santiago ?",
+   "answer": "Chili",
+   "say": "Le Chili !",
+   "level": 1
+  },
+  {
+   "q": "Quel insecte chante tout l'été sous le soleil de Provence ?",
+   "qd": "Insecte qui chante l'été en Provence ?",
+   "answer": "Cigale",
+   "say": "La cigale !",
+   "level": 1
+  },
+  {
+   "q": "Quel navigateur a atteint l'Amérique en mille quatre cent quatre-vingt-douze ?",
+   "qd": "Navigateur arrivé en Amérique en 1492 ?",
+   "answer": "Colomb",
+   "say": "Christophe Colomb !",
+   "level": 1
+  },
+  {
+   "q": "Quelle mer fermée, entre l'Europe et l'Asie, est la plus grande étendue d'eau intérieure du monde ?",
+   "qd": "Plus grande étendue d'eau fermée du monde ?",
+   "answer": "Caspienne",
+   "say": "La mer Caspienne !",
+   "level": 2
+  },
+  {
+   "q": "Quel peintre d'Aix-en-Provence a peint des pommes et la montagne Sainte-Victoire ?",
+   "qd": "Peintre de la montagne Sainte-Victoire ?",
+   "answer": "Cézanne",
+   "say": "Paul Cézanne !",
+   "level": 3
+  }
+ ],
+ "max_duration": 76
+}

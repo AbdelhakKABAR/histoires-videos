@@ -1494,6 +1494,21 @@
     "Buenos Aires",
     "Béluga"
    ]
+  },
+  {
+   "lettre": "C",
+   "date": "2026-12-26",
+   "fichier": "episode-lettre-c-2026-12-26-20.json",
+   "reponses": [
+    "Chien",
+    "Cœur",
+    "Château",
+    "Chili",
+    "Cigale",
+    "Colomb",
+    "Caspienne",
+    "Cézanne"
+   ]
   }
  ]
 }
