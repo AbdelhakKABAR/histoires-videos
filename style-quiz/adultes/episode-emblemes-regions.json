@@ -1,0 +1,26 @@
+{
+ "title": "L'emblème de chaque région",
+ "subject": "Histoire de France",
+ "banner": "Quiz : l'emblème des régions",
+ "icon": "🛡",
+ "symbols": ["🛡","⚜","🦁","🐬","🦢","🏰","👑","🇫🇷","✨","🗺","🦗","✦","⭐","🐆","🪶","🧭"],
+ "description": "🛡 Quiz France : l'emblème de chaque région ! L'hermine, la cigale… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #testculturegenerale #histoire #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France : l'emblème de chaque région ! L'hermine noire sur fond blanc, c'est le symbole de quelle région ?", "qd": "L'hermine ?", "a": [["","Normandie"],["","Bretagne"],["","Vendée"],["","Picardie"]], "ok": 1, "say": "La Bretagne, avec son drapeau Gwenn ha Du !", "level": 0},
+  {"q": "La cigogne, perchée sur les toits, est l'emblème de quelle région ?", "qd": "La cigogne ?", "a": [["","Alsace"],["","Bourgogne"],["","Auvergne"],["","Savoie"]], "ok": 0, "say": "L'Alsace !", "level": 0},
+  {"q": "La tête de Maure au bandeau blanc est sur le drapeau de quelle région ?", "qd": "La tête de Maure ?", "a": [["","Provence"],["","Pays basque"],["","Corse"],["","Languedoc"]], "ok": 2, "say": "La Corse !", "level": 0},
+  {"q": "La cigale, qui chante tout l'été, est le symbole de quelle région ?", "qd": "La cigale ?", "a": [["","Bretagne"],["","Lorraine"],["","Champagne"],["","Provence"]], "ok": 3, "say": "La Provence !", "level": 1},
+  {"q": "La croix à deux barres, symbole de la France libre, porte le nom de quelle région ?", "qd": "La croix à deux barres ?", "a": [["","Savoie"],["","Lorraine"],["","Bourgogne"],["","Anjou"]], "ok": 1, "say": "La Lorraine : c'est la croix de Lorraine !", "level": 1},
+  {"q": "Le lauburu, la croix aux quatre têtes en virgule, est l'emblème de quel pays de France ?", "qd": "Le lauburu ?", "a": [["","Pays basque"],["","Corse"],["","Bretagne"],["","Alsace"]], "ok": 0, "say": "Le Pays basque !", "level": 1},
+  {"q": "Un dauphin bleu sur fond d'or : c'est le blason de quelle ancienne province ?", "qd": "Le dauphin du blason ?", "a": [["","Provence"],["","Bretagne"],["","Dauphiné"],["","Languedoc"]], "ok": 2, "say": "Le Dauphiné, d'où vient son nom !", "level": 2},
+  {"q": "Deux léopards d'or sur fond rouge : c'est le drapeau de quelle région ?", "qd": "Deux léopards d'or sur rouge ?", "a": [["","Aquitaine"],["","Bourgogne"],["","Picardie"],["","Normandie"]], "ok": 3, "say": "La Normandie ! L'Aquitaine n'a qu'un seul léopard.", "level": 3}
+ ],
+ "bonus": {"q": "Quelle fleur est l'emblème des rois de France ?", "qd": "La fleur emblème des rois de France ?"},
+ "accroche": "Seuls 15 % trouvent le dernier blason",
+ "accroche_dite": "Seulement quinze pour cent des gens trouvent le dernier blason !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
