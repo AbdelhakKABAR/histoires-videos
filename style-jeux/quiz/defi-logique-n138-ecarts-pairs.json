@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 138",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "5", "9", "15", "23"],
+ "options": ["31", "46", "33", "35"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 31",
+ "accroche_pill": "SUITE LOGIQUE N° 138",
+ "accroche_dite": "Suite cent trente-huit : beaucoup répondent trente et un. Et toi ?",
+ "question_dite": "Trois, cinq, neuf, quinze, vingt-trois… Et ensuite ?",
+ "explication": "On ajoute 2, 4, 6, 8, puis 10 : 23 + 10 = 33.",
+ "explication_dite": "Trente-trois ! On ajoute deux, puis quatre, six, huit, et maintenant dix.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent trente-neuf !",
+ "fin_ecrite": "Abonne-toi pour la n° 139 !",
+ "description": "🔢 Suite logique n° 138 : 3, 5, 9, 15, 23… quel nombre ensuite ? Beaucoup répondent 31, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
