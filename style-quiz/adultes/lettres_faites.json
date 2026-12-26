@@ -1479,6 +1479,21 @@
     "Aluminium",
     "Angkor"
    ]
+  },
+  {
+   "lettre": "B",
+   "date": "2026-12-26",
+   "fichier": "episode-lettre-b-2026-12-26-15.json",
+   "reponses": [
+    "Bûche",
+    "Bras",
+    "Blanc",
+    "Bambou",
+    "Bourgogne",
+    "Bob l'éponge",
+    "Buenos Aires",
+    "Béluga"
+   ]
   }
  ]
 }

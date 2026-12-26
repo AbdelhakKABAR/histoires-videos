@@ -1,0 +1,100 @@
+{
+ "title": "Quiz lettre B",
+ "subject": "Lettre B",
+ "banner": "Quiz lettre B",
+ "mode": "lettre",
+ "letter": "B",
+ "icon": "🧠",
+ "symbols": [
+  "B",
+  "A",
+  "C",
+  "?",
+  "!",
+  "★",
+  "✦",
+  "B",
+  "Z",
+  "M",
+  "?",
+  "●",
+  "◆",
+  "B",
+  "✧",
+  "★"
+ ],
+ "description": "🔤 Quiz lettre B : toutes les réponses commencent par B ! De la bûche de Noël au panda… la dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #noel #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre B !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls 2 sur 10 trouvent la dernière",
+ "accroche_dite": "Seulement deux personnes sur dix trouvent la dernière !",
+ "accroche_pill": "NIVEAU EXPERT",
+ "questions": [
+  {
+   "q": "Quel gâteau roulé, en forme de morceau de bois, mange-t-on au dessert de Noël ?",
+   "qd": "Gâteau roulé en forme de bois, à Noël ?",
+   "answer": "Bûche",
+   "say": "La bûche de Noël !",
+   "level": 0
+  },
+  {
+   "q": "Quelle partie du corps se trouve entre l'épaule et la main ?",
+   "qd": "Entre l'épaule et la main ?",
+   "answer": "Bras",
+   "say": "Le bras !",
+   "level": 0
+  },
+  {
+   "q": "De quelle couleur est la neige ?",
+   "qd": "Couleur de la neige ?",
+   "answer": "Blanc",
+   "say": "Blanc !",
+   "level": 0
+  },
+  {
+   "q": "Quelle plante le panda géant mange-t-il presque toute la journée ?",
+   "qd": "Plante que mange le panda ?",
+   "answer": "Bambou",
+   "say": "Le bambou !",
+   "level": 1
+  },
+  {
+   "q": "Quelle région française, dont la ville de Dijon, est célèbre pour ses vins et sa moutarde ?",
+   "qd": "Région de Dijon, des vins et de la moutarde ?",
+   "answer": "Bourgogne",
+   "say": "La Bourgogne !",
+   "level": 1
+  },
+  {
+   "q": "Quel personnage de dessin animé est une éponge jaune qui vit dans un ananas sous la mer ?",
+   "qd": "Éponge jaune qui vit dans un ananas ?",
+   "answer": "Bob l'éponge",
+   "say": "Bob l'éponge !",
+   "level": 1
+  },
+  {
+   "q": "Quelle est la capitale de l'Argentine ?",
+   "qd": "Capitale de l'Argentine ?",
+   "answer": "Buenos Aires",
+   "say": "Buenos Aires !",
+   "level": 2
+  },
+  {
+   "q": "Quelle petite baleine toute blanche vit dans les mers glacées de l'Arctique ?",
+   "qd": "Petite baleine blanche de l'Arctique ?",
+   "answer": "Béluga",
+   "say": "Le béluga, la baleine blanche !",
+   "level": 3
+  }
+ ],
+ "max_duration": 76
+}
