@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 139",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["8", "5", "10", "7", "14", "11"],
+ "options": ["17", "22", "8", "28"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège : répondre 28",
+ "accroche_pill": "SUITE LOGIQUE N° 139",
+ "accroche_dite": "Suite cent trente-neuf : attention, le piège, c'est de répondre vingt-huit !",
+ "question_dite": "Huit, cinq, dix, sept, quatorze, onze… Et ensuite ?",
+ "explication": "On alterne −3 puis ×2 : 11 × 2 = 22.",
+ "explication_dite": "Vingt-deux ! On retire trois, puis on multiplie par deux, encore et encore : onze fois deux, vingt-deux.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent quarante !",
+ "fin_ecrite": "Abonne-toi pour la n° 140 !",
+ "description": "🔢 Suite logique n° 139 : 8, 5, 10, 7, 14, 11… quel nombre ensuite ? Le piège, c'est 28. Tu as trouvé ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
