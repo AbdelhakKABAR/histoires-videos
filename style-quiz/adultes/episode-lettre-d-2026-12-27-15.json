@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre D",
+ "subject": "Lettre D",
+ "banner": "Quiz lettre D",
+ "mode": "lettre",
+ "letter": "D",
+ "icon": "🧠",
+ "symbols": ["D","A","B","E","?","!","★","✦","D","Z","M","?","●","◆","D","✧"],
+ "description": "🔤 Quiz lettre D : toutes les réponses commencent par D ! Du dentifrice aux Dalton… la dernière fait douter presque tout le monde. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Dis-moi ton score en commentaire, et abonne-toi pour la prochaine lettre !",
+ "questions": [
+  {"q": "Quelle pâte met-on sur la brosse à dents ?", "qd": "Pâte qu'on met sur la brosse à dents ?", "answer": "Dentifrice", "say": "Le dentifrice !", "level": 0},
+  {"q": "Quelle partie du corps se trouve à l'opposé du ventre ?", "qd": "Partie du corps opposée au ventre ?", "answer": "Dos", "say": "Le dos !", "level": 0},
+  {"q": "Quel personnage rouge a des cornes et une fourche ?", "qd": "Personnage rouge à cornes et fourche ?", "answer": "Diable", "say": "Le diable !", "level": 0},
+  {"q": "Comment s'appellent les quatre frères bandits dans Lucky Luke ?", "qd": "Les 4 frères bandits de Lucky Luke ?", "answer": "Dalton", "say": "Les Dalton !", "level": 1},
+  {"q": "Quel célèbre parc d'attractions se trouve à Marne-la-Vallée, près de Paris ?", "qd": "Parc d'attractions de Marne-la-Vallée ?", "answer": "Disneyland", "say": "Disneyland !", "level": 1},
+  {"q": "À quel jeu joue-t-on sur un damier avec des pions noirs et blancs ?", "qd": "Jeu du damier aux pions noirs et blancs ?", "answer": "Dames", "say": "Le jeu de dames !", "level": 1},
+  {"q": "Quelle Tortue Ninja porte un bandeau violet ?", "qd": "Tortue Ninja au bandeau violet ?", "answer": "Donatello", "say": "Donatello !", "level": 2},
+  {"q": "Quel massif du nord de l'Italie est célèbre pour ses sommets qui deviennent roses au coucher du soleil ?", "qd": "Massif italien aux sommets roses le soir ?", "answer": "Dolomites", "say": "Les Dolomites !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre D !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 20 trouve tout",
+ "accroche_dite": "Seulement une personne sur vingt trouve tout !",
+ "accroche_pill": "QUIZ LETTRE D"
+}
