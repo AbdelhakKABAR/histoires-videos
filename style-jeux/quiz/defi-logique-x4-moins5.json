@@ -1,0 +1,30 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 141",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "8",
+  "3",
+  "12",
+  "7",
+  "28"
+ ],
+ "options": [
+  "32",
+  "112",
+  "23",
+  "21"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Le piège : répondre 112",
+ "accroche_pill": "SUITE LOGIQUE N° 141",
+ "accroche_dite": "Suite cent quarante et un : le piège, c'est de répondre cent douze !",
+ "question_dite": "Deux, huit, trois, douze, sept, vingt-huit… Quel nombre vient ensuite ?",
+ "explication": "On alterne ×4 puis −5 : 28 − 5 = 23.",
+ "explication_dite": "Vingt-trois ! On multiplie par quatre, puis on retire cinq : vingt-huit moins cinq, vingt-trois.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent quarante-deux !",
+ "fin_ecrite": "Abonne-toi pour la n° 142 !",
+ "description": "🔢 Suite logique n° 141 : 2, 8, 3, 12, 7, 28… quel nombre ensuite ? Le piège, c'est 112. Tu as trouvé ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
