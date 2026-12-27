@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 140",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["7", "14", "8", "16", "10", "20"],
+ "options": ["26", "14", "40", "12"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 40. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 140",
+ "accroche_dite": "Suite numéro cent quarante : beaucoup répondent quarante. Et toi ?",
+ "question_dite": "Sept, quatorze, huit, seize, dix, vingt… Quel nombre vient ensuite ?",
+ "explication": "On alterne ×2 puis −6 : 20 − 6 = 14.",
+ "explication_dite": "Quatorze ! On multiplie par deux, puis on retire six, chacun son tour : vingt moins six, quatorze.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent quarante et un arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 141 !",
+ "description": "🔢 Suite logique n° 140 : 7, 14, 8, 16, 10, 20… quel nombre ensuite ? Beaucoup répondent 40. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
