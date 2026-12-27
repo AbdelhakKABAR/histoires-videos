@@ -1,0 +1,30 @@
+{
+ "title": "Quiz lettre H",
+ "subject": "Lettre H",
+ "banner": "Quiz lettre H",
+ "mode": "lettre",
+ "letter": "H",
+ "icon": "🧠",
+ "symbols": ["H","A","B","?","!","★","✦","H","Z","M","?","●","◆","H","✧","★"],
+ "description": "🔤 Quiz lettre H : toutes les réponses commencent par H ! De l'heure à Hawaï… la dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "intro": "Toutes les réponses commencent par la lettre H !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 personnes sur 4",
+ "accroche_dite": "La dernière question piège trois personnes sur quatre !",
+ "accroche_pill": "QUIZ LETTRE H",
+ "questions": [
+  {"q": "Comment appelle-t-on une durée de soixante minutes ?", "qd": "Durée de 60 minutes ?", "answer": "Heure", "say": "Une heure !", "level": 0},
+  {"q": "Quel coquillage, qu'on mange souvent à Noël, peut fabriquer une perle ?", "qd": "Coquillage de Noël qui fait des perles ?", "answer": "Huître", "say": "L'huître !", "level": 0},
+  {"q": "Selon le proverbe, quel oiseau ne fait pas le printemps à lui seul ?", "qd": "Oiseau qui ne fait pas le printemps ?", "answer": "Hirondelle", "say": "L'hirondelle !", "level": 0},
+  {"q": "Quel archipel du Pacifique, célèbre pour le surf, est un État américain ?", "qd": "Archipel du surf, État américain ?", "answer": "Hawaï", "say": "Hawaï !", "level": 1},
+  {"q": "Quel super-héros Marvel devient un géant vert quand il se met en colère ?", "qd": "Super-héros qui devient un géant vert ?", "answer": "Hulk", "say": "Hulk !", "level": 1},
+  {"q": "Quelle danse guerrière maorie les All Blacks font-ils avant leurs matchs de rugby ?", "qd": "Danse des All Blacks avant le match ?", "answer": "Haka", "say": "Le haka !", "level": 1},
+  {"q": "Quel gaz, le plus léger de l'univers, compose l'essentiel du Soleil ?", "qd": "Gaz le plus léger, qui compose le Soleil ?", "answer": "Hydrogène", "say": "L'hydrogène !", "level": 2},
+  {"q": "Quel artiste japonais a créé l'estampe La Grande Vague de Kanagawa ?", "qd": "Artiste de « La Grande Vague » ?", "answer": "Hokusai", "say": "Hokusai !", "level": 3}
+ ],
+ "max_duration": 76
+}
