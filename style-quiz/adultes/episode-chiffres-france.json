@@ -1,0 +1,26 @@
+{
+ "title": "Les chiffres de la France",
+ "subject": "Culture française",
+ "banner": "Quiz : les chiffres de la France",
+ "icon": "🔢",
+ "symbols": ["🔢","🇫🇷","🗼","⭐","🥖","🚴","🗺","✨","🏛","📅","🧀","✦","🏆","🍷","⚜","🧭"],
+ "description": "🔢 Quiz France : les chiffres que tout Français devrait connaître ! Les arrondissements de Paris, les étoiles Michelin… Ton score ? Et la question bonus ? 👇 #quiz #apprendresurtiktok #chiffres #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France : les chiffres de la France ! Combien d'arrondissements compte Paris ?", "qd": "Les arrondissements de Paris ?", "a": [["","12"],["","16"],["","20"],["","24"]], "ok": 2, "say": "Vingt arrondissements !", "level": 0},
+  {"q": "Le mandat du président de la République dure combien d'années ?", "qd": "La durée du mandat présidentiel ?", "a": [["","5 ans"],["","4 ans"],["","6 ans"],["","7 ans"]], "ok": 0, "say": "Cinq ans, depuis l'an deux mille !", "level": 0},
+  {"q": "L'Hexagone, surnom de la France, est une figure à combien de côtés ?", "qd": "Les côtés de l'Hexagone ?", "a": [["","5"],["","8"],["","4"],["","6"]], "ok": 3, "say": "Six côtés !", "level": 0},
+  {"q": "Combien d'étoiles au maximum un restaurant peut-il avoir dans le guide Michelin ?", "qd": "Le maximum d'étoiles Michelin ?", "a": [["","2"],["","3"],["","4"],["","5"]], "ok": 1, "say": "Trois étoiles !", "level": 1},
+  {"q": "Combien d'étapes compte le Tour de France ?", "qd": "Les étapes du Tour de France ?", "a": [["","18"],["","24"],["","21"],["","30"]], "ok": 2, "say": "Vingt et une étapes !", "level": 1},
+  {"q": "Combien de régions compte la France métropolitaine depuis 2016 ?", "qd": "Les régions de métropole ?", "a": [["","13"],["","12"],["","18"],["","22"]], "ok": 0, "say": "Treize régions !", "level": 1},
+  {"q": "Combien de départements compte la France au total, outre-mer compris ?", "qd": "Les départements, outre-mer compris ?", "a": [["","95"],["","96"],["","110"],["","101"]], "ok": 3, "say": "Cent un départements !", "level": 2},
+  {"q": "Combien de pays ont une frontière terrestre avec la France métropolitaine ?", "qd": "Les pays voisins de la métropole ?", "a": [["","6"],["","7"],["","8"],["","9"]], "ok": 2, "say": "Huit ! Sans oublier Monaco et Andorre.", "level": 3}
+ ],
+ "bonus": {"q": "En quelle année la France a-t-elle gagné sa première Coupe du monde de football ?", "qd": "L'année de la 1re Coupe du monde de la France ?"},
+ "accroche": "Seuls 20 % trouvent le dernier chiffre",
+ "accroche_dite": "Seulement vingt pour cent des gens trouvent le dernier chiffre !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
