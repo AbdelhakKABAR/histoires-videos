@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 142",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["30", "36", "18", "24", "12", "18"],
+ "options": ["24", "12", "9", "36"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 24",
+ "accroche_pill": "SUITE LOGIQUE N° 142",
+ "accroche_dite": "Suite numéro cent quarante-deux : presque tout le monde répond vingt-quatre. Et toi ?",
+ "question_dite": "Trente, trente-six, dix-huit, vingt-quatre, douze, dix-huit… Quel nombre vient ensuite ?",
+ "explication": "On alterne +6 puis ÷2 : 18 ÷ 2 = 9.",
+ "explication_dite": "Neuf ! On ajoute six, puis on divise par deux, chacun son tour : dix-huit divisé par deux, neuf.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent quarante-trois arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 143 !",
+ "description": "🔢 Suite logique n° 142 : 30, 36, 18, 24, 12, 18… quel nombre ensuite ? Presque tout le monde dit 24. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
