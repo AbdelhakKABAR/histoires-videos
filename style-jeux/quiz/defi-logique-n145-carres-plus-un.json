@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 145",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "2",
+  "5",
+  "10",
+  "17",
+  "26"
+ ],
+ "options": [
+  "36",
+  "35",
+  "42",
+  "37"
+ ],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 36. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 145",
+ "accroche_dite": "Suite numéro cent quarante-cinq : beaucoup répondent trente-six. Et toi ?",
+ "question_dite": "Deux, cinq, dix, dix-sept, vingt-six… Quel nombre vient ensuite ?",
+ "explication": "Les carrés plus 1 : 1²+1, 2²+1… 6²+1 = 37 (écarts 3, 5, 7, 9, 11).",
+ "explication_dite": "Trente-sept ! Ce sont les carrés plus un : six fois six, trente-six, plus un, trente-sept.",
+ "fin": "Trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent quarante-six !",
+ "fin_ecrite": "Abonne-toi pour la n° 146 !",
+ "description": "🔢 Suite logique n° 145 : 2, 5, 10, 17, 26… quel nombre ensuite ? Beaucoup répondent 36. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
