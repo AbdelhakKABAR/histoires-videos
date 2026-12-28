@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 144",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "1", "4", "2", "8", "6"],
+ "options": ["12", "24", "4", "16"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 12",
+ "accroche_pill": "SUITE LOGIQUE N° 144",
+ "accroche_dite": "Suite numéro cent quarante-quatre : beaucoup répondent douze. Et toi ?",
+ "question_dite": "Trois, un, quatre, deux, huit, six… Quel nombre vient ensuite ?",
+ "explication": "On alterne −2 puis ×4 : 6 × 4 = 24.",
+ "explication_dite": "Vingt-quatre ! On retire deux, puis on multiplie par quatre, chacun son tour : six fois quatre, vingt-quatre.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent quarante-cinq arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 145 !",
+ "description": "🔢 Suite logique n° 144 : 3, 1, 4, 2, 8, 6… quel nombre ensuite ? Beaucoup répondent 12. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
