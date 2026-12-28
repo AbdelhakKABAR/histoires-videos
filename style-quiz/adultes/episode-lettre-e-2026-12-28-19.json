@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre E",
+ "subject": "Lettre E",
+ "banner": "Quiz lettre E",
+ "mode": "lettre",
+ "letter": "E",
+ "icon": "🧠",
+ "symbols": ["E","A","B","C","?","!","★","✦","E","Z","M","?","●","◆","E","✧"],
+ "description": "🔤 Quiz lettre E : toutes les réponses commencent par E ! De l'évier à l'érable… la dernière piège presque tout le monde. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Dans la cuisine, où lave-t-on la vaisselle sous le robinet ?", "qd": "Où lave-t-on la vaisselle dans la cuisine ?", "answer": "Évier", "say": "L'évier !", "level": 0},
+  {"q": "Atchoum ! Comment appelle-t-on ce bruit quand le nez chatouille ?", "qd": "Atchoum ! Comment ça s'appelle ?", "answer": "Éternuement", "say": "Un éternuement !", "level": 0},
+  {"q": "Quel objet pliant agite-t-on devant son visage pour se rafraîchir ?", "qd": "Objet qu'on agite pour se rafraîchir ?", "answer": "Éventail", "say": "L'éventail !", "level": 0},
+  {"q": "La feuille de quel arbre est dessinée sur le drapeau du Canada ?", "qd": "Arbre dont la feuille est sur le drapeau du Canada ?", "answer": "Érable", "say": "L'érable !", "level": 1},
+  {"q": "Comment s'appelle la danseuse dont Quasimodo est amoureux ?", "qd": "La danseuse aimée de Quasimodo ?", "answer": "Esmeralda", "say": "Esmeralda !", "level": 1},
+  {"q": "Quel grand concours de chansons européen ABBA a-t-il gagné en 1974 ?", "qd": "Concours de chansons gagné par ABBA en 1974 ?", "answer": "Eurovision", "say": "L'Eurovision !", "level": 1},
+  {"q": "Quel sport olympique se pratique avec un fleuret, une épée ou un sabre ?", "qd": "Sport avec fleuret, épée ou sabre ?", "answer": "Escrime", "say": "L'escrime !", "level": 2},
+  {"q": "Quel dieu grec de l'amour tire des flèches dans les cœurs ?", "qd": "Dieu grec de l'amour, avec ses flèches ?", "answer": "Éros", "say": "Éros !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre E !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège presque tout le monde",
+ "accroche_dite": "La dernière question piège presque tout le monde !",
+ "accroche_pill": "QUIZ LETTRE E"
+}
