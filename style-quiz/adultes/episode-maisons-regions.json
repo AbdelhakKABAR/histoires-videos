@@ -1,0 +1,243 @@
+{
+ "title": "La région de chaque maison traditionnelle",
+ "subject": "Architecture",
+ "banner": "Quiz : les maisons de France",
+ "icon": "🏡",
+ "symbols": [
+  "🏡",
+  "🇫🇷",
+  "🏠",
+  "🗼",
+  "🧱",
+  "⛰",
+  "🌿",
+  "✨",
+  "🪵",
+  "🏘",
+  "⭐",
+  "🗺",
+  "✦",
+  "🌾",
+  "⚜",
+  "🧭"
+ ],
+ "description": "🏡 Quiz France : la région de chaque maison traditionnelle ! Le chalet, la longère… Ton score ? Et la question bonus ? 👇 #quiz #testculturegenerale #architecture #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Ton score en commentaire, et abonne-toi !",
+ "questions": [
+  {
+   "q": "Quiz France ! Le chalet en bois, c'est quelle région ?",
+   "qd": "Le chalet en bois ?",
+   "a": [
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Savoie"
+    ],
+    [
+     "",
+     "Provence"
+    ],
+    [
+     "",
+     "Normandie"
+    ]
+   ],
+   "ok": 1,
+   "say": "La Savoie, dans les Alpes !",
+   "level": 0
+  },
+  {
+   "q": "Le mas aux tuiles rondes, c'est quelle région ?",
+   "qd": "Le mas ?",
+   "a": [
+    [
+     "",
+     "Alsace"
+    ],
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Picardie"
+    ],
+    [
+     "",
+     "Provence"
+    ]
+   ],
+   "ok": 3,
+   "say": "La Provence !",
+   "level": 0
+  },
+  {
+   "q": "Les colombages de Colmar, c'est quelle région ?",
+   "qd": "Les colombages de Colmar ?",
+   "a": [
+    [
+     "",
+     "Alsace"
+    ],
+    [
+     "",
+     "Corse"
+    ],
+    [
+     "",
+     "Provence"
+    ],
+    [
+     "",
+     "Landes"
+    ]
+   ],
+   "ok": 0,
+   "say": "L'Alsace !",
+   "level": 0
+  },
+  {
+   "q": "La longère en granit, c'est quelle région ?",
+   "qd": "La longère en granit ?",
+   "a": [
+    [
+     "",
+     "Provence"
+    ],
+    [
+     "",
+     "Alsace"
+    ],
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Corse"
+    ]
+   ],
+   "ok": 2,
+   "say": "La Bretagne !",
+   "level": 1
+  },
+  {
+   "q": "Les maisons d'Espelette, c'est quelle région ?",
+   "qd": "Les maisons d'Espelette ?",
+   "a": [
+    [
+     "",
+     "Alsace"
+    ],
+    [
+     "",
+     "Pays basque"
+    ],
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Normandie"
+    ]
+   ],
+   "ok": 1,
+   "say": "Le Pays basque !",
+   "level": 1
+  },
+  {
+   "q": "Les corons de mineurs, c'est quelle région ?",
+   "qd": "Les corons en brique ?",
+   "a": [
+    [
+     "",
+     "Provence"
+    ],
+    [
+     "",
+     "Corse"
+    ],
+    [
+     "",
+     "Savoie"
+    ],
+    [
+     "",
+     "Nord"
+    ]
+   ],
+   "ok": 3,
+   "say": "Le Nord, le pays minier !",
+   "level": 1
+  },
+  {
+   "q": "Le buron, cabane de berger, c'est quelle région ?",
+   "qd": "Le buron du berger ?",
+   "a": [
+    [
+     "",
+     "Auvergne"
+    ],
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Alsace"
+    ],
+    [
+     "",
+     "Picardie"
+    ]
+   ],
+   "ok": 0,
+   "say": "L'Auvergne !",
+   "level": 2
+  },
+  {
+   "q": "Les maisons troglodytes de Saumur, c'est quelle région ?",
+   "qd": "Les troglodytes de Saumur ?",
+   "a": [
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Alsace"
+    ],
+    [
+     "",
+     "Val de Loire"
+    ],
+    [
+     "",
+     "Normandie"
+    ]
+   ],
+   "ok": 2,
+   "say": "Le Val de Loire !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Dans quelle région se trouve le village des Bories, à Gordes ?",
+  "qd": "La région du village des Bories, à Gordes ?"
+ },
+ "accroche": "80 % ratent la dernière maison",
+ "accroche_dite": "Quatre-vingts pour cent ratent la dernière maison !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
