@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre I",
+ "subject": "Lettre I",
+ "banner": "Quiz lettre I",
+ "mode": "lettre",
+ "letter": "I",
+ "icon": "🧠",
+ "symbols": ["I","A","B","E","?","!","★","✦","I","Z","M","?","●","◆","I","✧"],
+ "description": "🔤 Quiz lettre I : toutes les réponses commencent par I ! D'Iron Man à Iznogoud… la dernière fait douter presque tout le monde. Ton score ? 👇 #quizlettre #apprendresurtiktok #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel super-héros de Marvel porte une armure rouge et or ?", "qd": "Super-héros à l'armure rouge et or ?", "answer": "Iron Man", "say": "Iron Man !", "level": 0},
+  {"q": "Quand une rivière déborde et recouvre les terres, comment appelle-t-on ça ?", "qd": "Quand une rivière déborde sur les terres ?", "answer": "Inondation", "say": "Une inondation !", "level": 0},
+  {"q": "Quel inspecteur de dessin animé sort des gadgets de son chapeau ?", "qd": "Inspecteur aux gadgets dans le chapeau ?", "answer": "Inspecteur Gadget", "say": "L'inspecteur Gadget !", "level": 0},
+  {"q": "Quel grand vizir de bande dessinée veut devenir calife à la place du calife ?", "qd": "Vizir qui veut être calife à la place du calife ?", "answer": "Iznogoud", "say": "Iznogoud !", "level": 1},
+  {"q": "Comment appelle-t-on le chemin à suivre que calcule un GPS ?", "qd": "Chemin à suivre calculé par le GPS ?", "answer": "Itinéraire", "say": "L'itinéraire !", "level": 1},
+  {"q": "Quelle invention de Gutenberg a permis de reproduire les livres en grand nombre ?", "qd": "Invention de Gutenberg pour les livres ?", "answer": "Imprimerie", "say": "L'imprimerie !", "level": 1},
+  {"q": "Quel mouvement de peinture réunit Monet, Renoir et Degas ?", "qd": "Mouvement de Monet, Renoir et Degas ?", "answer": "Impressionnisme", "say": "L'impressionnisme !", "level": 2},
+  {"q": "Comment s'appelle la péninsule où se trouvent l'Espagne et le Portugal ?", "qd": "Péninsule de l'Espagne et du Portugal ?", "answer": "Ibérique", "say": "La péninsule Ibérique !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre I !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls 10 % trouvent la dernière",
+ "accroche_dite": "Seulement dix pour cent des gens trouvent la dernière !",
+ "accroche_pill": "QUIZ LETTRE I"
+}
