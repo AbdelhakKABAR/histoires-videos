@@ -1,0 +1,26 @@
+{
+ "title": "Le prénom de chaque grand Français",
+ "subject": "Personnalités",
+ "banner": "Quiz : les prénoms célèbres",
+ "icon": "🇫🇷",
+ "symbols": ["🇫🇷","✒️","🎨","🎤","📚","🔬","⭐","🏛","✨","🎭","🗼","⚜","✦","🖋","🌟","🧭"],
+ "description": "🇫🇷 Quiz France : le prénom de chaque grand Français ! Hugo, Verne… Tu les connais tous ? Ton score ? Et la question bonus ? 👇 #quiz #quizz #histoire #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France ! Quel est le prénom de Hugo, l'auteur des Misérables ?", "qd": "Le prénom de Hugo ?", "a": [["","Victor"],["","Alexandre"],["","Émile"],["","Gustave"]], "ok": 0, "say": "Victor ! Victor Hugo.", "level": 0},
+  {"q": "Quel est le prénom de la chanteuse Piaf ?", "qd": "Le prénom de Piaf ?", "a": [["","Marie"],["","Édith"],["","Lucie"],["","Jeanne"]], "ok": 1, "say": "Édith ! Édith Piaf.", "level": 0},
+  {"q": "Quel est le prénom de Pasteur, l'inventeur du vaccin contre la rage ?", "qd": "Le prénom de Pasteur ?", "a": [["","Pierre"],["","Henri"],["","Louis"],["","Jean"]], "ok": 2, "say": "Louis ! Louis Pasteur.", "level": 0},
+  {"q": "Quel est le prénom de Verne, l'auteur du Tour du monde en quatre-vingts jours ?", "qd": "Le prénom de Verne ?", "a": [["","Gustave"],["","Paul"],["","Marcel"],["","Jules"]], "ok": 3, "say": "Jules ! Jules Verne.", "level": 1},
+  {"q": "Quel est le prénom du peintre Monet, celui des Nymphéas ?", "qd": "Le prénom de Monet ?", "a": [["","Claude"],["","Édouard"],["","Auguste"],["","Pierre"]], "ok": 0, "say": "Claude ! Claude Monet.", "level": 1},
+  {"q": "Quel est le prénom du général de Gaulle ?", "qd": "Le prénom de de Gaulle ?", "a": [["","François"],["","Charles"],["","Georges"],["","Philippe"]], "ok": 1, "say": "Charles ! Charles de Gaulle.", "level": 1},
+  {"q": "Molière est un surnom. Quel était son vrai prénom ?", "qd": "Le vrai prénom de Molière ?", "a": [["","Pierre"],["","François"],["","Jean-Baptiste"],["","Nicolas"]], "ok": 2, "say": "Jean-Baptiste ! Jean-Baptiste Poquelin.", "level": 2},
+  {"q": "Coco Chanel est un surnom. Quel était son vrai prénom ?", "qd": "Le vrai prénom de Coco Chanel ?", "a": [["","Colette"],["","Simone"],["","Madeleine"],["","Gabrielle"]], "ok": 3, "say": "Gabrielle ! Gabrielle Chanel.", "level": 3}
+ ],
+ "bonus": {"q": "Quel est le prénom de Zola, l'auteur de Germinal ?", "qd": "Le prénom de Zola, l'auteur de Germinal ?"},
+ "accroche": "9 sur 10 ratent le dernier prénom",
+ "accroche_dite": "Neuf personnes sur dix ratent le dernier prénom !",
+ "accroche_pill": "SPÉCIAL FRANCE"
+}
