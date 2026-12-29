@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 147",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "7", "19", "43", "91"],
+ "options": ["182", "187", "139", "185"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 182. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 147",
+ "accroche_dite": "Suite numéro cent quarante-sept : beaucoup répondent cent quatre-vingt-deux. Et toi ?",
+ "question_dite": "Un, sept, dix-neuf, quarante-trois, quatre-vingt-onze… Quel nombre vient ensuite ?",
+ "explication": "On double puis on ajoute 5 : 91 × 2 = 182, plus 5 = 187 (écarts 6, 12, 24, 48, 96).",
+ "explication_dite": "Cent quatre-vingt-sept ! On double et on ajoute cinq : cent quatre-vingt-deux plus cinq.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent quarante-huit !",
+ "fin_ecrite": "Abonne-toi pour la n° 148 !",
+ "description": "🔢 Suite logique n° 147 : 1, 7, 19, 43, 91… quel nombre ensuite ? Beaucoup répondent 182. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
