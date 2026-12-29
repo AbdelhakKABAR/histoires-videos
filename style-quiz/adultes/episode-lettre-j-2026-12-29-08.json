@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre J",
+ "subject": "Lettre J",
+ "banner": "Quiz lettre J",
+ "mode": "lettre",
+ "letter": "J",
+ "icon": "🧠",
+ "symbols": ["J","A","B","C","?","!","★","✦","J","Z","M","?","●","◆","J","✧"],
+ "description": "🔤 Quiz lettre J : toutes les réponses commencent par J ! Du pantalon en toile à la souris de Tom… seul 1 sur 20 trouve la dernière. Ton score ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Comment s'appelle le pantalon en toile bleue qu'on porte tous les jours ?", "qd": "Le pantalon en toile bleue du quotidien ?", "answer": "Jean", "say": "Le jean !", "level": 0},
+  {"q": "Quelle carte avec un bouffon peut remplacer n'importe quelle autre carte ?", "qd": "La carte avec un bouffon qui remplace tout ?", "answer": "Joker", "say": "Le joker !", "level": 0},
+  {"q": "Quelle grande compétition sportive a pour symbole cinq anneaux ?", "qd": "Compétition dont le symbole est cinq anneaux ?", "answer": "Jeux olympiques", "say": "Les Jeux olympiques !", "level": 0},
+  {"q": "Dans le dessin animé, comment s'appelle la souris que le chat Tom poursuit ?", "qd": "La souris poursuivie par le chat Tom ?", "answer": "Jerry", "say": "Jerry !", "level": 1},
+  {"q": "Quel film de Steven Spielberg de 1993 fait revivre les dinosaures ?", "qd": "Film de Spielberg (1993) avec des dinosaures ?", "answer": "Jurassic Park", "say": "Jurassic Park !", "level": 1},
+  {"q": "Quel était le prénom de la première épouse de Napoléon ?", "qd": "Prénom de la première épouse de Napoléon ?", "answer": "Joséphine", "say": "Joséphine !", "level": 1},
+  {"q": "Quelle pierre verte, très précieuse en Chine, sert à sculpter des bijoux ?", "qd": "Pierre verte très précieuse en Chine ?", "answer": "Jade", "say": "Le jade !", "level": 2},
+  {"q": "Comment s'appelle la grande péninsule qui forme la partie continentale du Danemark ?", "qd": "Péninsule continentale du Danemark ?", "answer": "Jutland", "say": "Le Jutland !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre J !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 20 trouve la dernière",
+ "accroche_dite": "Seule une personne sur vingt trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE J"
+}
