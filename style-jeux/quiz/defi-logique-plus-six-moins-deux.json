@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 148",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "9", "7", "13", "11", "17"],
+ "options": ["15", "23", "21", "19"],
+ "ok": 0,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "9 sur 10 tombent dans le piège",
+ "accroche_pill": "SUITE LOGIQUE N° 148",
+ "accroche_dite": "Suite numéro cent quarante-huit : neuf personnes sur dix tombent dans le piège !",
+ "question_dite": "Trois, neuf, sept, treize, onze, dix-sept… Quel nombre vient ensuite ?",
+ "explication": "Alternance +6 puis −2 : 17 − 2 = 15 (pas 23, ce n'est pas le tour du +6).",
+ "explication_dite": "Quinze ! On ajoute six, puis on retire deux, à tour de rôle : dix-sept moins deux, quinze.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent quarante-neuf !",
+ "fin_ecrite": "Abonne-toi pour la n° 149 !",
+ "description": "🔢 Suite logique n° 148 : 3, 9, 7, 13, 11, 17… quel nombre ensuite ? 9 sur 10 tombent dans le piège. Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
