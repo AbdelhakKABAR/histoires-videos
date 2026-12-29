@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre F",
+ "subject": "Lettre F",
+ "banner": "Quiz lettre F",
+ "mode": "lettre",
+ "letter": "F",
+ "icon": "🧠",
+ "symbols": ["F","A","B","C","?","!","★","✦","F","Z","M","?","●","◆","F","✧"],
+ "description": "🔤 Quiz lettre F : toutes les réponses commencent par F ! De la farine à la framboise… la dernière piège 9 personnes sur 10. Ton score ? 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quelle poudre blanche, faite avec du blé, sert à faire le pain ?", "qd": "Poudre de blé qui sert à faire le pain ?", "answer": "Farine", "say": "La farine !", "level": 0},
+  {"q": "Quelle créature magique, avec une baguette, est la marraine de Cendrillon ?", "qd": "Marraine magique de Cendrillon ?", "answer": "Fée", "say": "La fée !", "level": 0},
+  {"q": "Quelle marque de voitures italiennes a pour logo un cheval cabré ?", "qd": "Voitures italiennes au cheval cabré ?", "answer": "Ferrari", "say": "Ferrari !", "level": 0},
+  {"q": "Quel petit fruit rouge, creux à l'intérieur, pousse sur un arbuste piquant ?", "qd": "Petit fruit rouge, creux à l'intérieur ?", "answer": "Framboise", "say": "La framboise !", "level": 1},
+  {"q": "Comment appelle-t-on l'homme qui s'allonge sur une planche à clous ?", "qd": "Il s'allonge sur une planche à clous ?", "answer": "Fakir", "say": "Le fakir !", "level": 1},
+  {"q": "Quelle grosse guêpe, dont une espèce asiatique envahit la France, s'attaque aux abeilles ?", "qd": "Grosse guêpe qui s'attaque aux abeilles ?", "answer": "Frelon", "say": "Le frelon !", "level": 1},
+  {"q": "Comment s'appelle la région du nord de la Belgique où l'on parle néerlandais ?", "qd": "Région néerlandophone du nord de la Belgique ?", "answer": "Flandre", "say": "La Flandre !", "level": 2},
+  {"q": "Quel peintre français, né à Grasse, a peint le tableau La Balançoire ?", "qd": "Peintre de La Balançoire, né à Grasse ?", "answer": "Fragonard", "say": "Fragonard !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre F !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 9 personnes sur 10",
+ "accroche_dite": "La dernière question piège neuf personnes sur dix !",
+ "accroche_pill": "QUIZ LETTRE F"
+}
