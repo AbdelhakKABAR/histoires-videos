@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 146",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "4",
+  "7",
+  "13",
+  "25",
+  "49"
+ ],
+ "options": [
+  "98",
+  "73",
+  "97",
+  "95"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Presque tout le monde dit 98…",
+ "accroche_pill": "SUITE LOGIQUE N° 146",
+ "accroche_dite": "Suite cent quarante-six : presque tout le monde dit quatre-vingt-dix-huit !",
+ "question_dite": "Quatre, sept, treize, vingt-cinq, quarante-neuf… Quel nombre vient ensuite ?",
+ "explication": "On double puis on retire 1 : 49 × 2 = 98, moins 1 = 97 (écarts 3, 6, 12, 24, 48).",
+ "explication_dite": "Quatre-vingt-dix-sept ! On double et on retire un : quatre-vingt-dix-huit moins un.",
+ "fin": "Trouvé ? Abonne-toi pour la suite cent quarante-sept !",
+ "fin_ecrite": "Abonne-toi pour la n° 147 !",
+ "description": "🔢 Suite logique n° 146 : 4, 7, 13, 25, 49… quel nombre ensuite ? Presque tout le monde dit 98. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
