@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre L",
+ "subject": "Lettre L",
+ "banner": "Quiz lettre L",
+ "mode": "lettre",
+ "letter": "L",
+ "icon": "🧠",
+ "symbols": ["L","A","B","C","?","!","★","✦","L","Z","M","?","●","◆","L","✧"],
+ "description": "🔤 Quiz lettre L : toutes les réponses commencent par L ! Du lièvre à la Joconde… la dernière piège 3 personnes sur 4. Ton score ? 👇 #quizlettre #quizz #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Dans la fable de La Fontaine, quel animal perd la course contre la tortue ?", "qd": "Il perd la course contre la tortue ?", "answer": "Lièvre", "say": "Le lièvre !", "level": 0},
+  {"q": "Quel animal sans coquille, cousin de l'escargot, dévore les salades du jardin ?", "qd": "Cousin de l'escargot, sans coquille ?", "answer": "Limace", "say": "La limace !", "level": 0},
+  {"q": "Quel insecte aux quatre ailes transparentes vole au-dessus des étangs ?", "qd": "Insecte aux 4 ailes qui vole sur les étangs ?", "answer": "Libellule", "say": "La libellule !", "level": 0},
+  {"q": "Quel est le prénom du peintre de la Joconde ?", "qd": "Prénom du peintre de la Joconde ?", "answer": "Léonard", "say": "Léonard de Vinci !", "level": 1},
+  {"q": "Quelle corde à nœud coulant les cow-boys lancent-ils pour attraper le bétail ?", "qd": "Corde des cow-boys pour attraper le bétail ?", "answer": "Lasso", "say": "Le lasso !", "level": 1},
+  {"q": "Quelle grotte de Dordogne est célèbre pour ses peintures préhistoriques ?", "qd": "Grotte aux peintures préhistoriques, en Dordogne ?", "answer": "Lascaux", "say": "Lascaux !", "level": 1},
+  {"q": "Quel pays balte a pour capitale Riga ?", "qd": "Pays balte dont la capitale est Riga ?", "answer": "Lettonie", "say": "La Lettonie !", "level": 2},
+  {"q": "Quel pays d'Asie du Sud-Est a pour capitale Vientiane ?", "qd": "Pays dont la capitale est Vientiane ?", "answer": "Laos", "say": "Le Laos !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre L !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 personnes sur 4",
+ "accroche_dite": "La dernière question piège trois personnes sur quatre !",
+ "accroche_pill": "QUIZ LETTRE L"
+}
