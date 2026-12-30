@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 150",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["5", "2", "6", "3", "9", "6"],
+ "options": ["3", "12", "18", "27"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 3. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 150",
+ "accroche_dite": "Suite numéro cent cinquante : beaucoup répondent trois. Et toi ?",
+ "question_dite": "Cinq, deux, six, trois, neuf, six… Quel nombre vient ensuite ?",
+ "explication": "Alternance −3 puis ×3 : 6 × 3 = 18 (pas 3, ce n'est pas le tour du −3).",
+ "explication_dite": "Dix-huit ! On retire trois, puis on multiplie par trois, à tour de rôle : six fois trois, dix-huit.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent cinquante et un !",
+ "fin_ecrite": "Abonne-toi pour la n° 151 !",
+ "description": "🔢 Suite logique n° 150 : 5, 2, 6, 3, 9, 6… quel nombre ensuite ? Beaucoup répondent 3. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
