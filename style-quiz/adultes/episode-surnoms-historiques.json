@@ -1,0 +1,26 @@
+{
+ "title": "Le personnage de chaque surnom historique",
+ "subject": "Histoire de France",
+ "banner": "Quiz : les surnoms historiques",
+ "icon": "👑",
+ "symbols": ["👑","⚜","🏰","⚔","🛡","📜","🇫🇷","🗡","🎖","🏛","✨","🦅","🌟","✦","🕯","🧭"],
+ "description": "👑 Quiz France : qui se cache derrière chaque surnom ? Le Roi-Soleil, le Vert-Galant… La dernière piège presque tout le monde. Ton score ? 👇 #quiz #apprendresurtiktok #histoire #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France, les surnoms historiques ! Quel roi était surnommé le Roi-Soleil ?", "qd": "Le Roi-Soleil ?", "a": [["","Henri IV"],["","Louis XIV"],["","Louis XVI"],["","François Ier"]], "ok": 1, "say": "Louis XIV, le roi de Versailles !", "level": 0},
+  {"q": "Qui était surnommée la Pucelle d'Orléans ?", "qd": "La Pucelle d'Orléans ?", "a": [["","Marie-Antoinette"],["","Aliénor d'Aquitaine"],["","Catherine de Médicis"],["","Jeanne d'Arc"]], "ok": 3, "say": "Jeanne d'Arc !", "level": 0},
+  {"q": "Qui était surnommé le Petit Caporal ?", "qd": "Le Petit Caporal ?", "a": [["","Napoléon Bonaparte"],["","Charlemagne"],["","Charles Martel"],["","Charles de Gaulle"]], "ok": 0, "say": "Napoléon Bonaparte !", "level": 0},
+  {"q": "Quel roi était surnommé le Vert-Galant ?", "qd": "Le Vert-Galant ?", "a": [["","Louis XIII"],["","Charles VII"],["","Henri IV"],["","Philippe le Bel"]], "ok": 2, "say": "Henri IV, le bon roi Henri !", "level": 1},
+  {"q": "Quel homme politique était surnommé le Tigre ?", "qd": "Le Tigre ?", "a": [["","Jean Jaurès"],["","Georges Clemenceau"],["","Léon Gambetta"],["","Jules Ferry"]], "ok": 1, "say": "Georges Clemenceau !", "level": 1},
+  {"q": "Quel révolutionnaire était surnommé l'Incorruptible ?", "qd": "L'Incorruptible ?", "a": [["","Danton"],["","Marat"],["","Mirabeau"],["","Robespierre"]], "ok": 3, "say": "Robespierre, l'Incorruptible !", "level": 1},
+  {"q": "Quel roi était surnommé le Bien-Aimé ?", "qd": "Le Bien-Aimé ?", "a": [["","Louis XV"],["","Louis XIII"],["","Louis XVIII"],["","Louis XIV"]], "ok": 0, "say": "Louis XV, le Bien-Aimé !", "level": 2},
+  {"q": "Quel roi était surnommé le Roi-Citoyen ?", "qd": "Le Roi-Citoyen ?", "a": [["","Charles X"],["","Napoléon III"],["","Louis-Philippe"],["","Louis XVIII"]], "ok": 2, "say": "Louis-Philippe, le roi des Français !", "level": 3}
+ ],
+ "bonus": {"q": "Quel roi de France était surnommé le Roi-Chevalier ?", "qd": "Quel roi était surnommé « le Roi-Chevalier » ?"},
+ "accroche": "Le dernier surnom piège 9 sur 10",
+ "accroche_dite": "Le dernier surnom piège neuf personnes sur dix !",
+ "accroche_pill": "SPÉCIAL HISTOIRE"
+}
