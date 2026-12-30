@@ -1,0 +1,29 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 151",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": [
+  "1",
+  "5",
+  "17",
+  "53",
+  "161"
+ ],
+ "options": [
+  "483",
+  "322",
+  "485",
+  "487"
+ ],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 483. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 151",
+ "accroche_dite": "Suite cent cinquante et un : beaucoup disent quatre cent quatre-vingt-trois. Et toi ?",
+ "question_dite": "Un, cinq, dix-sept, cinquante-trois, cent soixante et un… Et ensuite ?",
+ "explication": "On multiplie par 3 puis on ajoute 2 : 161 × 3 + 2 = 485 (483 oublie le +2).",
+ "explication_dite": "Quatre cent quatre-vingt-cinq ! Fois trois, puis plus deux, à chaque fois.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suivante !",
+ "fin_ecrite": "Abonne-toi pour la n° 152 !",
+ "description": "🔢 Suite logique n° 151 : 1, 5, 17, 53, 161… quel nombre ensuite ? Beaucoup répondent 483, le piège ! Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
