@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 149",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["6", "12", "7", "14", "9", "18"],
+ "options": ["36", "23", "13", "11"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 36. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 149",
+ "accroche_dite": "Suite numéro cent quarante-neuf : beaucoup répondent trente-six. Et toi ?",
+ "question_dite": "Six, douze, sept, quatorze, neuf, dix-huit… Quel nombre vient ensuite ?",
+ "explication": "Alternance ×2 puis −5 : 18 − 5 = 13 (pas 36, ce n'est pas le tour du ×2).",
+ "explication_dite": "Treize ! On multiplie par deux, puis on retire cinq, à tour de rôle : dix-huit moins cinq, treize.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent cinquante !",
+ "fin_ecrite": "Abonne-toi pour la n° 150 !",
+ "description": "🔢 Suite logique n° 149 : 6, 12, 7, 14, 9, 18… quel nombre ensuite ? Beaucoup répondent 36. Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
