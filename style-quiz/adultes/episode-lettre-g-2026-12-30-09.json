@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre G",
+ "subject": "Lettre G",
+ "banner": "Quiz lettre G",
+ "mode": "lettre",
+ "letter": "G",
+ "icon": "🧠",
+ "symbols": ["G","A","B","C","?","!","★","✦","G","Z","M","?","●","◆","G","✧"],
+ "description": "🔤 Quiz lettre G : toutes les réponses commencent par G ! De la guêpe à la galaxie… seul 1 sur 20 trouve la dernière. Et toi ? 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Quel insecte rayé jaune et noir pique, mais ne fait pas de miel ?", "qd": "Insecte jaune et noir qui pique, sans miel ?", "answer": "Guêpe", "say": "La guêpe !", "level": 0},
+  {"q": "Quel petit fruit du chêne les écureuils adorent-ils ramasser ?", "qd": "Fruit du chêne que ramassent les écureuils ?", "answer": "Gland", "say": "Le gland !", "level": 0},
+  {"q": "Comment appelle-t-on un immeuble immense, comme à New York ?", "qd": "Immeuble immense, comme à New York ?", "answer": "Gratte-ciel", "say": "Le gratte-ciel !", "level": 0},
+  {"q": "La Voie lactée est un exemple de quoi ?", "qd": "La Voie lactée en est une ?", "answer": "Galaxie", "say": "Une galaxie !", "level": 1},
+  {"q": "Quelle machine servait à couper la tête pendant la Révolution française ?", "qd": "Machine à couper la tête sous la Révolution ?", "answer": "Guillotine", "say": "La guillotine !", "level": 1},
+  {"q": "Quel pays d'Afrique de l'Ouest a pour capitale Accra ?", "qd": "Pays dont la capitale est Accra ?", "answer": "Ghana", "say": "Le Ghana !", "level": 1},
+  {"q": "Quel pays du Caucase a pour capitale Tbilissi ?", "qd": "Pays du Caucase, capitale Tbilissi ?", "answer": "Géorgie", "say": "La Géorgie !", "level": 2},
+  {"q": "Quel estuaire naît de la rencontre de la Garonne et de la Dordogne ?", "qd": "Estuaire de la Garonne et de la Dordogne ?", "answer": "Gironde", "say": "La Gironde !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre G !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 20 trouve la dernière",
+ "accroche_dite": "Seule une personne sur vingt trouve la dernière question !",
+ "accroche_pill": "QUIZ LETTRE G"
+}
