@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre M",
+ "subject": "Lettre M",
+ "banner": "Quiz lettre M",
+ "mode": "lettre",
+ "letter": "M",
+ "icon": "🧠",
+ "symbols": ["M","A","B","C","?","!","★","✦","M","Z","L","?","●","◆","M","✧"],
+ "description": "🔤 Quiz lettre M : toutes les réponses commencent par M ! De la méduse à Montmartre… tu fais un sans-faute ? Ton score en commentaire 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel animal marin transparent et gélatineux peut piquer les baigneurs ?", "qd": "Animal marin gélatineux qui pique ?", "answer": "Méduse", "say": "La méduse !", "level": 0},
+  {"q": "Quel bâtiment aux grandes ailes tourne avec le vent pour moudre le grain ?", "qd": "Ses ailes tournent pour moudre le grain ?", "answer": "Moulin", "say": "Le moulin !", "level": 0},
+  {"q": "Comment appelle-t-on les poils qui poussent au-dessus de la lèvre ?", "qd": "Poils au-dessus de la lèvre ?", "answer": "Moustache", "say": "La moustache !", "level": 0},
+  {"q": "Sur quelle colline de Paris se dresse la basilique du Sacré-Cœur ?", "qd": "Colline du Sacré-Cœur, à Paris ?", "answer": "Montmartre", "say": "Montmartre !", "level": 1},
+  {"q": "Quel pays d'Afrique de l'Ouest a pour capitale Bamako ?", "qd": "Pays dont la capitale est Bamako ?", "answer": "Mali", "say": "Le Mali !", "level": 1},
+  {"q": "Quel dessert léger au chocolat se prépare avec des blancs d'œufs battus en neige ?", "qd": "Dessert au chocolat avec des blancs en neige ?", "answer": "Mousse", "say": "La mousse au chocolat !", "level": 1},
+  {"q": "Quelle île des Antilles françaises a pour chef-lieu Fort-de-France ?", "qd": "Île dont le chef-lieu est Fort-de-France ?", "answer": "Martinique", "say": "La Martinique !", "level": 2},
+  {"q": "Quelle est la capitale de l'Uruguay ?", "qd": "Capitale de l'Uruguay ?", "answer": "Montevideo", "say": "Montevideo !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre M !",
+ "intro_speed": 0.9,
+ "accroche": "Seuls 5 % font un sans-faute",
+ "accroche_dite": "Seulement cinq pour cent des gens font un sans-faute !",
+ "accroche_pill": "QUIZ LETTRE M"
+}

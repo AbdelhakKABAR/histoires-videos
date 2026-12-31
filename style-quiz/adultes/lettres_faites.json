@@ -1629,6 +1629,21 @@
     "Lettonie",
     "Laos"
    ]
+  },
+  {
+   "lettre": "M",
+   "date": "2026-12-31",
+   "fichier": "episode-lettre-m-2026-12-31-15.json",
+   "reponses": [
+    "Méduse",
+    "Moulin",
+    "Moustache",
+    "Montmartre",
+    "Mali",
+    "Mousse",
+    "Martinique",
+    "Montevideo"
+   ]
   }
  ]
 }
