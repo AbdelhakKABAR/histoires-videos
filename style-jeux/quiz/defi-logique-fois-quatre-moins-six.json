@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 154",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "12", "6", "24", "18", "72"],
+ "options": ["288", "78", "66", "69"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 288. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 154",
+ "accroche_dite": "Suite cent cinquante-quatre, la dernière de l'année : beaucoup répondent deux cent quatre-vingt-huit. Et toi ?",
+ "question_dite": "Trois, douze, six, vingt-quatre, dix-huit, soixante-douze… Et ensuite ?",
+ "explication": "On alterne ×4 puis −6 : 72 − 6 = 66 (288 oublie l'alternance).",
+ "explication_dite": "Soixante-six ! On multiplie par quatre, puis on retire six, à tour de rôle.",
+ "fin": "Bonne année ! Trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent cinquante-cinq !",
+ "fin_ecrite": "Abonne-toi pour la n° 155 !",
+ "description": "🔢 Suite logique n° 154 : 3, 12, 6, 24, 18, 72… quel nombre ensuite ? Beaucoup répondent 288, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
