@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre N",
+ "subject": "Lettre N",
+ "banner": "Quiz lettre N",
+ "mode": "lettre",
+ "letter": "N",
+ "icon": "🧠",
+ "symbols": ["N","A","B","C","?","!","★","✦","N","Z","M","?","●","◆","N","✧"],
+ "description": "🔤 Quiz lettre N : toutes les réponses commencent par N ! Du neveu à New Delhi… tu fais un sans-faute ? Ton score en commentaire 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Comment appelle-t-on le fils de ton frère ou de ta sœur ?", "qd": "Le fils de ton frère ou de ta sœur ?", "answer": "Neveu", "say": "Ton neveu !", "level": 0},
+  {"q": "Quel légume racine, blanc et violet, se met souvent dans le pot-au-feu ?", "qd": "Légume racine blanc et violet du pot-au-feu ?", "answer": "Navet", "say": "Le navet !", "level": 0},
+  {"q": "Quel point cardinal est à l'opposé du sud ?", "qd": "Point cardinal opposé au sud ?", "answer": "Nord", "say": "Le nord !", "level": 0},
+  {"q": "Quelle ville est la capitale de l'Inde ?", "qd": "Capitale de l'Inde ?", "answer": "New Delhi", "say": "New Delhi !", "level": 1},
+  {"q": "Quelle particule sans charge électrique se trouve avec le proton dans le noyau de l'atome ?", "qd": "Particule sans charge du noyau de l'atome ?", "answer": "Neutron", "say": "Le neutron !", "level": 1},
+  {"q": "Quel lac d'Écosse est célèbre pour son monstre légendaire ?", "qd": "Lac écossais au monstre légendaire ?", "answer": "Ness", "say": "Le loch Ness !", "level": 1},
+  {"q": "Quel pays d'Afrique australe a pour capitale Windhoek ?", "qd": "Pays dont la capitale est Windhoek ?", "answer": "Namibie", "say": "La Namibie !", "level": 2},
+  {"q": "Quelle est la capitale du Niger ?", "qd": "Capitale du Niger ?", "answer": "Niamey", "say": "Niamey !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre N !",
+ "intro_speed": 0.9,
+ "accroche": "9 sur 10 ratent la dernière",
+ "accroche_dite": "Neuf personnes sur dix ratent la dernière question !",
+ "accroche_pill": "QUIZ LETTRE N"
+}
