@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 153",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "7", "21", "26", "78", "83"],
+ "options": ["254", "88", "166", "249"],
+ "ok": 3,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 88. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 153",
+ "accroche_dite": "Suite cent cinquante-trois : beaucoup répondent quatre-vingt-huit. Et toi ?",
+ "question_dite": "Deux, sept, vingt et un, vingt-six, soixante-dix-huit, quatre-vingt-trois… Et ensuite ?",
+ "explication": "On alterne +5 puis ×3 : 83 × 3 = 249 (88 oublie l'alternance).",
+ "explication_dite": "Deux cent quarante-neuf ! On ajoute cinq, puis on multiplie par trois, à tour de rôle.",
+ "fin": "Trouvé ? Dis-le en commentaire, et abonne-toi pour la suite cent cinquante-quatre !",
+ "fin_ecrite": "Abonne-toi pour la n° 154 !",
+ "description": "🔢 Suite logique n° 153 : 2, 7, 21, 26, 78, 83… quel nombre ensuite ? Beaucoup répondent 88, le piège ! Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
