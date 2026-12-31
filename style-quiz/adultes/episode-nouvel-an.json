@@ -1,0 +1,243 @@
+{
+ "title": "Les traditions du Nouvel An en France",
+ "subject": "Nouvel An",
+ "banner": "Quiz France : le Nouvel An",
+ "icon": "🎆",
+ "symbols": [
+  "🎆",
+  "🥂",
+  "🍾",
+  "🎇",
+  "✨",
+  "🕛",
+  "🎉",
+  "🌿",
+  "👑",
+  "🥐",
+  "🎊",
+  "⭐",
+  "🔔",
+  "🇫🇷",
+  "🗼",
+  "💫"
+ ],
+ "description": "🎆 Quiz France : les traditions du Nouvel An ! Du saint du 31 décembre à la dernière question qui piège tout le monde. Ton score ? 👇 #quiz #culturegenerale #nouvelan #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Ton score en commentaire, et abonne-toi ! Bonne année !",
+ "questions": [
+  {
+   "q": "Quiz France du Nouvel An ! Quel saint fête-t-on le 31 décembre ?",
+   "qd": "Le saint du 31 décembre ?",
+   "a": [
+    [
+     "",
+     "Saint Nicolas"
+    ],
+    [
+     "",
+     "Saint Sylvestre"
+    ],
+    [
+     "",
+     "Saint Valentin"
+    ],
+    [
+     "",
+     "Saint Étienne"
+    ]
+   ],
+   "ok": 1,
+   "say": "Saint Sylvestre !",
+   "level": 0
+  },
+  {
+   "q": "Quelle boisson pétillante sabre-t-on traditionnellement à minuit ?",
+   "qd": "La boisson des douze coups ?",
+   "a": [
+    [
+     "",
+     "Le cidre"
+    ],
+    [
+     "",
+     "Le vin chaud"
+    ],
+    [
+     "",
+     "Le champagne"
+    ],
+    [
+     "",
+     "Le pastis"
+    ]
+   ],
+   "ok": 2,
+   "say": "Le champagne !",
+   "level": 0
+  },
+  {
+   "q": "Sous quelle plante s'embrasse-t-on à minuit pour se porter bonheur ?",
+   "qd": "On s'embrasse sous… ?",
+   "a": [
+    [
+     "",
+     "Le gui"
+    ],
+    [
+     "",
+     "Le houx"
+    ],
+    [
+     "",
+     "Le lierre"
+    ],
+    [
+     "",
+     "Le sapin"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le gui ! Au gui l'an neuf !",
+   "level": 0
+  },
+  {
+   "q": "Quelle pâtisserie mange-t-on en janvier pour l'Épiphanie ?",
+   "qd": "La pâtisserie de l'Épiphanie ?",
+   "a": [
+    [
+     "",
+     "La bûche"
+    ],
+    [
+     "",
+     "Le kouign-amann"
+    ],
+    [
+     "",
+     "Le paris-brest"
+    ],
+    [
+     "",
+     "La galette des rois"
+    ]
+   ],
+   "ok": 3,
+   "say": "La galette des rois !",
+   "level": 1
+  },
+  {
+   "q": "À Paris, sur quelle avenue se rassemble la foule pour le compte à rebours ?",
+   "qd": "L'avenue du compte à rebours ?",
+   "a": [
+    [
+     "",
+     "Les Champs-Élysées"
+    ],
+    [
+     "",
+     "Le boulevard Haussmann"
+    ],
+    [
+     "",
+     "L'avenue Foch"
+    ],
+    [
+     "",
+     "La rue de Rivoli"
+    ]
+   ],
+   "ok": 0,
+   "say": "Les Champs-Élysées, face à l'Arc de triomphe !",
+   "level": 1
+  },
+  {
+   "q": "Selon la tradition, jusqu'à quand peut-on souhaiter la bonne année ?",
+   "qd": "Les vœux, jusqu'à quand ?",
+   "a": [
+    [
+     "",
+     "Le 6 janvier"
+    ],
+    [
+     "",
+     "Le 15 janvier"
+    ],
+    [
+     "",
+     "Le 31 janvier"
+    ],
+    [
+     "",
+     "Le 14 février"
+    ]
+   ],
+   "ok": 2,
+   "say": "Jusqu'au 31 janvier !",
+   "level": 1
+  },
+  {
+   "q": "Le foie gras vient surtout de quelle région ?",
+   "qd": "La 1re région du foie gras ?",
+   "a": [
+    [
+     "",
+     "Bretagne"
+    ],
+    [
+     "",
+     "Nouvelle-Aquitaine"
+    ],
+    [
+     "",
+     "Normandie"
+    ],
+    [
+     "",
+     "Hauts-de-France"
+    ]
+   ],
+   "ok": 1,
+   "say": "La Nouvelle-Aquitaine !",
+   "level": 2
+  },
+  {
+   "q": "Quel roi a fixé le début de l'année au premier janvier ?",
+   "qd": "Le roi du 1er janvier ?",
+   "a": [
+    [
+     "",
+     "Louis XIV"
+    ],
+    [
+     "",
+     "François Ier"
+    ],
+    [
+     "",
+     "Henri IV"
+    ],
+    [
+     "",
+     "Charles IX"
+    ]
+   ],
+   "ok": 3,
+   "say": "Charles IX, en quinze cent soixante-quatre !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Comment s'appelle le repas du 31 décembre au soir ?",
+  "qd": "Le nom du repas du 31 décembre ?"
+ },
+ "accroche": "Personne ne trouve la dernière",
+ "accroche_dite": "Personne ne trouve la dernière question !",
+ "accroche_pill": "SPÉCIAL NOUVEL AN"
+}
