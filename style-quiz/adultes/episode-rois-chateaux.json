@@ -1,0 +1,26 @@
+{
+ "title": "Le roi de chaque château",
+ "subject": "Châteaux",
+ "banner": "Quiz France : rois et châteaux",
+ "icon": "🏰",
+ "symbols": ["🏰","👑","⚜","🗡","🛡","🇫🇷","✨","🌹","🐎","🏯","💎","📜","🕯","🗝","⭐","🌿"],
+ "description": "🏰 Quiz France : le roi de chaque château ! Versailles, Chambord… lequel t'a piégé ? Ton score en commentaire 👇 #quiz #quizz #histoire #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quiz France, rois et châteaux ! Quel roi a fait de Versailles un immense palais ?", "qd": "Le roi de Versailles ?", "a": [["","Henri IV"],["","Louis XIV"],["","François Ier"],["","Louis XVI"]], "ok": 1, "say": "Louis XIV, le Roi-Soleil !", "level": 0},
+  {"q": "Quel empereur a fait ses adieux à sa Garde au château de Fontainebleau ?", "qd": "Les adieux de Fontainebleau ?", "a": [["","Charlemagne"],["","Napoléon III"],["","Louis-Philippe"],["","Napoléon Ier"]], "ok": 3, "say": "Napoléon premier, en mille huit cent quatorze !", "level": 0},
+  {"q": "Quelle reine aimait se retirer au Petit Trianon, à Versailles ?", "qd": "La reine du Petit Trianon ?", "a": [["","Marie-Antoinette"],["","Anne d'Autriche"],["","Catherine de Médicis"],["","Aliénor d'Aquitaine"]], "ok": 0, "say": "Marie-Antoinette !", "level": 0},
+  {"q": "Quel roi a fait construire le château de Chambord ?", "qd": "Le roi de Chambord ?", "a": [["","Louis XI"],["","Henri II"],["","François Ier"],["","Louis XIII"]], "ok": 2, "say": "François premier !", "level": 1},
+  {"q": "Au château de Chinon, Jeanne d'Arc rencontre quel roi ?", "qd": "Jeanne d'Arc à Chinon ?", "a": [["","Charles VII"],["","Louis IX"],["","Philippe le Bel"],["","Charles V"]], "ok": 0, "say": "Charles sept, en quatorze cent vingt-neuf !", "level": 1},
+  {"q": "Quelle impératrice vivait au château de Malmaison ?", "qd": "L'impératrice de Malmaison ?", "a": [["","Eugénie"],["","Marie-Louise"],["","Joséphine"],["","Sissi"]], "ok": 2, "say": "Joséphine, l'épouse de Napoléon !", "level": 1},
+  {"q": "Quel roi est né au château de Pau ?", "qd": "Le roi né au château de Pau ?", "a": [["","Louis XV"],["","Henri IV"],["","Charles IX"],["","Saint Louis"]], "ok": 1, "say": "Henri quatre, le bon roi Henri !", "level": 2},
+  {"q": "Quel roi est mort au château d'Amboise après s'être cogné la tête contre une porte basse ?", "qd": "Le roi mort à Amboise ?", "a": [["","Louis XII"],["","Henri III"],["","François II"],["","Charles VIII"]], "ok": 3, "say": "Charles huit, en quatorze cent quatre-vingt-dix-huit !", "level": 3}
+ ],
+ "bonus": {"q": "Quel château de la Loire est construit sur des arches au-dessus du Cher ?", "qd": "Le château bâti au-dessus du Cher ?"},
+ "accroche": "90 % ratent le dernier roi",
+ "accroche_dite": "Quatre-vingt-dix pour cent des gens ratent le dernier roi !",
+ "accroche_pill": "SPÉCIAL CHÂTEAUX"
+}
