@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 155",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "5", "7", "35", "37", "185"],
+ "options": ["925", "187", "190", "222"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 925. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 155",
+ "accroche_dite": "Suite cent cinquante-cinq : beaucoup répondent neuf cent vingt-cinq. Et toi ?",
+ "question_dite": "Un, cinq, sept, trente-cinq, trente-sept, cent quatre-vingt-cinq… Et ensuite ?",
+ "explication": "On alterne ×5 puis +2 : 185 + 2 = 187 (925 oublie l'alternance).",
+ "explication_dite": "Cent quatre-vingt-sept ! On multiplie par cinq, puis on ajoute deux, à tour de rôle.",
+ "fin": "Trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent cinquante-six arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 156 !",
+ "description": "🔢 Suite logique n° 155 : 1, 5, 7, 35, 37, 185… quel nombre ensuite ? Beaucoup répondent 925, le piège ! Et toi ? 👇 #suitelogique #quizz #maths #enigme #publiostudio"
+}
