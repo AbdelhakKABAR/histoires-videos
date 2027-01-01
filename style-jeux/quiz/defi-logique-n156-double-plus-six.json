@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 156",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["2", "10", "26", "58", "122"],
+ "options": ["244", "186", "250", "254"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 244. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 156",
+ "accroche_dite": "Suite cent cinquante-six : beaucoup répondent deux cent quarante-quatre. Et toi ?",
+ "question_dite": "Deux, dix, vingt-six, cinquante-huit, cent vingt-deux… Et ensuite ?",
+ "explication": "On double puis on ajoute 6 : 122 × 2 + 6 = 250 (244 oublie le +6).",
+ "explication_dite": "Deux cent cinquante ! À chaque fois, on multiplie par deux, puis on ajoute six.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent cinquante-sept arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 157 !",
+ "description": "🔢 Suite logique n° 156 : 2, 10, 26, 58, 122… quel nombre ensuite ? Le piège, c'est 244. Tu as trouvé ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
