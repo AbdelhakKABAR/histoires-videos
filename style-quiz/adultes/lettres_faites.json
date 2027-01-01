@@ -1659,6 +1659,21 @@
     "Namibie",
     "Niamey"
    ]
+  },
+  {
+   "lettre": "O",
+   "date": "2027-01-01",
+   "fichier": "episode-lettre-o-2027-01-01-12.json",
+   "reponses": [
+    "Oncle",
+    "Ouest",
+    "Oursin",
+    "Orang-outan",
+    "Orchestre",
+    "Olympia",
+    "Orion",
+    "Ottoman"
+   ]
   }
  ]
 }

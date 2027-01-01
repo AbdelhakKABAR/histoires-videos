@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre O",
+ "subject": "Lettre O",
+ "banner": "Quiz lettre O",
+ "mode": "lettre",
+ "letter": "O",
+ "icon": "🧠",
+ "symbols": ["O","A","B","C","?","!","★","✦","O","Z","M","?","●","◆","O","✧"],
+ "description": "🔤 Quiz lettre O : toutes les réponses commencent par O ! De l'oncle à l'orang-outan… tu fais un sans-faute ? Ton score en commentaire 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Comment appelle-t-on le frère de ton père ou de ta mère ?", "qd": "Le frère de ton père ou de ta mère ?", "answer": "Oncle", "say": "Ton oncle !", "level": 0},
+  {"q": "De quel côté le soleil se couche-t-il ?", "qd": "Point cardinal où le soleil se couche ?", "answer": "Ouest", "say": "À l'ouest !", "level": 0},
+  {"q": "Quel animal marin couvert de piquants fait mal quand on marche dessus ?", "qd": "Animal marin couvert de piquants ?", "answer": "Oursin", "say": "L'oursin !", "level": 0},
+  {"q": "Quel grand singe au pelage roux vit dans les forêts de Bornéo et de Sumatra ?", "qd": "Grand singe roux de Bornéo ?", "answer": "Orang-outan", "say": "L'orang-outan !", "level": 1},
+  {"q": "Comment appelle-t-on un grand ensemble de musiciens dirigé par un chef ?", "qd": "Musiciens dirigés par un chef ?", "answer": "Orchestre", "say": "Un orchestre !", "level": 1},
+  {"q": "Quelle célèbre salle de concert se trouve boulevard des Capucines, à Paris ?", "qd": "Salle de concert du boulevard des Capucines ?", "answer": "Olympia", "say": "L'Olympia !", "level": 1},
+  {"q": "Quelle constellation du chasseur a trois étoiles alignées qui forment sa ceinture ?", "qd": "Constellation du chasseur, à la ceinture de 3 étoiles ?", "answer": "Orion", "say": "Orion !", "level": 2},
+  {"q": "Quel empire avait Constantinople pour capitale à partir de 1453 ?", "qd": "Empire qui prend Constantinople en 1453 ?", "answer": "Ottoman", "say": "L'Empire ottoman !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre O !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 20 fait un sans-faute",
+ "accroche_dite": "Seule une personne sur vingt fait un sans-faute !",
+ "accroche_pill": "QUIZ LETTRE O"
+}
