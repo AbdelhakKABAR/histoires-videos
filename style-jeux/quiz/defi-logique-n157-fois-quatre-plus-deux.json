@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 157",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "4", "6", "24", "26", "104"],
+ "options": ["106", "416", "108", "130"],
+ "ok": 0,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 416. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 157",
+ "accroche_dite": "Suite cent cinquante-sept : beaucoup répondent quatre cent seize. Et toi ?",
+ "question_dite": "Un, quatre, six, vingt-quatre, vingt-six, cent quatre… Et ensuite ?",
+ "explication": "On alterne ×4 puis +2 : 104 + 2 = 106 (416 oublie l'alternance).",
+ "explication_dite": "Cent six ! On multiplie par quatre, puis on ajoute deux, à tour de rôle.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent cinquante-huit arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 158 !",
+ "description": "🔢 Suite logique n° 157 : 1, 4, 6, 24, 26, 104… quel nombre ensuite ? Beaucoup tombent dans le piège du 416. Et toi ? 👇 #suitelogique #culturegenerale #maths #enigme #publiostudio"
+}
