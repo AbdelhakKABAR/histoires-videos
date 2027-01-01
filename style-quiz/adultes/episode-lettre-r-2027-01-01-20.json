@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre R",
+ "subject": "Lettre R",
+ "banner": "Quiz lettre R",
+ "mode": "lettre",
+ "letter": "R",
+ "icon": "🧠",
+ "symbols": ["R","A","B","C","?","!","★","✦","R","Z","M","?","●","◆","R","✧"],
+ "description": "🔤 Quiz lettre R : toutes les réponses commencent par R ! Du rouge à Robin des Bois… tu fais un sans-faute ? Ton score en commentaire 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "De quelle couleur est le feu qui dit aux voitures de s'arrêter ?", "qd": "Couleur du feu qui dit stop ?", "answer": "Rouge", "say": "Rouge !", "level": 0},
+  {"q": "Comment appelle-t-on l'épouse du roi ?", "qd": "L'épouse du roi ?", "answer": "Reine", "say": "La reine !", "level": 0},
+  {"q": "Comment appelle-t-on un cours d'eau qui se jette dans un fleuve ?", "qd": "Cours d'eau qui se jette dans un fleuve ?", "answer": "Rivière", "say": "Une rivière !", "level": 0},
+  {"q": "Quel héros au chapeau vert vole les riches pour donner aux pauvres ?", "qd": "Héros qui vole les riches pour les pauvres ?", "answer": "Robin des Bois", "say": "Robin des Bois !", "level": 1},
+  {"q": "Quel tournoi de tennis se joue sur terre battue, à Paris ?", "qd": "Tournoi de tennis sur terre battue à Paris ?", "answer": "Roland-Garros", "say": "Roland-Garros !", "level": 1},
+  {"q": "Quel casse-tête est un cube aux faces de six couleurs qu'on fait tourner ?", "qd": "Cube casse-tête aux 6 couleurs ?", "answer": "Rubik's Cube", "say": "Le Rubik's Cube !", "level": 1},
+  {"q": "Quel sculpteur français a créé la statue du Penseur ?", "qd": "Sculpteur du Penseur ?", "answer": "Rodin", "say": "Auguste Rodin !", "level": 2},
+  {"q": "Quelle pierre a permis à Champollion de déchiffrer les hiéroglyphes ?", "qd": "Pierre qui a permis de lire les hiéroglyphes ?", "answer": "Rosette", "say": "La pierre de Rosette !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre R !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 80 % des gens",
+ "accroche_dite": "La dernière question piège quatre-vingts pour cent des gens !",
+ "accroche_pill": "QUIZ LETTRE R"
+}

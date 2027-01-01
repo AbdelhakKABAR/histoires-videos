@@ -1674,6 +1674,21 @@
     "Orion",
     "Ottoman"
    ]
+  },
+  {
+   "lettre": "R",
+   "date": "2027-01-01",
+   "fichier": "episode-lettre-r-2027-01-01-20.json",
+   "reponses": [
+    "Rouge",
+    "Reine",
+    "Rivière",
+    "Robin des Bois",
+    "Roland-Garros",
+    "Rubik's Cube",
+    "Rodin",
+    "Rosette"
+   ]
   }
  ]
 }
