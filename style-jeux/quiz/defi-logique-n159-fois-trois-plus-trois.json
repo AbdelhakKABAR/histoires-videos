@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 159",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["1", "6", "21", "66", "201"],
+ "options": ["603", "402", "606", "609"],
+ "ok": 2,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 603. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 159",
+ "accroche_dite": "Suite cent cinquante-neuf : beaucoup répondent six cent trois. Et toi ?",
+ "question_dite": "Un, six, vingt et un, soixante-six, deux cent un… Et ensuite ?",
+ "explication": "On multiplie par 3 puis on ajoute 3 : 201 × 3 + 3 = 606 (603 oublie le +3).",
+ "explication_dite": "Six cent six ! On multiplie par trois, puis on ajoute trois, à chaque fois.",
+ "fin": "Trouvé ? Écris-le en commentaire, et abonne-toi : la suite cent soixante arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 160 !",
+ "description": "🔢 Suite logique n° 159 : 1, 6, 21, 66, 201… quel nombre ensuite ? Beaucoup répondent 603, le piège ! Et toi ? 👇 #suitelogique #apprendresurtiktok #maths #enigme #publiostudio"
+}
