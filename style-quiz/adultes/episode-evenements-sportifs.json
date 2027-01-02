@@ -1,0 +1,243 @@
+{
+ "title": "La ville de chaque grand événement sportif",
+ "subject": "Sport",
+ "banner": "Quiz France : le sport",
+ "icon": "🏆",
+ "symbols": [
+  "🏆",
+  "🎾",
+  "🏎",
+  "⛵",
+  "🏃",
+  "🚴",
+  "🏍",
+  "🏁",
+  "🥇",
+  "🇫🇷",
+  "⭐",
+  "🎽",
+  "🌊",
+  "⛰",
+  "🍷",
+  "✨"
+ ],
+ "description": "🏆 Quiz France sport : dans quelle ville a lieu chaque grand événement ? Roland-Garros, Vendée Globe… Ton score ? 👇 #quiz #testculturegenerale #sport #france #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": [
+  "facile",
+  "normal",
+  "difficile",
+  "impossible"
+ ],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour le prochain quiz France !",
+ "questions": [
+  {
+   "q": "Quiz sport France ! Le tournoi de tennis de Roland-Garros se joue dans quelle ville ?",
+   "qd": "Roland-Garros ?",
+   "a": [
+    [
+     "",
+     "Lyon"
+    ],
+    [
+     "",
+     "Paris"
+    ],
+    [
+     "",
+     "Marseille"
+    ],
+    [
+     "",
+     "Nice"
+    ]
+   ],
+   "ok": 1,
+   "say": "Paris, porte d'Auteuil !",
+   "level": 0
+  },
+  {
+   "q": "La course automobile des 24 Heures se court dans quelle ville ?",
+   "qd": "La course des 24 Heures ?",
+   "a": [
+    [
+     "",
+     "Le Mans"
+    ],
+    [
+     "",
+     "Reims"
+    ],
+    [
+     "",
+     "Magny-Cours"
+    ],
+    [
+     "",
+     "Dijon"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le Mans !",
+   "level": 0
+  },
+  {
+   "q": "La course à la voile de la Route du Rhum part de quelle ville ?",
+   "qd": "Le départ de la Route du Rhum ?",
+   "a": [
+    [
+     "",
+     "Brest"
+    ],
+    [
+     "",
+     "La Rochelle"
+    ],
+    [
+     "",
+     "Lorient"
+    ],
+    [
+     "",
+     "Saint-Malo"
+    ]
+   ],
+   "ok": 3,
+   "say": "Saint-Malo, direction la Guadeloupe !",
+   "level": 0
+  },
+  {
+   "q": "Le Vendée Globe, le tour du monde à la voile en solitaire, part de quelle ville ?",
+   "qd": "Le départ du Vendée Globe ?",
+   "a": [
+    [
+     "",
+     "La Roche-sur-Yon"
+    ],
+    [
+     "",
+     "Saint-Nazaire"
+    ],
+    [
+     "",
+     "Les Sables-d'Olonne"
+    ],
+    [
+     "",
+     "Royan"
+    ]
+   ],
+   "ok": 2,
+   "say": "Les Sables-d'Olonne !",
+   "level": 1
+  },
+  {
+   "q": "L'Ultra-Trail du Mont-Blanc part de quelle ville ?",
+   "qd": "L'Ultra-Trail du Mont-Blanc ?",
+   "a": [
+    [
+     "",
+     "Annecy"
+    ],
+    [
+     "",
+     "Chamonix"
+    ],
+    [
+     "",
+     "Grenoble"
+    ],
+    [
+     "",
+     "Megève"
+    ]
+   ],
+   "ok": 1,
+   "say": "Chamonix !",
+   "level": 1
+  },
+  {
+   "q": "La Transat Jacques Vabre part de quelle ville ?",
+   "qd": "Le départ de la Transat Jacques Vabre ?",
+   "a": [
+    [
+     "",
+     "Le Havre"
+    ],
+    [
+     "",
+     "Cherbourg"
+    ],
+    [
+     "",
+     "Dunkerque"
+    ],
+    [
+     "",
+     "Brest"
+    ]
+   ],
+   "ok": 0,
+   "say": "Le Havre !",
+   "level": 1
+  },
+  {
+   "q": "Le marathon du Médoc, couru entre les vignes, part de quelle ville ?",
+   "qd": "Le marathon du Médoc ?",
+   "a": [
+    [
+     "",
+     "Bordeaux"
+    ],
+    [
+     "",
+     "Arcachon"
+    ],
+    [
+     "",
+     "Saint-Émilion"
+    ],
+    [
+     "",
+     "Pauillac"
+    ]
+   ],
+   "ok": 3,
+   "say": "Pauillac !",
+   "level": 2
+  },
+  {
+   "q": "L'Enduropale, la grande course de motos sur la plage, a lieu dans quelle ville ?",
+   "qd": "L'Enduropale ?",
+   "a": [
+    [
+     "",
+     "Berck"
+    ],
+    [
+     "",
+     "Deauville"
+    ],
+    [
+     "",
+     "Le Touquet"
+    ],
+    [
+     "",
+     "Dunkerque"
+    ]
+   ],
+   "ok": 2,
+   "say": "Le Touquet !",
+   "level": 3
+  }
+ ],
+ "bonus": {
+  "q": "Dans quelle ville se trouve le célèbre Stade Vélodrome ?",
+  "qd": "Dans quelle ville est le Stade Vélodrome ?"
+ },
+ "accroche": "Seul 1 Français sur 20 sans faute",
+ "accroche_dite": "Seul un Français sur vingt fait un sans-faute !",
+ "accroche_pill": "SPÉCIAL SPORT"
+}
