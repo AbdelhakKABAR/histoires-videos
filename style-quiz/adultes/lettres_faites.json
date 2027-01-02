@@ -1689,6 +1689,21 @@
     "Rodin",
     "Rosette"
    ]
+  },
+  {
+   "lettre": "S",
+   "date": "2027-01-02",
+   "fichier": "episode-lettre-s-2027-01-02-15.json",
+   "reponses": [
+    "Sept",
+    "Stylo",
+    "Soupe",
+    "Superman",
+    "Sushi",
+    "Séoul",
+    "Stendhal",
+    "Spoutnik"
+   ]
   }
  ]
 }

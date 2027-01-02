@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre S",
+ "subject": "Lettre S",
+ "banner": "Quiz lettre S",
+ "mode": "lettre",
+ "letter": "S",
+ "icon": "🧠",
+ "symbols": ["S","A","B","C","?","!","★","✦","S","Z","M","?","●","◆","S","✧"],
+ "description": "🔤 Quiz lettre S : toutes les réponses commencent par S ! Du chiffre sept à Superman… tu fais un sans-faute ? Ton score en commentaire 👇 #quizlettre #testculturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi pour la lettre suivante !",
+ "questions": [
+  {"q": "Combien y a-t-il de jours dans une semaine ?", "qd": "Nombre de jours dans une semaine ?", "answer": "Sept", "say": "Sept !", "level": 0},
+  {"q": "Avec quel objet écrit-on à l'encre sur une feuille ?", "qd": "Objet pour écrire à l'encre ?", "answer": "Stylo", "say": "Le stylo !", "level": 0},
+  {"q": "Quel plat chaud et liquide fait-on avec des légumes mixés ?", "qd": "Plat chaud de légumes mixés ?", "answer": "Soupe", "say": "La soupe !", "level": 0},
+  {"q": "Quel super-héros à la cape rouge vient de la planète Krypton ?", "qd": "Super-héros venu de Krypton ?", "answer": "Superman", "say": "Superman !", "level": 1},
+  {"q": "Quelle spécialité japonaise associe du riz et du poisson cru ?", "qd": "Spécialité japonaise : riz et poisson cru ?", "answer": "Sushi", "say": "Les sushis !", "level": 1},
+  {"q": "Quelle est la capitale de la Corée du Sud ?", "qd": "Capitale de la Corée du Sud ?", "answer": "Séoul", "say": "Séoul !", "level": 1},
+  {"q": "Quel écrivain français a écrit Le Rouge et le Noir ?", "qd": "Auteur du Rouge et le Noir ?", "answer": "Stendhal", "say": "Stendhal !", "level": 2},
+  {"q": "Comment s'appelait le premier satellite artificiel, lancé par l'URSS en 1957 ?", "qd": "1er satellite artificiel, lancé en 1957 ?", "answer": "Spoutnik", "say": "Spoutnik !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre S !",
+ "intro_speed": 0.9,
+ "accroche": "Seul 1 sur 20 fait un sans-faute",
+ "accroche_dite": "Seulement une personne sur vingt fait un sans-faute !",
+ "accroche_pill": "QUIZ LETTRE S"
+}
