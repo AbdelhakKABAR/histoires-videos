@@ -1,0 +1,29 @@
+{
+ "title": "Quiz lettre P",
+ "subject": "Lettre P",
+ "banner": "Quiz lettre P",
+ "mode": "lettre",
+ "letter": "P",
+ "icon": "🧠",
+ "symbols": ["P","A","B","C","?","!","★","✦","P","Z","M","?","●","◆","P","✧"],
+ "description": "🔤 Quiz lettre P : toutes les réponses commencent par P ! Du pantalon au chien de Mickey… tu vas jusqu'au bout ? Ton score en commentaire 👇 #quizlettre #culturegenerale #quiz #publiostudio",
+ "wait": 5,
+ "skip_first_level": true,
+ "levels": ["facile","normal","difficile","impossible"],
+ "outro": "Écris ton score en commentaire, et abonne-toi : un nouveau quiz arrive toutes les trois heures !",
+ "questions": [
+  {"q": "Quel vêtement couvre les deux jambes, de la taille aux chevilles ?", "qd": "Vêtement qui couvre les deux jambes ?", "answer": "Pantalon", "say": "Le pantalon !", "level": 0},
+  {"q": "Quel fruit a une peau veloutée et un gros noyau ?", "qd": "Fruit à peau veloutée et gros noyau ?", "answer": "Pêche", "say": "La pêche !", "level": 0},
+  {"q": "Quelle construction permet de traverser une rivière ?", "qd": "Construction pour traverser une rivière ?", "answer": "Pont", "say": "Le pont !", "level": 0},
+  {"q": "Comment s'appelle le chien de Mickey chez Disney ?", "qd": "Le chien de Mickey ?", "answer": "Pluto", "say": "Pluto !", "level": 1},
+  {"q": "Quel pays a pour capitale Amsterdam ?", "qd": "Pays dont la capitale est Amsterdam ?", "answer": "Pays-Bas", "say": "Les Pays-Bas !", "level": 1},
+  {"q": "Quelle était la monnaie de l'Espagne avant l'euro ?", "qd": "Monnaie de l'Espagne avant l'euro ?", "answer": "Peseta", "say": "La peseta !", "level": 1},
+  {"q": "Quel philosophe grec était l'élève de Socrate ?", "qd": "Philosophe grec, élève de Socrate ?", "answer": "Platon", "say": "Platon !", "level": 2},
+  {"q": "Quelle grande région du sud de l'Amérique est partagée entre l'Argentine et le Chili ?", "qd": "Région partagée entre Argentine et Chili ?", "answer": "Patagonie", "say": "La Patagonie !", "level": 3}
+ ],
+ "intro": "Toutes les réponses commencent par la lettre P !",
+ "intro_speed": 0.9,
+ "accroche": "La dernière piège 3 personnes sur 4",
+ "accroche_dite": "La dernière question piège trois personnes sur quatre !",
+ "accroche_pill": "QUIZ LETTRE P"
+}
