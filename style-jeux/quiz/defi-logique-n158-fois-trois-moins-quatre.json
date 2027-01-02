@@ -1,0 +1,18 @@
+{
+ "format": "logique",
+ "titre": "SUITE LOGIQUE N° 158",
+ "niveau": "NIVEAU : DIFFICILE",
+ "suite": ["3", "5", "11", "29", "83"],
+ "options": ["249", "245", "166", "241"],
+ "ok": 1,
+ "consigne": "Quel nombre vient ensuite ?",
+ "accroche": "Beaucoup répondent 249. Et toi ?",
+ "accroche_pill": "SUITE LOGIQUE N° 158",
+ "accroche_dite": "Suite cent cinquante-huit : beaucoup répondent deux cent quarante-neuf. Et toi ?",
+ "question_dite": "Trois, cinq, onze, vingt-neuf, quatre-vingt-trois… Et ensuite ?",
+ "explication": "On multiplie par 3 puis on retire 4 : 83 × 3 − 4 = 245 (249 oublie le −4).",
+ "explication_dite": "Deux cent quarante-cinq ! On multiplie par trois, puis on retire quatre, à chaque fois.",
+ "fin": "Tu avais trouvé ? Dis-le en commentaire, et abonne-toi : la suite cent cinquante-neuf arrive bientôt !",
+ "fin_ecrite": "Abonne-toi pour la n° 159 !",
+ "description": "🔢 Suite logique n° 158 : 3, 5, 11, 29, 83… quel nombre ensuite ? Le piège du 249 attrape presque tout le monde. Et toi ? 👇 #suitelogique #testculturegenerale #maths #enigme #publiostudio"
+}
